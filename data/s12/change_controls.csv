@@ -1,0 +1,7 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2362,IBU200,2025-09-29,IBU200-0008,Compression force range update,No: within validated ranges
+CC-2364,LEV5,2025-12-11,LEV5-0008,Blend time change,No: within validated ranges
+CC-2368,ASA81,2026-08-24,ASA81-0013,Coating pan load change,No: within validated ranges
+CC-2371,FEX180,2026-09-23,FEX180-0018,Blend time change,No: within validated ranges
+CC-2375,LEV5,2026-11-05,LEV5-0036,New tablet press qualified,Yes: 3 PV lots
+CC-2378,ASA81,2026-12-07,ASA81-0022,Compression force range update,No: within validated ranges

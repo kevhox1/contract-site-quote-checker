@@ -1,0 +1,6 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2233,DPH25,2025-09-01,DPH25-0010,Coating pan load change,No: within validated ranges
+CC-2236,LOR10,2026-05-18,LOR10-0016,Blend time change,No: within validated ranges
+CC-2239,CPM4,2026-05-28,CPM4-0016,Compression force range update,No: within validated ranges
+CC-2242,LOR10,2026-11-17,LOR10-0033,New tablet press qualified,Yes: 3 PV lots
+CC-2244,DPH25,2026-12-08,DPH25-0042,Blend time change,No: within validated ranges

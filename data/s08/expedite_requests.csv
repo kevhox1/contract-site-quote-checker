@@ -1,0 +1,4 @@
+request_id,lot,date,requested_by,method,reason
+EXR-1253,APAP325-0012,2026-05-14,"J. Morales, Halden Supply Planning",email,customer backorder
+EXR-1255,LOR10-0030,2026-07-22,"J. Morales, Halden Supply Planning",email,customer backorder
+EXR-1257,LOR10-0043,2026-12-09,"J. Morales, Halden Supply Planning",email,retailer reset inventory build

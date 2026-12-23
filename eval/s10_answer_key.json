@@ -1,0 +1,274 @@
+{
+  "set": "s10",
+  "site": "Elsmere Pharmaceutical Services",
+  "quotes": {
+    "Q-EL-51003": {
+      "lot": "NAP220-0038",
+      "issues": [],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [
+        "sop_line"
+      ],
+      "total": 65474.35,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 21,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51012": {
+      "lot": "LOR10-0032",
+      "issues": [
+        {
+          "type": "expedite_unrequested",
+          "saving": 821.25,
+          "note": "no written request",
+          "line": 12,
+          "code": "F-EXP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 36354.8,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 24,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51015": {
+      "lot": "CPM4-0037",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 29033.75,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 28,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51023": {
+      "lot": "APAP325-0027",
+      "issues": [],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 53350.9,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 16,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51032": {
+      "lot": "NAP220-0039",
+      "issues": [
+        {
+          "type": "early_increase",
+          "saving": 1500.0,
+          "note": "increase before effective date",
+          "line": 1,
+          "code": "M-NAP220"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 66874.2,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 22,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51036": {
+      "lot": "LOR10-0033",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 35707.85,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 25,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51046": {
+      "lot": "CPM4-0038",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 28302.8,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 29,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51053": {
+      "lot": "APAP325-0028",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 45.0,
+          "note": "card 755.0",
+          "line": 8,
+          "code": "T-RS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 54202.55,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 17,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51060": {
+      "lot": "NAP220-0040",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 651.24,
+          "note": "8% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 66269.64,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 23,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51069": {
+      "lot": "LOR10-0034",
+      "issues": [
+        {
+          "type": "expedite_unrequested",
+          "saving": 821.25,
+          "note": "no written request",
+          "line": 12,
+          "code": "F-EXP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 35858.15,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 26,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51072": {
+      "lot": "CPM4-0039",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 124.53,
+          "note": "8% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 28443.08,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 30,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51081": {
+      "lot": "APAP325-0029",
+      "issues": [],
+      "decoys": [
+        "cu_required",
+        "micro_due_change"
+      ],
+      "questions": [],
+      "total": 54707.8,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51089": {
+      "lot": "NAP220-0041",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 65899.8,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 24,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51096": {
+      "lot": "LOR10-0035",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 42570.4,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-EL-51103": {
+      "lot": "CPM4-0040",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "kf_line"
+      ],
+      "total": 29238.35,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 31,
+        "type": "commercial"
+      }
+    },
+    "Q-EL-51109": {
+      "lot": "APAP325-0030",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 54134.65,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 16,
+    "issues": 6,
+    "savings": 3963.27,
+    "decoys": 7,
+    "questions": 3,
+    "quoted_total": 746423.07,
+    "quotes_with_issues": 6
+  }
+}

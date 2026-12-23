@@ -1,0 +1,277 @@
+{
+  "set": "s07",
+  "site": "Oxbow River Pharma",
+  "quotes": {
+    "Q-OX-51004": {
+      "lot": "APAP325-0033",
+      "issues": [
+        {
+          "type": "cu_not_required",
+          "saving": 1050.0,
+          "note": "lot 10 since change",
+          "line": 10,
+          "code": "T-CU"
+        }
+      ],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 58792.3,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 10,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51013": {
+      "lot": "CPM4-0029",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 32007.1,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 18,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51017": {
+      "lot": "LEV5-0040",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 720.0,
+          "note": "6 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        },
+        {
+          "type": "pv_commercial",
+          "saving": 6815.0,
+          "note": "commercial lot",
+          "line": 13,
+          "code": "S-PVX"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 43846.55,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 7,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51022": {
+      "lot": "APAP325-0034",
+      "issues": [
+        {
+          "type": "cu_not_required",
+          "saving": 1050.0,
+          "note": "lot 11 since change",
+          "line": 11,
+          "code": "T-CU"
+        }
+      ],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [],
+      "total": 57574.35,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51031": {
+      "lot": "CPM4-0030",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 33058.95,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 19,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51039": {
+      "lot": "LEV5-0041",
+      "issues": [
+        {
+          "type": "pv_commercial",
+          "saving": 6815.0,
+          "note": "commercial lot",
+          "line": 12,
+          "code": "S-PVX"
+        }
+      ],
+      "decoys": [],
+      "questions": [
+        "sop_line"
+      ],
+      "total": 44128.8,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 8,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51047": {
+      "lot": "APAP325-0035",
+      "issues": [
+        {
+          "type": "cu_not_required",
+          "saving": 1050.0,
+          "note": "lot 12 since change",
+          "line": 10,
+          "code": "T-CU"
+        },
+        {
+          "type": "micro_not_due",
+          "saving": 720.0,
+          "note": "1 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 57202.65,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 12,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51054": {
+      "lot": "CPM4-0031",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 40337.15,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-OX-51060": {
+      "lot": "LEV5-0042",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 37140.0,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 9,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51067": {
+      "lot": "APAP325-0036",
+      "issues": [],
+      "decoys": [
+        "micro_due_change",
+        "cu_required"
+      ],
+      "questions": [],
+      "total": 57382.2,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51073": {
+      "lot": "CPM4-0032",
+      "issues": [],
+      "decoys": [
+        "pv_validation",
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 39890.9,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-OX-51081": {
+      "lot": "LEV5-0043",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 36980.4,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 10,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51086": {
+      "lot": "APAP325-0037",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 720.0,
+          "note": "1 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 57005.25,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-OX-51094": {
+      "lot": "CPM4-0033",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 39973.85,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-OX-51102": {
+      "lot": "LEV5-0044",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 37632.15,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 15,
+    "issues": 8,
+    "savings": 18940.0,
+    "decoys": 9,
+    "questions": 2,
+    "quoted_total": 672952.6,
+    "quotes_with_issues": 6
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "set": "s11",
+  "site": "Juniper Hollow Labs",
+  "quotes": {
+    "Q-JH-51004": {
+      "lot": "DPH25-0040",
+      "issues": [],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [],
+      "total": 39292.6,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 31,
+        "type": "commercial"
+      }
+    },
+    "Q-JH-51011": {
+      "lot": "CPM4-0029",
+      "issues": [],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 32025.15,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 14,
+        "type": "commercial"
+      }
+    },
+    "Q-JH-51017": {
+      "lot": "LOR10-0030",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 237.18,
+          "note": "8% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [],
+      "questions": [
+        "sop_line"
+      ],
+      "total": 39653.48,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 15,
+        "type": "commercial"
+      }
+    },
+    "Q-JH-51024": {
+      "lot": "DPH25-0041",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 367.75,
+          "note": "10% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 37895.5,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 32,
+        "type": "commercial"
+      }
+    },
+    "Q-JH-51033": {
+      "lot": "LOR10-0031",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 39074.2,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 16,
+        "type": "commercial"
+      }
+    },
+    "Q-JH-51039": {
+      "lot": "CPM4-0030",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 30257.7,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 15,
+        "type": "commercial"
+      }
+    },
+    "Q-JH-51044": {
+      "lot": "DPH25-0042",
+      "issues": [],
+      "decoys": [
+        "cu_required",
+        "micro_due_change"
+      ],
+      "questions": [],
+      "total": 40236.05,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-JH-51054": {
+      "lot": "CPM4-0031",
+      "issues": [],
+      "decoys": [
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 31343.05,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 16,
+        "type": "commercial"
+      }
+    },
+    "Q-JH-51061": {
+      "lot": "LOR10-0032",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 39179.15,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 17,
+        "type": "commercial"
+      }
+    },
+    "Q-JH-51067": {
+      "lot": "DPH25-0043",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 39386.8,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-JH-51073": {
+      "lot": "LOR10-0033",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 46498.95,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-JH-51080": {
+      "lot": "CPM4-0032",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 31263.25,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 17,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 12,
+    "issues": 2,
+    "savings": 604.93,
+    "decoys": 7,
+    "questions": 2,
+    "quoted_total": 446105.88,
+    "quotes_with_issues": 2
+  }
+}

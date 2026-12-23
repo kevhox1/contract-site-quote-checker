@@ -1,0 +1,10 @@
+deviation_id,lot,opened,description,root_cause,root_cause_party
+DEV-4111,IBU200-0008,2025-10-16,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4114,LEV5-0013,2026-03-17,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4117,ASA81-0007,2026-06-17,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4123,FEX180-0011,2026-06-30,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4125,LEV5-0024,2026-08-10,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4131,ASA81-0012,2026-08-28,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4136,FEX180-0016,2026-09-10,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4139,ASA81-0018,2026-11-30,"Out-of-specification assay result at release testing, ASA81-0018",Halden-approved method revision issued after testing started,Halden
+DEV-4142,IBU200-0035,2026-12-04,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
