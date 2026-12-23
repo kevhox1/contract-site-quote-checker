@@ -2,8 +2,9 @@
  {
   "set": "dev",
   "role": "used while building",
-  "label": "Sample A: Brightwater",
+  "label": "Brightwater (built against)",
   "site": "Brightwater Contract Manufacturing",
+  "short": "Brightwater",
   "score": {
    "issues": 16,
    "caught": 16,
@@ -34,8 +35,9 @@
  {
   "set": "blind",
   "role": "unseen, run once",
-  "label": "Sample B (unseen): Northfield",
+  "label": "Northfield",
   "site": "Northfield Pharma Services",
+  "short": "Northfield",
   "score": {
    "issues": 16,
    "caught": 16,
@@ -62,5 +64,807 @@
   "seconds": 138.8,
   "cost_usd": 1.08,
   "run": "2026-12-23T02:05:09"
+ },
+ {
+  "set": "s01",
+  "role": "unseen, run once",
+  "label": "Ashcombe",
+  "site": "Ashcombe Pharma Manufacturing",
+  "short": "Ashcombe",
+  "score": {
+   "issues": 15,
+   "caught": 15,
+   "exact_dollars": 15,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 1,
+   "questions_found": 1,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 16467.5,
+   "found_savings_on_caught": 16467.5,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 16,
+   "quoted": 581739.85,
+   "challenge": 16467.5,
+   "findings": 15,
+   "questions": 1
+  },
+  "seconds": 132.6,
+  "cost_usd": 0.83,
+  "run": "2026-12-23T08:43:34"
+ },
+ {
+  "set": "s02",
+  "role": "unseen, run once",
+  "label": "Corlett",
+  "site": "Corlett Contract Solutions",
+  "short": "Corlett",
+  "score": {
+   "issues": 14,
+   "caught": 14,
+   "exact_dollars": 14,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 2,
+   "questions_found": 2,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 8753.5,
+   "found_savings_on_caught": 8753.5,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 16,
+   "quoted": 789449.35,
+   "challenge": 8753.5,
+   "findings": 14,
+   "questions": 2
+  },
+  "seconds": 98.5,
+  "cost_usd": 0.71,
+  "run": "2026-12-23T08:43:00"
+ },
+ {
+  "set": "s03",
+  "role": "unseen, run once",
+  "label": "Redfern",
+  "site": "Redfern Health Products",
+  "short": "Redfern",
+  "score": {
+   "issues": 5,
+   "caught": 5,
+   "exact_dollars": 5,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 7,
+   "decoys_flagged": [],
+   "questions": 2,
+   "questions_found": 2,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 927.02,
+   "found_savings_on_caught": 927.02,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 12,
+   "quoted": 583549.97,
+   "challenge": 927.02,
+   "findings": 5,
+   "questions": 2
+  },
+  "seconds": 94.8,
+  "cost_usd": 0.59,
+  "run": "2026-12-23T08:42:56"
+ },
+ {
+  "set": "s04",
+  "role": "unseen, run once",
+  "label": "Tamarack",
+  "site": "Tamarack Tablet Works",
+  "short": "Tamarack",
+  "score": {
+   "issues": 6,
+   "caught": 6,
+   "exact_dollars": 6,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 8,
+   "decoys_flagged": [],
+   "questions": 3,
+   "questions_found": 3,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 3641.26,
+   "found_savings_on_caught": 3641.26,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 15,
+   "quoted": 572962.61,
+   "challenge": 3641.26,
+   "findings": 6,
+   "questions": 3
+  },
+  "seconds": 101.8,
+  "cost_usd": 0.68,
+  "run": "2026-12-23T08:43:03"
+ },
+ {
+  "set": "s05",
+  "role": "unseen, run once",
+  "label": "Kestrel",
+  "site": "Kestrel Point Manufacturing",
+  "short": "Kestrel",
+  "score": {
+   "issues": 3,
+   "caught": 3,
+   "exact_dollars": 3,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 2,
+   "questions_found": 2,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 1845.0,
+   "found_savings_on_caught": 1845.0,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 12,
+   "quoted": 716402.55,
+   "challenge": 1845.0,
+   "findings": 3,
+   "questions": 2
+  },
+  "seconds": 112.4,
+  "cost_usd": 0.58,
+  "run": "2026-12-23T08:44:50"
+ },
+ {
+  "set": "s06",
+  "role": "unseen, run once",
+  "label": "Pellston",
+  "site": "Pellston Labs",
+  "short": "Pellston",
+  "score": {
+   "issues": 9,
+   "caught": 9,
+   "exact_dollars": 9,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 3,
+   "questions_found": 3,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 4440.0,
+   "found_savings_on_caught": 4440.0,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 16,
+   "quoted": 982293.8,
+   "challenge": 4440.0,
+   "findings": 9,
+   "questions": 3
+  },
+  "seconds": 97.5,
+  "cost_usd": 0.7,
+  "run": "2026-12-23T08:44:38"
+ },
+ {
+  "set": "s07",
+  "role": "unseen, run once",
+  "label": "Oxbow",
+  "site": "Oxbow River Pharma",
+  "short": "Oxbow",
+  "score": {
+   "issues": 8,
+   "caught": 8,
+   "exact_dollars": 8,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 2,
+   "questions_found": 2,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 18940.0,
+   "found_savings_on_caught": 18940.0,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 15,
+   "quoted": 672952.6,
+   "challenge": 18940.0,
+   "findings": 8,
+   "questions": 2
+  },
+  "seconds": 136.8,
+  "cost_usd": 0.79,
+  "run": "2026-12-23T08:45:21"
+ },
+ {
+  "set": "s08",
+  "role": "unseen, run once",
+  "label": "Silverbirch",
+  "site": "Silverbirch Contract Pharma",
+  "short": "Silverbirch",
+  "score": {
+   "issues": 15,
+   "caught": 15,
+   "exact_dollars": 15,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 8,
+   "decoys_flagged": [],
+   "questions": 3,
+   "questions_found": 3,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 28655.65,
+   "found_savings_on_caught": 28655.65,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 20,
+   "quoted": 1173747.3,
+   "challenge": 28655.65,
+   "findings": 15,
+   "questions": 3
+  },
+  "seconds": 146.1,
+  "cost_usd": 0.88,
+  "run": "2026-12-23T08:46:01"
+ },
+ {
+  "set": "s09",
+  "role": "unseen, run once",
+  "label": "Quillan",
+  "site": "Quillan Manufacturing Group",
+  "short": "Quillan",
+  "score": {
+   "issues": 13,
+   "caught": 13,
+   "exact_dollars": 13,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 3,
+   "questions_found": 3,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 11269.2,
+   "found_savings_on_caught": 11269.2,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 20,
+   "quoted": 970841.75,
+   "challenge": 11269.2,
+   "findings": 13,
+   "questions": 3
+  },
+  "seconds": 114.8,
+  "cost_usd": 0.87,
+  "run": "2026-12-23T08:46:35"
+ },
+ {
+  "set": "s10",
+  "role": "unseen, run once",
+  "label": "Elsmere",
+  "site": "Elsmere Pharmaceutical Services",
+  "short": "Elsmere",
+  "score": {
+   "issues": 6,
+   "caught": 6,
+   "exact_dollars": 6,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 7,
+   "decoys_flagged": [
+    {
+     "quote": "Q-EL-51023",
+     "decoy": "retest_halden"
+    }
+   ],
+   "questions": 3,
+   "questions_found": 3,
+   "questions_missed": [],
+   "extra_questions": [
+    {
+     "quote": "Q-EL-51023",
+     "id": "Q02",
+     "kind": "rule_missing",
+     "line": 11
+    }
+   ],
+   "key_savings": 3963.27,
+   "found_savings_on_caught": 3963.27,
+   "gate": "FAIL"
+  },
+  "totals": {
+   "quotes": 16,
+   "quoted": 746423.07,
+   "challenge": 3963.27,
+   "findings": 6,
+   "questions": 4
+  },
+  "seconds": 118.2,
+  "cost_usd": 0.74,
+  "run": "2026-12-23T08:46:49"
+ },
+ {
+  "set": "s11",
+  "role": "unseen, run once",
+  "label": "Juniper",
+  "site": "Juniper Hollow Labs",
+  "short": "Juniper",
+  "score": {
+   "issues": 2,
+   "caught": 2,
+   "exact_dollars": 2,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 7,
+   "decoys_flagged": [],
+   "questions": 2,
+   "questions_found": 2,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 604.93,
+   "found_savings_on_caught": 604.93,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 12,
+   "quoted": 446105.88,
+   "challenge": 604.93,
+   "findings": 2,
+   "questions": 2
+  },
+  "seconds": 93.6,
+  "cost_usd": 0.59,
+  "run": "2026-12-23T08:46:56"
+ },
+ {
+  "set": "s12",
+  "role": "unseen, run once",
+  "label": "Vantorre",
+  "site": "Vantorre Pharma",
+  "short": "Vantorre",
+  "score": {
+   "issues": 8,
+   "caught": 8,
+   "exact_dollars": 8,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 7,
+   "decoys_flagged": [],
+   "questions": 2,
+   "questions_found": 2,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 16500.0,
+   "found_savings_on_caught": 16500.0,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 16,
+   "quoted": 907077.45,
+   "challenge": 16500.0,
+   "findings": 8,
+   "questions": 2
+  },
+  "seconds": 176.5,
+  "cost_usd": 0.82,
+  "run": "2026-12-23T08:48:59"
+ },
+ {
+  "set": "s13",
+  "role": "unseen, run once",
+  "label": "Westgate",
+  "site": "Westgate Tableting",
+  "short": "Westgate",
+  "score": {
+   "issues": 5,
+   "caught": 5,
+   "exact_dollars": 5,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 8,
+   "decoys_flagged": [
+    {
+     "quote": "Q-WG-51001",
+     "decoy": "retest_halden"
+    }
+   ],
+   "questions": 2,
+   "questions_found": 2,
+   "questions_missed": [],
+   "extra_questions": [
+    {
+     "quote": "Q-WG-51001",
+     "id": "Q01",
+     "kind": "unreadable",
+     "line": 11
+    }
+   ],
+   "key_savings": 10245.0,
+   "found_savings_on_caught": 10245.0,
+   "gate": "FAIL"
+  },
+  "totals": {
+   "quotes": 16,
+   "quoted": 965508.95,
+   "challenge": 10245.0,
+   "findings": 5,
+   "questions": 3
+  },
+  "seconds": 130.8,
+  "cost_usd": 0.8,
+  "run": "2026-12-23T08:48:47"
+ },
+ {
+  "set": "s14",
+  "role": "unseen, run once",
+  "label": "Harrowgate",
+  "site": "Harrowgate Health Manufacturing",
+  "short": "Harrowgate",
+  "score": {
+   "issues": 10,
+   "caught": 10,
+   "exact_dollars": 10,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 2,
+   "questions_found": 2,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 6318.9,
+   "found_savings_on_caught": 6318.9,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 18,
+   "quoted": 786883.8,
+   "challenge": 6318.9,
+   "findings": 10,
+   "questions": 2
+  },
+  "seconds": 124.9,
+  "cost_usd": 0.78,
+  "run": "2026-12-23T08:48:55"
+ },
+ {
+  "set": "s15",
+  "role": "unseen, run once",
+  "label": "Caldera",
+  "site": "Caldera Peak Pharma",
+  "short": "Caldera",
+  "score": {
+   "issues": 11,
+   "caught": 11,
+   "exact_dollars": 11,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 8,
+   "decoys_flagged": [],
+   "questions": 3,
+   "questions_found": 3,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 23625.0,
+   "found_savings_on_caught": 23625.0,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 20,
+   "quoted": 903877.45,
+   "challenge": 23625.0,
+   "findings": 11,
+   "questions": 3
+  },
+  "seconds": 124.9,
+  "cost_usd": 0.86,
+  "run": "2026-12-23T08:49:02"
+ },
+ {
+  "set": "s16",
+  "role": "unseen, run once",
+  "label": "Fenwick",
+  "site": "Fenwick Solid Dose",
+  "short": "Fenwick",
+  "score": {
+   "issues": 3,
+   "caught": 3,
+   "exact_dollars": 3,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 8,
+   "decoys_flagged": [
+    {
+     "quote": "Q-FW-51009",
+     "decoy": "retest_halden"
+    }
+   ],
+   "questions": 1,
+   "questions_found": 1,
+   "questions_missed": [],
+   "extra_questions": [
+    {
+     "quote": "Q-FW-51009",
+     "id": "Q01",
+     "kind": "unreadable",
+     "line": 12
+    }
+   ],
+   "key_savings": 1475.0,
+   "found_savings_on_caught": 1475.0,
+   "gate": "FAIL"
+  },
+  "totals": {
+   "quotes": 12,
+   "quoted": 435192.8,
+   "challenge": 1475.0,
+   "findings": 3,
+   "questions": 2
+  },
+  "seconds": 94.3,
+  "cost_usd": 0.58,
+  "run": "2026-12-23T08:50:23"
+ },
+ {
+  "set": "s17",
+  "role": "unseen, run once",
+  "label": "Bramblewood",
+  "site": "Bramblewood Pharma",
+  "short": "Bramblewood",
+  "score": {
+   "issues": 10,
+   "caught": 10,
+   "exact_dollars": 10,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 2,
+   "questions_found": 2,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 4235.0,
+   "found_savings_on_caught": 4235.0,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 18,
+   "quoted": 724404.85,
+   "challenge": 4235.0,
+   "findings": 10,
+   "questions": 2
+  },
+  "seconds": 110.3,
+  "cost_usd": 0.77,
+  "run": "2026-12-23T08:50:46"
+ },
+ {
+  "set": "s18",
+  "role": "unseen, run once",
+  "label": "Glenhaven",
+  "site": "Glenhaven Contract Labs",
+  "short": "Glenhaven",
+  "score": {
+   "issues": 11,
+   "caught": 11,
+   "exact_dollars": 11,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [
+    {
+     "quote": "Q-GH-51017",
+     "decoy": "retest_halden"
+    }
+   ],
+   "questions": 3,
+   "questions_found": 3,
+   "questions_missed": [],
+   "extra_questions": [
+    {
+     "quote": "Q-GH-51017",
+     "id": "Q01",
+     "kind": "rule_missing",
+     "line": 11
+    }
+   ],
+   "key_savings": 14417.4,
+   "found_savings_on_caught": 14417.4,
+   "gate": "FAIL"
+  },
+  "totals": {
+   "quotes": 18,
+   "quoted": 1016649.3,
+   "challenge": 14417.4,
+   "findings": 11,
+   "questions": 4
+  },
+  "seconds": 113.3,
+  "cost_usd": 0.79,
+  "run": "2026-12-23T08:50:54"
+ },
+ {
+  "set": "s19",
+  "role": "unseen, run once",
+  "label": "Coralline",
+  "site": "Coralline Pharma Services",
+  "short": "Coralline",
+  "score": {
+   "issues": 15,
+   "caught": 15,
+   "exact_dollars": 15,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 1,
+   "questions_found": 1,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 7382.06,
+   "found_savings_on_caught": 7382.06,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 20,
+   "quoted": 818702.66,
+   "challenge": 7382.06,
+   "findings": 15,
+   "questions": 1
+  },
+  "seconds": 138.8,
+  "cost_usd": 0.87,
+  "run": "2026-12-23T08:51:22"
+ },
+ {
+  "set": "s20",
+  "role": "unseen, run once",
+  "label": "Thistledown",
+  "site": "Thistledown Manufacturing",
+  "short": "Thistledown",
+  "score": {
+   "issues": 12,
+   "caught": 12,
+   "exact_dollars": 12,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [
+    {
+     "quote": "Q-TD-51009",
+     "decoy": "retest_halden"
+    }
+   ],
+   "questions": 1,
+   "questions_found": 1,
+   "questions_missed": [],
+   "extra_questions": [
+    {
+     "quote": "Q-TD-51009",
+     "id": "Q01",
+     "kind": "unreadable",
+     "line": 13
+    }
+   ],
+   "key_savings": 6240.0,
+   "found_savings_on_caught": 6240.0,
+   "gate": "FAIL"
+  },
+  "totals": {
+   "quotes": 16,
+   "quoted": 644245.7,
+   "challenge": 6240.0,
+   "findings": 12,
+   "questions": 2
+  },
+  "seconds": 119.5,
+  "cost_usd": 0.8,
+  "run": "2026-12-23T08:52:24"
+ },
+ {
+  "set": "s21",
+  "role": "unseen, run once",
+  "label": "Alder",
+  "site": "Alder Creek Pharma",
+  "short": "Alder",
+  "score": {
+   "issues": 11,
+   "caught": 10,
+   "exact_dollars": 10,
+   "missed": [
+    {
+     "quote": "Q-AL-51018",
+     "type": "site_error_retest",
+     "saving": 1290.0,
+     "note": "root cause assigned to Site",
+     "line": 13,
+     "code": "S-RET"
+    }
+   ],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 3,
+   "questions_found": 3,
+   "questions_missed": [],
+   "extra_questions": [
+    {
+     "quote": "Q-AL-51018",
+     "id": "Q01",
+     "kind": "unreadable",
+     "line": 13
+    }
+   ],
+   "key_savings": 6180.0,
+   "found_savings_on_caught": 4890.0,
+   "gate": "FAIL"
+  },
+  "totals": {
+   "quotes": 18,
+   "quoted": 785993.85,
+   "challenge": 4890.0,
+   "findings": 10,
+   "questions": 4
+  },
+  "seconds": 104.1,
+  "cost_usd": 0.78,
+  "run": "2026-12-23T08:52:32"
+ },
+ {
+  "set": "s22",
+  "role": "unseen, run once",
+  "label": "Sablewood",
+  "site": "Sablewood Pharma",
+  "short": "Sablewood",
+  "score": {
+   "issues": 12,
+   "caught": 12,
+   "exact_dollars": 12,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 1,
+   "questions_found": 1,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 18450.0,
+   "found_savings_on_caught": 18450.0,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 18,
+   "quoted": 792181.7,
+   "challenge": 18450.0,
+   "findings": 12,
+   "questions": 1
+  },
+  "seconds": 130.3,
+  "cost_usd": 0.87,
+  "run": "2026-12-23T08:53:05"
  }
 ]

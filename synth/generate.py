@@ -98,6 +98,9 @@ ISSUES = ["cu_not_required", "micro_not_due", "dis_over", "pv_commercial", "abov
 EXTRA = ["micro_not_due", "dis_over", "above_rate", "duplicate", "cu_not_required"]
 DECOYS = ["cu_required", "micro_due", "micro_due_change", "expedite_requested", "increase_applied", "retest_halden", "pv_validation"]
 QUESTIONS = ["sop_line", "kf_line", "price_term"]
+from portfolio import PORTFOLIO  # noqa: E402  (22 more fictional sites)
+SETS.update(PORTFOLIO)
+
 CC_DESC = ["Granulation end-point change", "Compression force range update", "Blend time change", "Coating pan load change"]
 
 
@@ -171,7 +174,7 @@ def simulate(cfg, rng: random.Random):
         if gap > 0:
             hd[:3] = [x - timedelta(days=gap) for x in hd[:3]]
         pd = [PLAN_START + timedelta(days=2 * k + rng.randrange(0, 3))]
-        for _ in range(PLANNED_PER_PRODUCT - 1):
+        for _ in range(cfg.get("planned", PLANNED_PER_PRODUCT) - 1):
             pd.append(pd[-1] + timedelta(days=rng.randrange(17, 23)))
         out = []
         for i, dt in enumerate(hd + pd):
@@ -274,7 +277,7 @@ def assign(cfg, rng: random.Random):
         for l in planned:
             if l.btype == "process validation":
                 l.tags.append("pv_validation")
-        tags = ISSUES + EXTRA + [d for d in DECOYS if d != "pv_validation"] + QUESTIONS
+        tags = cfg.get("issues", ISSUES) + cfg.get("extra", EXTRA) + [d for d in DECOYS if d != "pv_validation"] + cfg.get("questions", QUESTIONS)
         rng.shuffle(tags)
         first = ("price_term", "micro_due_change", "early_increase", "increase_applied", "micro_due", "cu_required", "cu_not_required")
         tags.sort(key=lambda t: t not in first)
@@ -302,7 +305,7 @@ def build_quote(cfg, l: Lot, rng: random.Random, devs: list, reqs: list, lots: d
     conv_price = money(conv * m)
     if l.product == cfg["increase"][0] and l.mfg >= INCREASE_EFF:
         conv_price = money(cfg["increase"][1] * m)
-    p = lambda c: money((TESTS.get(c) or OTHER.get(c))[1] * m)
+    p = lambda c: money(cfg["prices"][c]) if "prices" in cfg else money((TESTS.get(c) or OTHER.get(c))[1] * m)
     mats_cost = money(round(mats * m * rng.uniform(0.94, 1.08), 0))
     A = [{"code": f"M-{code}", "desc": f"Manufacturing conversion, {name}, {size:,} units", "qty": 1, "unit": conv_price}]
     B = [{"code": "P-PKG", "desc": OTHER["P-PKG"][0], "qty": kbottles, "unit": p("P-PKG")}]
@@ -406,7 +409,7 @@ def doc(title, body):
 def agreement(cfg) -> str:
     v, m = cfg["variant"], cfg["mult"]
     conv = "".join(f"<tr><td>M-{p[0]}</td><td>Manufacturing conversion, {p[1]}, {p[4]:,} units</td><td>per lot</td><td class='r'>{usd(money(p[3] * m))}</td></tr>" for p in cfg["products"])
-    other = "".join(f"<tr><td>{c}</td><td>{n}</td><td>{u}</td><td class='r'>{usd(money(pr * m))}</td></tr>" for c, (n, pr, u) in {**{"P-PKG": OTHER["P-PKG"]}, **TESTS, "S-PVX": OTHER["S-PVX"], "S-RET": OTHER["S-RET"]}.items())
+    other = "".join(f"<tr><td>{c}</td><td>{n}</td><td>{u}</td><td class='r'>{usd(money(cfg['prices'][c] if 'prices' in cfg else pr * m))}</td></tr>" for c, (n, pr, u) in {**{"P-PKG": OTHER["P-PKG"]}, **TESTS, "S-PVX": OTHER["S-PVX"], "S-RET": OTHER["S-RET"]}.items())
     return doc("MSA", f"""<div class='hdr'><b>MANUFACTURING AND SUPPLY AGREEMENT</b><span>Agreement No. MSA-{cfg['prefix']}-2025-01</span></div>
 <p>This Manufacturing and Supply Agreement is between Halden Consumer Health, Inc. ("Halden") and {cfg['site']} ("Site"), {cfg['city']}, effective January 1, 2025.</p>
 <h2>1. Scope</h2><p>Site manufactures, packages and release-tests Halden products under the approved master batch record and the testing protocol approved by Halden for each product. Where this Agreement and a testing protocol conflict on what testing is required, the testing protocol governs.</p>
@@ -581,6 +584,7 @@ def main():
     key["summary"] = {"quotes": len(planned), "issues": sum(len(v["issues"]) for v in allq), "savings": money(sum(i["saving"] for v in allq for i in v["issues"])),
                       "decoys": sum(len(v["decoys"]) for v in allq), "questions": sum(len(v["questions"]) for v in allq),
                       "quoted_total": money(sum(v["total"] for v in allq)), "quotes_with_issues": sum(1 for v in allq if v["issues"])}
+    (out / "site.json").write_text(json.dumps({k: cfg.get(k) for k in ("site", "short", "city", "prefix", "am", "tier", "style")}, indent=1))
     (ROOT / "eval").mkdir(exist_ok=True)
     (ROOT / "eval" / f"{a.set}_answer_key.json").write_text(json.dumps(key, indent=2))
     print(a.set, key["summary"], "pdfs:", len(list(out.rglob("*.pdf"))))

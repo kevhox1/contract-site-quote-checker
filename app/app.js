@@ -6,7 +6,7 @@ const atStake = r => r.questions.reduce((a, x) => a + (x.amount || 0), 0);
 const usd2 = x => '$' + Number(x).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
 const dt = s => s ? new Date(s + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}) : '';
 const pct1 = (a, b) => b ? (Math.round(1000 * a / b) / 10) : 0;
-const S = {set: null, data: null, index: [], filter: null, sel: null, cur: null, view: null};
+const S = {set: null, data: null, index: [], P: null, psort: 'challenge', bprod: null, filter: null, sel: null, cur: null, view: null};
 const DOC = f => { const p = String(f || '').replace(/\.pdf$/, '').split('_'); return p[1] === 'Amendment' ? `${p[0]} Amendment ${p[2]}` : p[0]; };
 const pdf = (folder, file, page) => ['data', S.set, folder, file].map(encodeURIComponent).join('/') + (page ? '#page=' + encodeURIComponent(page) : '');
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
@@ -58,7 +58,7 @@ function renderOverview() {
   const withF = R.filter(r => r.findings.length).length, flagged = R.length - clean;
   const respond = R.map(r => r.respond_by).filter(Boolean).sort()[0];
   const starts = R.map(r => r.planned_start).sort();
-  $('o-kicker').textContent = `${D.site.name} · quote package for lots starting ${dt(starts[0])} to ${dt(starts[starts.length - 1])}`;
+  $('o-kicker').innerHTML = `<a href="#portfolio">Portfolio</a> · ${esc(D.site.name)}${D.city ? ', ' + esc(D.city) : ''} · lots starting ${dt(starts[0])} to ${dt(starts[starts.length - 1])}`;
   const stake = R.reduce((a, r) => a + atStake(r), 0);
   $('o-title').innerHTML = `Found <span class="bad nw">${usd2(T.challenge)}</span> to correct before the POs go out`;
   $('o-sub').textContent = `The site sent ${T.quotes} quotes worth ${usd2(T.quoted)}, one per planned lot, and every line was checked against the supply agreement, Schedule A and the testing protocols. ${clean} quotes can be approved as written. ${flagged} need a change first: ${withF} ${withF === 1 ? 'has' : 'have'} lines to correct${flagged > withF ? ` and ${flagged - withF} ${flagged - withF === 1 ? 'has' : 'have'} only a question` : ''} (${plural(T.questions, 'question')} in all${stake ? `, with ${usd2(stake)} more under question` : ''}). Each correction cites the clause, lot record or quote line behind it.`;
@@ -252,34 +252,126 @@ function renderMethod() {
     ['Code', 'Work out each lot, check every line', 'Release history, change controls, the deviation log and the expedite log decide what each lot needs. Code does every dollar of math.'],
     ['Model + code', 'Draft the letter', 'A summary, likely causes, talking points and one letter to the site. Code rejects any amount, document, section, lot, line or count that is not in the findings.']
   ].map(([w, t, p]) => `<li><span class="who">${esc(w)}</span><b>${esc(t)}</b><p>${esc(p)}</p></li>`).join('');
-  $('m-res').innerHTML = '<thead><tr><th>Sample</th><th>Role</th><th class="num">Overcharges caught</th><th class="num">Exact $</th><th class="num">Allowed, wrongly flagged</th><th class="num">Other wrong</th><th class="num">Questions</th><th class="num">Extra questions</th><th class="num">Time</th><th class="num">Cost</th></tr></thead><tbody>' +
-    S.index.map(x => { const s = x.score; return `<tr><td data-l="Site">${esc(x.site)}</td><td data-l="Role">${esc(x.role)}</td><td class="num" data-l="Caught">${s.caught} of ${s.issues}</td><td class="num" data-l="Exact to the cent">${s.exact_dollars} of ${s.issues}</td><td class="num" data-l="Allowed charges wrongly flagged">${s.decoys_flagged.length} of ${s.decoys}</td><td class="num" data-l="Other wrong findings">${s.false_positives.length}</td><td class="num" data-l="Questions found">${s.questions_found} of ${s.questions}</td><td class="num" data-l="Unneeded questions">${s.extra_questions.length}</td><td class="num" data-l="Run time">${Math.round(x.seconds)} s</td><td class="num" data-l="Cost">${usd2(x.cost_usd)}</td></tr>`; }).join('') + '</tbody>';
-  const blind = S.index.find(x => x.set === 'blind');
-  const k = S.data.key_summary;
+  $('m-res').innerHTML = '<thead><tr><th>Site</th><th>Role</th><th class="num">Overcharges caught</th><th class="num">Exact $</th><th class="num">Allowed, wrongly flagged</th><th class="num">Other wrong</th><th class="num">Questions</th><th class="num">Extra questions</th><th class="num">Time</th><th class="num">Cost</th></tr></thead><tbody>' +
+    S.index.map(x => { const s = x.score; return `<tr><td data-l="Site">${esc(x.site)}</td><td data-l="Role">${esc(x.role)}</td><td class="num" data-l="Caught">${s.caught} of ${s.issues}</td><td class="num" data-l="Exact to the cent">${s.exact_dollars} of ${s.issues}</td><td class="num" data-l="Allowed charges wrongly flagged">${s.decoys_flagged.length} of ${s.decoys}</td><td class="num" data-l="Other wrong findings">${s.false_positives.length}</td><td class="num" data-l="Questions found">${s.questions_found} of ${s.questions}</td><td class="num" data-l="Unneeded questions">${s.extra_questions.length}</td><td class="num" data-l="Run time">${Math.round(x.seconds)} s</td><td class="num" data-l="Cost">${usd2(x.cost_usd)}</td></tr>`; }).join('') + '</tbody>' +
+    (S.P ? (pt => `<tfoot><tr><td data-l="Total">All ${pt.unseen_sites} unseen sites</td><td data-l="Role">run once each</td><td class="num" data-l="Caught">${pt.caught} of ${pt.issues}</td><td class="num" data-l="Exact to the cent">${pt.exact_dollars} of ${pt.issues}</td><td class="num" data-l="Allowed charges wrongly flagged">${pt.decoys_flagged} of ${pt.decoys}</td><td class="num" data-l="Other wrong findings">${pt.false_positives}</td><td class="num" data-l="Questions found">${pt.questions_found} of ${pt.questions}</td><td class="num" data-l="Unneeded questions">${pt.extra_questions}</td><td class="num" data-l="Run time">${Math.round(pt.seconds / 60)} min</td><td class="num" data-l="Cost">${usd2(pt.cost_usd)}</td></tr></tfoot>`)(S.P.test) : '');
+  const k = S.data.key_summary, pt = S.P ? S.P.test : null, PT = S.P ? S.P.totals : null;
   $('m-notes').innerHTML = `<div class="mnotes">
     <article class="card"><h2>How it was tested</h2><ul>
-      <li>Each data set has ${k.quotes} quotes with ${k.issues} planted overcharges across ${k.types || 11} types, ${k.decoys} allowed charges that look wrong, and ${k.questions} open questions. The answer key is never shown to the model.</li>
-      <li>The allowed charges: HPLC content uniformity in the first 3 lots after a change and on every lot of a low-dose product, micro on the 10th lot and on the first lot after a change, a requested expedite, the amended conversion price after its effective date, a retest whose root cause is Halden's, and validation support on the 3 lots of a validation protocol.</li>
-      <li>The Brightwater set was built alongside the tool. ${blind ? 'The Northfield set has a different site, products, prices (7% higher), clause wording and placement of issues, and was run once after the tool was final, with no changes after.' : 'A blind set with a different site is held out and has not been run yet.'} Both come from the same generator and issue types, so the blind test checks reading and rule-following on unseen documents, not new kinds of error.</li>
+      ${pt ? `<li>${PT.sites} fictional contract sites, ${PT.quotes} quotes. Sites differ in products (2 to 4 of ${PT.products}), prices, package size, clause wording and how many errors they make. Each package plants overcharges from 11 types, allowed charges that look wrong, and open questions. The answer key is never shown to the model.</li>
+      <li>Brightwater was built alongside the tool. The other ${pt.unseen_sites} sites were each run once after the tool was frozen, with no changes after. On those ${pt.unseen_sites}: <b>${pt.caught} of ${pt.issues} planted overcharges caught</b> (${pt.exact_dollars} exact to the cent), ${pt.decoys_flagged} of ${pt.decoys} allowed charges wrongly flagged, ${pt.false_positives} other wrong findings, ${pt.questions_found} of ${pt.questions} questions raised, ${pt.extra_questions} unneeded questions. ${pt.gates_passed} of ${pt.unseen_sites} sites passed every check.</li>` :
+      `<li>This data set has ${k.quotes} quotes with ${k.issues} planted overcharges, ${k.decoys} allowed charges that look wrong, and ${k.questions} open questions.</li>`}
+      <li>The allowed charges: HPLC content uniformity in the first 3 lots after a change and on every lot of a low-dose product, micro on the 10th lot and on the first lot after a change, a requested expedite, the amended conversion price after its effective date, a retest whose root cause is Halden's, and validation support on the lots of a validation protocol.</li>
+      <li>Every site comes from the same generator and issue types, so the unseen sites test reading and rule-following on new documents, not new kinds of error.</li>
       <li>A planted overcharge counts only if the tool finds the same quote, line, type and dollars. An allowed charge counts as wrongly flagged if the tool challenges it or asks about it. Any other finding or question also fails the test.</li>
     </ul></article>
     <article class="card"><h2>Design choices and limits</h2><ul>
       <li>A test the protocol does not list goes to the site as a question, not a challenge: the site may hold a written revision the documents here do not show.</li>
       <li>Materials are a pass-through at supplier cost. The tool checks the handling fee, not the supplier invoices; those are checked when the invoice arrives.</li>
       <li>Every document is synthetic. Real quotes are messier: scanned PDFs, free-text lines, bundled prices.</li>
+      ${pt && pt.extra_questions ? `<li>Weak spot found in testing: investigation and retest lines. On the unseen sites, all ${pt.extra_questions} unneeded questions${pt.issues > pt.caught ? ` and the ${pt.issues - pt.caught} missed overcharge` : ''} were retest lines the checker held for a person, either because it could not match the printed line or because the deviation log named the cause differently from the clause ("Halden-supplied material" against "a material Halden supplied"). It held them instead of guessing. The next fix matches retest lines on the deviation number.</li>` : ''}
       <li>It never approves, rejects or sends a quote, and it never contacts the site. A person reviews every line.</li>
     </ul></article></div>`;
 }
 
+// ---------- portfolio ----------
+const SHORT = {cu_not_required: 'HPLC CU not required', micro_not_due: 'Micro test not due', dis_over: 'Extra dissolution stages', pv_commercial: 'Validation support, commercial lot',
+  missing_required: 'Required test missing', above_rate: 'Above Schedule A', early_increase: 'Increase before effective date', handling_over: 'Handling fee above 5%',
+  expedite_unrequested: 'Expedite not requested', expedite_over: 'Expedite above 25%', duplicate: 'Duplicate line', math_error: 'Amount ≠ qty × price', qty_over: 'Per-lot item charged twice',
+  site_error_retest: 'Retest for a site error'};
+const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v) + '%';
+const pctS = (a, b) => b ? `${(100 * a / b).toFixed(1)}%` : '–';
+function siteSort(xs, k) {
+  const f = {name: x => x.short, quoted: x => -x.quoted, challenge: x => -x.challenge, rate: x => -x.challenge / x.quoted, fpa: x => x.clean / x.quotes, epl: x => -x.findings / x.lines}[k] || (x => -x.challenge);
+  return [...xs].sort((a, b) => { const p = f(a), q = f(b); return typeof p === 'string' ? p.localeCompare(q) : p - q; });
+}
+function renderPortfolio() {
+  const P = S.P, T = P.totals, X = P.sites, pt = P.test;
+  $('p-kicker').textContent = 'Halden Consumer Health · external manufacturing portfolio · quote packages for 2027 lots';
+  $('p-title').innerHTML = `Found <span class="bad nw">${usd0(T.challenge)}</span> to correct across ${T.sites} contract sites`;
+  $('p-sub').textContent = `${T.sites} sites sent ${T.quotes} quotes worth ${usd0(T.quoted)} for ${T.products} products. Every line was checked against that site's supply agreement, Schedule A and testing protocols before the POs go out. ${T.clean} quotes can be approved as written; the rest need a revised quote or an answer first.`;
+  $('p-cta').innerHTML = `<a class="btn primary" href="#site/${encodeURIComponent(siteSort(X, 'challenge')[0].set)}">Open the site with the most to correct</a> <a class="btn" href="#bench">Compare prices across sites</a>`;
+  $('p-stats').innerHTML = [
+    ['Contract sites', T.sites], ['Quotes checked', T.quotes], ['Approve as written', `${T.clean} (${pctS(T.clean, T.quotes)})`],
+    ['Lines to correct', `${T.findings} of ${T.lines.toLocaleString('en-US')}`], ['Overcharge rate', pctS(T.challenge, T.quoted) + ' of quoted'], ['Questions for the sites', T.questions]
+  ].map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
+  // three insights, all computed from the findings and Schedule A prices
+  const top = siteSort(X, 'challenge'), top5 = top.slice(0, 5).reduce((a, x) => a + x.challenge, 0);
+  const cat = {}; X.forEach(x => Object.entries(x.by_cat).forEach(([c, v]) => { cat[c] = cat[c] || {n: 0, s: 0}; cat[c].n += v.n; cat[c].s += v.s; }));
+  const [c1, cv] = Object.entries(cat).sort((a, b) => b[1].n - a[1].n)[0];
+  const multi = Object.entries(P.bench).filter(([, b]) => b.sites.length > 1).sort((a, b) => b[1].spread_pct - a[1].spread_pct);
+  const [bc, bb] = multi[0] || [];
+  $('p-insights').innerHTML = `<p class="kicker">What stands out</p><ul class="ins">
+    <li><b>${pctS(top5, T.challenge)} of the money sits at 5 sites.</b> ${esc(top.slice(0, 5).map(x => x.short).join(', '))}. Start the reviews there.</li>
+    <li><b>${esc(c1)} is the most common error</b>: ${cv.n} of ${T.findings} lines, ${usd0(cv.s)}. It repeats across sites, so a fix in the quoting rules pays back everywhere.</li>
+    ${bb ? `<li><b>${esc(bb.name)} costs ${bb.spread_pct}% more at the highest-cost site than at the lowest.</b> ${bb.sites.length} sites make it. <a href="#bench/${encodeURIComponent(bc)}">See the benchmark</a></li>` : ''}</ul>`;
+  $('p-sites-note').textContent = `Overcharge rate: dollars to correct as a share of dollars quoted. First-pass approval: quotes that can be approved as written. Checker result: planted errors caught on that site's package, scored against an answer key the model never sees; "held for review" marks an item the checker sent to a person when it did not need to. Select a site to open its quotes.`;
+  renderSiteTable();
+  // heat map: sites x error types
+  const types = P.categories.flatMap(c => Object.keys(SHORT).filter(t => P.category_of[t] === c && X.some(x => x.by_type[t])));
+  const max = Math.max(1, ...X.flatMap(x => types.map(t => (x.by_type[t] || {}).n || 0)));
+  const ord = siteSort(X, 'challenge');
+  const span = P.categories.map(c => [c, types.filter(t => P.category_of[t] === c).length]).filter(([, n]) => n);
+  $('p-heat').innerHTML = `<thead><tr><th rowspan="2" class="hs">Site</th>${span.map(([c, n]) => `<th colspan="${n}" class="hc">${esc(c)}</th>`).join('')}<th rowspan="2" class="num">Total</th></tr>
+    <tr>${types.map(t => `<th class="ht" title="${esc(P.labels[t] || t)}">${esc(SHORT[t] || t)}</th>`).join('')}</tr></thead><tbody>` +
+    ord.map(x => `<tr><th class="hs"><a href="#site/${encodeURIComponent(x.set)}">${esc(x.short)}</a></th>${types.map(t => {
+      const v = x.by_type[t]; if (!v) return '<td class="h0"></td>';
+      const a = Math.round(18 + 70 * v.n / max);
+      return `<td style="--a:${a}%" class="${a > 55 ? 'hd' : ''}" title="${esc(x.short)} · ${esc(P.labels[t] || t)}: ${plural(v.n, 'line')}, ${usd2(v.s)}">${v.n}</td>`;
+    }).join('')}<td class="num">${x.findings}</td></tr>`).join('') + '</tbody>';
+}
+function renderSiteTable() {
+  const X = siteSort(S.P.sites, S.psort || 'challenge');
+  const th = (k, l, n) => `<th${n ? ' class="num"' : ''}><button type="button" class="sortb" data-sort="${k}" aria-pressed="${(S.psort || 'challenge') === k}">${l}</button></th>`;
+  $('p-sites').innerHTML = `<thead><tr>${th('name', 'Site')}<th>Products</th><th class="num">Quotes</th>${th('quoted', 'Quoted', 1)}${th('challenge', 'To correct', 1)}${th('rate', 'Overcharge rate', 1)}${th('fpa', 'First-pass approval', 1)}${th('epl', 'Lines in error', 1)}<th>Main error type</th><th class="num">Checker result</th></tr></thead><tbody>` +
+    X.map(x => { const s = x.score; return `<tr class="go" data-site="${esc(x.set)}"><td data-l="Site"><a href="#site/${encodeURIComponent(x.set)}">${esc(x.short)}</a><span class="note"> · ${esc(x.city || '')}</span>${x.set === 'dev' ? '<span class="note"> · built against</span>' : ''}</td>
+      <td data-l="Products" title="${esc(Object.values(x.product_names).join(', '))}">${esc(x.products.join(', '))}</td><td class="num" data-l="Quotes">${x.quotes}</td><td class="num" data-l="Quoted">${usd0(x.quoted)}</td>
+      <td class="num" data-l="To correct">${x.challenge ? '−' + usd2(x.challenge) : '–'}</td><td class="num" data-l="Overcharge rate">${pctS(x.challenge, x.quoted)}</td>
+      <td class="num" data-l="First-pass approval">${x.clean} of ${x.quotes} (${pctS(x.clean, x.quotes)})</td><td class="num" data-l="Lines in error">${x.findings} of ${x.lines}</td>
+      <td data-l="Main error type">${esc(x.top_cat || '–')}</td><td class="num" data-l="Checker result"><span class="chip ${s.gate === 'PASS' ? 'ok' : 'ask'}">${s.caught} of ${s.issues} caught${s.gate === 'PASS' ? '' : ` · ${Math.max(s.decoys_flagged, s.extra_questions) + s.false_positives} held for review`}</span></td></tr>`; }).join('') + '</tbody>';
+}
+
+// ---------- benchmarks ----------
+function renderBench(code) {
+  const P = S.P, B = P.bench;
+  const multi = Object.entries(B).filter(([, b]) => b.sites.length > 1).sort((a, b) => b[1].sites.length - a[1].sites.length || b[1].spread_pct - a[1].spread_pct);
+  if (!code || !B[code] || B[code].sites.length < 2) code = (multi[0] || [])[0];
+  S.bprod = code;
+  $('b-sub').textContent = `Prices as the checker read them from each site's Schedule A, for the ${multi.length} products made at more than one of the ${P.totals.sites} sites. Prices differ for real reasons: batch size, equipment, region and volume commitments. A gap is a question for the next price review or a backup-site decision, not a saving by itself.`;
+  $('b-spread').innerHTML = `<thead><tr><th>Product</th><th class="num">Sites</th><th class="num">Lowest</th><th class="num">Median</th><th class="num">Highest</th><th class="num">Spread</th></tr></thead><tbody>` +
+    multi.map(([c, b]) => `<tr class="go" data-prod="${esc(c)}" aria-selected="${c === code}"><td data-l="Product"><a href="#bench/${encodeURIComponent(c)}">${esc(b.name)}</a></td><td class="num" data-l="Sites">${b.sites.length}</td><td class="num" data-l="Lowest">${usd2(b.low)}</td><td class="num" data-l="Median">${usd2(b.median)}</td><td class="num" data-l="Highest">${usd2(b.high)}</td><td class="num" data-l="Spread">${b.spread_pct}%</td></tr>`).join('') + '</tbody>';
+  if (!code) return;
+  const b = B[code], mx = Math.max(...b.sites.map(x => x.total_per_k)) * 1.04;
+  $('b-prod-h').innerHTML = `${esc(b.name)}: site cost per 1,000 units`;
+  $('b-bars').innerHTML = `<div class="bench" role="img" aria-label="${esc(b.name)}: site cost per 1,000 units at ${b.sites.length} sites; the table below has the values">` +
+    b.sites.map(x => `<a class="brow2" href="#site/${encodeURIComponent(x.set)}" title="${esc(x.short)}: ${usd2(x.total_per_k)} per 1,000 units (${sgn(x.vs_median_pct)} vs median)"><span class="lab">${esc(x.short)}</span><span class="track"><i style="width:${100 * x.total_per_k / mx}%"></i><b class="med" style="left:${100 * b.median / mx}%"></b></span><span class="num">${usd2(x.total_per_k)}</span></a>`).join('') +
+    `<p class="note legend"><span class="medkey"></span> Portfolio median for this product: ${usd2(b.median)} per 1,000 units</p></div>` +
+    (hi => `<p class="take">Highest-cost site: <b>${esc(hi.short)}</b>, ${sgn(hi.vs_median_pct)} against the median and ${usd0((hi.total_per_k - b.low) * hi.units / 1000)} a lot above the lowest-cost site. Raise it at ${esc(hi.short)}'s next price review, and check whether ${esc(b.sites[0].short)} has capacity as a backup site.</p>`)(b.sites[b.sites.length - 1]);
+  $('b-table').innerHTML = `<thead><tr><th>Site</th><th class="num">Batch size</th><th class="num">Conversion per lot</th><th class="num">Packaging per lot</th><th class="num">Routine testing per lot</th><th class="num">Site cost per 1,000 units</th><th class="num">vs median</th></tr></thead><tbody>` +
+    b.sites.map(x => `<tr><td data-l="Site"><a href="#site/${encodeURIComponent(x.set)}">${esc(x.short)}</a></td><td class="num" data-l="Batch size">${x.units.toLocaleString('en-US')}</td><td class="num" data-l="Conversion per lot">${usd0(x.conv)}${x.conv_new ? `<span class="note"> → ${usd0(x.conv_new)} from ${dt(x.conv_new_from)}</span>` : ''}</td><td class="num" data-l="Packaging per lot">${usd0(x.pkg_per_lot)}</td><td class="num" data-l="Routine testing per lot">${usd0(x.testing_per_lot)}</td><td class="num" data-l="Per 1,000 units"><b>${usd2(x.total_per_k)}</b></td><td class="num" data-l="vs median">${sgn(x.vs_median_pct)}</td></tr>`).join('') + '</tbody>';
+  const TI = P.test_prices, tmax = Math.max(...TI.sites.map(x => x.index)) * 1.04;
+  $('b-tindex').innerHTML = '<div class="bench">' + TI.sites.map(x => `<a class="brow2" href="#site/${encodeURIComponent(x.set)}" title="${esc(x.short)}: index ${x.index}"><span class="lab">${esc(x.short)}</span><span class="track"><i style="width:${100 * x.index / tmax}%"></i><b class="med" style="left:${100 * 100 / tmax}%"></b></span><span class="num">${x.index}</span></a>`).join('') + '<p class="note legend"><span class="medkey"></span> 100 = portfolio median</p></div>';
+  $('b-tprices').innerHTML = `<thead><tr><th>Site</th>${TI.codes.map(c => `<th class="num" title="${esc(TI.names[c] || c)}">${esc(c)}</th>`).join('')}<th class="num">Index</th></tr></thead><tbody>` +
+    `<tr class="medrow"><td>Median</td>${TI.codes.map(c => `<td class="num">${usd0(TI.median[c])}</td>`).join('')}<td class="num">100</td></tr>` +
+    TI.sites.map(x => `<tr><td>${esc(x.short)}</td>${TI.codes.map(c => `<td class="num">${x.prices[c] != null ? usd0(x.prices[c]) : '–'}</td>`).join('')}<td class="num">${x.index}</td></tr>`).join('') + '</tbody>';
+}
+
 // ---------- routing ----------
-const VIEWS = ['overview', 'quotes', 'note', 'rules', 'method'];
+const VIEWS = ['portfolio', 'bench', 'overview', 'quotes', 'note', 'rules', 'method'];
 function route() {
-  if (!S.data) return;
-  const h = location.hash.slice(1) || 'overview';
+  const h = location.hash.slice(1) || 'portfolio';
   const [view, arg] = h.split('/');
-  const v = view === 'quote' ? 'quotes' : (VIEWS.includes(view) ? view : 'overview');
   if (view === 'main') return;
-  if (view && view !== 'quote' && !VIEWS.includes(view)) { location.replace('#overview'); return; }
+  if (view === 'site') {
+    const s = decodeURIComponent(arg || '');
+    if (!S.index.some(x => x.set === s)) { location.replace('#portfolio'); return; }
+    if (S.set !== s || !S.data) { $('set').value = s; load(s, 'overview'); } else { history.replaceState(null, '', '#overview'); route(); }
+    return;
+  }
+  const v = view === 'quote' ? 'quotes' : (VIEWS.includes(view) ? view : 'portfolio');
+  if (view && view !== 'quote' && !VIEWS.includes(view)) { location.replace('#portfolio'); return; }
+  if (['portfolio', 'bench'].includes(v) ? !S.P : !S.data) return;
+  if (v === 'bench' && (arg ? decodeURIComponent(arg) : S.bprod) !== S.bprod) renderBench(decodeURIComponent(arg));
   document.querySelectorAll('.view').forEach(s => s.hidden = s.id !== 'v-' + v);
   document.querySelectorAll('#tabs a').forEach(a => { if (a.getAttribute('href') === '#' + v) { a.setAttribute('aria-current', 'page'); a.scrollIntoView({inline: 'nearest', block: 'nearest'}); } else a.removeAttribute('aria-current'); });
   let key = v;
@@ -303,7 +395,11 @@ document.addEventListener('click', e => {
   if (sk) { e.preventDefault(); $('main').focus(); return; }
   const fb = e.target.closest('button.fixb');
   if (fb) { S.sel = +fb.dataset.line; renderQuote(S.cur); const row = $('q-lines').querySelector(`tr[data-line="${S.sel}"]`); if (row) row.focus({preventScroll: true}); $(innerWidth < 1040 ? 'q-panel' : 'q-lines').scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
+  const sb = e.target.closest('button.sortb');
+  if (sb) { S.psort = sb.dataset.sort; renderSiteTable(); const again = $('p-sites').querySelector(`button[data-sort="${S.psort}"]`); if (again) again.focus(); return; }
   const tr = e.target.closest('tr.go');
+  if (tr && tr.dataset.site && !e.target.closest('a')) { location.hash = 'site/' + encodeURIComponent(tr.dataset.site); return; }
+  if (tr && tr.dataset.prod && !e.target.closest('a')) { location.hash = 'bench/' + encodeURIComponent(tr.dataset.prod); return; }
   if (tr && tr.dataset.q && !e.target.closest('a')) { location.hash = 'quote/' + encodeURIComponent(tr.dataset.q); return; }
   if (tr && tr.dataset.line) {
     S.sel = +tr.dataset.line; renderQuote(S.cur);
@@ -322,12 +418,13 @@ $('n-copy').addEventListener('click', async () => {
   catch (err) { const r = document.createRange(); r.selectNodeContents($('n-body')); getSelection().removeAllRanges(); getSelection().addRange(r); $('n-copy').textContent = 'Press Ctrl+C or Cmd+C'; }
   setTimeout(() => $('n-copy').textContent = 'Copy as text', 1600);
 });
-$('set').addEventListener('change', e => load(e.target.value));
+$('set').addEventListener('change', e => { const v = (location.hash.slice(1) || 'portfolio').split('/')[0]; load(e.target.value, ['portfolio', 'bench'].includes(v) ? 'overview' : null); });
 window.addEventListener('hashchange', route);
 
-async function load(set) {
+async function load(set, go) {
   S.set = set; S.filter = null; S.sel = null; S.cur = null; S.view = null;
-  $('loading').hidden = false; $('loading').textContent = 'Loading the run…';
+  const cv = (location.hash.slice(1) || 'portfolio').split('/')[0];
+  if (!['portfolio', 'bench'].includes(cv) || go) { $('loading').hidden = false; $('loading').textContent = 'Loading the site…'; document.querySelectorAll('.view').forEach(s => s.hidden = true); }
   try {
     const r = await fetch(`app/data/${encodeURIComponent(set)}.json`);
     if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -338,7 +435,8 @@ async function load(set) {
     }
     $('loading').hidden = true;
     const h = location.hash.slice(1);
-    if (h.startsWith('quote/') && !S.data.results.some(x => x.quote_no === decodeURIComponent(h.split('/')[1]))) location.replace('#quotes');
+    if (go) history.replaceState(null, '', '#' + go);
+    else if (h.startsWith('quote/') && !S.data.results.some(x => x.quote_no === decodeURIComponent(h.split('/')[1]))) history.replaceState(null, '', '#quotes');
     route();
   } catch (err) { $('loading').textContent = 'Could not load the run (' + err.message + '). Reload the page to try again.'; }
 }
@@ -348,8 +446,19 @@ async function load(set) {
     if (!r.ok) throw new Error('HTTP ' + r.status);
     S.index = await r.json();
   } catch (err) { $('loading').textContent = 'Could not load the list of runs (' + err.message + '). Reload the page to try again.'; return; }
-  $('set').innerHTML = S.index.map(x => `<option value="${esc(x.set)}">${esc(x.label)}</option>`).join('');
-  const pref = (S.index.find(x => x.set === 'blind') || S.index[0] || {}).set;
-  if (pref) { $('set').value = pref; load(pref); }
+  const opt = x => `<option value="${esc(x.set)}">${esc(x.label)}</option>`;
+  const built = S.index.filter(x => x.set === 'dev'), unseen = S.index.filter(x => x.set !== 'dev').sort((a, b) => a.short.localeCompare(b.short));
+  $('set').innerHTML = `<optgroup label="Built against">${built.map(opt).join('')}</optgroup><optgroup label="Unseen, run once">${unseen.map(opt).join('')}</optgroup>`;
+  try {
+    const r = await fetch('app/data/portfolio.json');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    S.P = await r.json();
+    renderPortfolio(); renderBench();
+  } catch (err) { $('v-portfolio').insertAdjacentHTML('afterbegin', `<p class="note">The portfolio could not be loaded: ${esc(err.message)}</p>`); }
+  const h0 = location.hash.slice(1);
+  const want = h0.startsWith('site/') ? decodeURIComponent(h0.split('/')[1]) : null;
+  const pref = (S.index.find(x => x.set === want) || S.index.find(x => x.set === 'blind') || S.index[0] || {}).set;
+  if (!h0 || h0.startsWith('portfolio') || h0.startsWith('bench')) { $('loading').hidden = true; route(); }
+  if (pref) { $('set').value = pref; load(pref, want ? 'overview' : null); }
 })();
 })();

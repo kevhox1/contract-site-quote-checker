@@ -259,3 +259,36 @@ main:focus,h1:focus{outline:none}
 .panel h2,.panel p{overflow-wrap:anywhere}
 .panel .mono{white-space:nowrap}
 @media(max-width:700px){.letter .tbl.stack td{white-space:normal;overflow-wrap:anywhere}.letter .tbl.stack td.nw{white-space:normal}}
+/* portfolio */
+.insights{background:var(--paper);border-radius:12px;padding:18px 20px}
+.ins{margin:0;padding-left:18px;display:grid;gap:10px;font-size:15px}
+.ins b{font-weight:600}
+.sortb{all:unset;cursor:pointer;font:inherit;color:inherit}
+.sortb[aria-pressed=true]{text-decoration:underline;text-underline-offset:3px}
+.sortb:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.heat{border-collapse:separate;border-spacing:2px;font-size:14px;min-width:760px}
+.heat th{font-weight:500;color:var(--soft);font-size:12.5px;text-align:center;padding:4px}
+.heat .hc{border-bottom:1px solid var(--rule);color:var(--ink);font-weight:600}
+.heat .ht{max-width:92px;vertical-align:bottom;line-height:1.2}
+.heat .hs{text-align:left;white-space:nowrap;color:var(--ink);font-size:14px;padding-right:10px}
+.heat td{text-align:center;padding:6px 4px;border-radius:4px;min-width:40px;background:color-mix(in oklab,var(--bad) var(--a,0%),var(--bg));font-variant-numeric:tabular-nums}
+.heat td.h0{background:var(--hair)}
+.heat td.hd{color:#fff;font-weight:600}
+.heat td.num{background:none;text-align:right;font-weight:600}
+.bench{display:grid;gap:4px;margin:8px 0 18px}
+.brow2{display:grid;grid-template-columns:minmax(90px,150px) 1fr auto;gap:12px;align-items:center;text-decoration:none;color:inherit;padding:5px 6px;border-radius:6px}
+.brow2:hover{background:var(--sel)}
+.brow2 .track{position:relative;height:14px}
+.brow2 .track i{position:absolute;left:0;top:2px;bottom:2px;background:var(--acc);border-radius:0 4px 4px 0}
+.brow2 .med,.medkey{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.medkey{position:relative;display:inline-block;height:14px;vertical-align:-2px;margin-right:6px;top:0}
+.brow2 .num{min-width:84px}
+.legend{margin-top:6px}
+tr[aria-selected=true] td{background:var(--acc-bg)}
+.more{margin:8px 0 30px}
+.more summary{cursor:pointer;color:var(--acc);font-size:15px;padding:8px 0}
+.medrow td{font-weight:600}
+tfoot td{font-weight:600;border-top:2px solid var(--rule)}
+@media(max-width:700px){.brow2{grid-template-columns:90px 1fr auto;gap:8px}.brow2 .num{min-width:70px;font-size:14px}}
+.tbl th.num{text-align:right}
+.take{background:var(--acc-bg);border-radius:8px;padding:12px 14px;max-width:80ch;margin:0 0 16px;font-size:15px}

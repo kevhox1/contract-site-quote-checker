@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contract Site Quote Checker</title>
-<meta name="description" content="Checks every line of a contract manufacturer's batch quotes against the supply agreement, Schedule A pricing and the testing protocols before the POs go out, and drafts the letter to the site. Demo on fictional data.">
+<meta name="description" content="Checks every line of 24 contract manufacturers' batch quotes against the supply agreement, Schedule A pricing and the testing protocols before the POs go out, and drafts the letter to the site. Demo on fictional data.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='4' y='3' width='17' height='22' rx='2' fill='white' stroke='%2314171a' stroke-width='2'/%3E%3Ccircle cx='21' cy='20' r='5' fill='%23b4232c'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,19 +15,21 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="mark" href="#overview" aria-label="Quote Checker, overview">
+    <a class="mark" href="#portfolio" aria-label="Quote Checker, portfolio">
       <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><rect x="4" y="3" width="17" height="22" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 9h9M8 13h9M8 17h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="21" cy="20" r="5" fill="var(--bad)"/><path d="M19 20h4" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
       <span>Quote Checker <em>for contract sites</em></span>
     </a>
     <nav class="tabs" id="tabs" aria-label="Views">
-      <a href="#overview">Overview</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#bench">Benchmarks</a>
+      <a href="#overview">Site overview</a>
       <a href="#quotes">Quotes</a>
       <a href="#note">Letter to the site</a>
       <a href="#rules">Source documents</a>
       <a href="#method">How it works</a>
     </nav>
-    <label class="setpick"><span>Demo data</span>
-      <select id="set" aria-label="Sample quote package"></select>
+    <label class="setpick"><span>Site</span>
+      <select id="set" aria-label="Contract site"></select>
     </label>
   </div>
   <p class="demo wrap" id="demo">Demo on fictional data. Halden Consumer Health, its contract sites and every document here are made up.</p>
@@ -35,6 +37,40 @@
 
 <main id="main" class="wrap" tabindex="-1">
   <p class="loading" id="loading" role="status">Loading the run…</p>
+
+  <section id="v-portfolio" class="view" hidden>
+    <div class="hero">
+      <div>
+        <p class="kicker" id="p-kicker"></p>
+        <h1 id="p-title" tabindex="-1"></h1>
+        <p class="sub" id="p-sub"></p>
+        <p class="cta" id="p-cta"></p>
+      </div>
+      <div class="insights" id="p-insights"></div>
+    </div>
+    <dl class="stats" id="p-stats"></dl>
+    <h2 class="sec">Site scorecard</h2>
+    <p class="note" id="p-sites-note"></p>
+    <div class="scroll"><table class="tbl stack" id="p-sites"></table></div>
+    <h2 class="sec">Error types by site</h2>
+    <p class="note">Lines to correct, by type. Darker cells mean more lines. Each site's pattern points to a different fix: testing-scope errors come from a quoting template, pricing errors from an out-of-date price table.</p>
+    <div class="scroll"><table class="heat" id="p-heat"></table></div>
+  </section>
+
+  <section id="v-bench" class="view" hidden>
+    <h1 tabindex="-1">Price benchmarks</h1>
+    <p class="sub" id="b-sub"></p>
+    <h2 class="sec">Products made at more than one site</h2>
+    <p class="note">Site cost per 1,000 units: conversion, packaging and routine release testing, excluding materials, which pass through at supplier cost. Select a product to compare its sites.</p>
+    <div class="scroll"><table class="tbl stack" id="b-spread"></table></div>
+    <h2 class="sec" id="b-prod-h"></h2>
+    <div class="cols1"><div id="b-bars"></div></div>
+    <div class="scroll"><table class="tbl stack" id="b-table"></table></div>
+    <h2 class="sec">Testing price index</h2>
+    <p class="note">Each site's Schedule A prices for release testing, packaging, validation support and investigations, against the portfolio median for each item (100 = median).</p>
+    <div id="b-tindex"></div>
+    <details class="more"><summary>All Schedule A test prices by site</summary><div class="scroll"><table class="tbl" id="b-tprices"></table></div></details>
+  </section>
 
   <section id="v-overview" class="view" hidden>
     <div class="hero">

@@ -1,0 +1,4659 @@
+{
+  "set": "s17",
+  "run": "2026-12-23T08:50:46",
+  "label": "portfolio-once",
+  "model": "claude-opus-5-5",
+  "prompt_versions": {
+    "rules": "rules-v3",
+    "quotes": "quotes-v3",
+    "negotiate": "negotiate-v4"
+  },
+  "seconds": 110.3,
+  "tokens": {
+    "in": 51878,
+    "out": 28239
+  },
+  "cost_usd": 0.77,
+  "site": {
+    "name": "Bramblewood Pharma",
+    "am": "Hannah Okoro",
+    "am_title": "Program Manager"
+  },
+  "rules": {
+    "prompt_version": "rules-v3",
+    "notes": [
+      "Amendment No. 1 is signed by both parties and raises M-MEC25 to $20,200.00 for lots whose manufacture begins on or after February 1, 2027, which is inside the fixed-price period ending April 30, 2027; the Agreement permits this because changes may be made by a written amendment signed by both parties.",
+      "PVP-BR-2027-01 (signed November 20, 2026) designates PHE10-0036, PHE10-0037 and PHE10-0038 as new process validation lots under change control CC-2401 (new tablet press), so those lots may carry S-PVX and T-MIC even though PVR-BR-01 states the PHE10 process was validated on October 14, 2025.",
+      "After the PHE10 validation lots, the first commercial lot after the CC-2401 change requires microbial limits testing, and PHE10 lots return to commercial status only when the new validation report is approved, which is not among the documents provided.",
+      "T-KF (water content) is priced in Schedule A, but no testing protocol requires it, so it should not be charged unless Halden approves a protocol revision in writing.",
+      "F-DOC (certificate of analysis and release package) is priced per lot in Schedule A, but no protocol lists it as a test; it is excluded from every_lot_codes, and whether it applies to each lot is not stated in the protocols.",
+      "Weight variation is an in-process test that is included in the conversion price for MEC25 and ASA81 and has no Schedule A code.",
+      "Dissolution Stages 2 and 3 (T-DIS per stage) are chargeable only when Stage 1 fails the acceptance criteria.",
+      "The Agreement does not state whether a Stage 1 dissolution failure leading to Stage 2 or 3 testing counts as a retest or investigation under section 5."
+    ],
+    "rate_card": {
+      "M-MEC25": {
+        "name": "Manufacturing conversion, Meclizine HCl 25 mg Tablets, 1,000,000 units per lot",
+        "unit": "per lot",
+        "price": {
+          "quote": "M-MEC25 Manufacturing conversion, Meclizine HCl 25 mg Tablets, 1,000,000 units per lot $19,600.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 19600.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "M-PHE10": {
+        "name": "Manufacturing conversion, Phenylephrine HCl 10 mg Tablets, 1,500,000 units per lot",
+        "unit": "per lot",
+        "price": {
+          "quote": "M-PHE10 Manufacturing conversion, Phenylephrine HCl 10 mg Tablets, 1,500,000 units per lot $18,500.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 18500.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "M-ASA81": {
+        "name": "Manufacturing conversion, Aspirin 81 mg Chewable Tablets, 3,000,000 units per lot",
+        "unit": "per lot",
+        "price": {
+          "quote": "M-ASA81 Manufacturing conversion, Aspirin 81 mg Chewable Tablets, 3,000,000 units per lot $24,400.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 24400.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "P-PKG": {
+        "name": "Bottling and packaging, per 1,000 bottles",
+        "unit": "per 1,000 bottles",
+        "price": {
+          "quote": "P-PKG Bottling and packaging, per 1,000 bottles per 1,000 bottles $415.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 415.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "T-APP": {
+        "name": "Appearance and description",
+        "unit": "per lot",
+        "price": {
+          "quote": "T-APP Appearance and description per lot $150.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 150.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "T-ID": {
+        "name": "Identification (HPLC)",
+        "unit": "per lot",
+        "price": {
+          "quote": "T-ID Identification (HPLC) per lot $330.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 330.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "T-ASY": {
+        "name": "Assay (HPLC)",
+        "unit": "per lot",
+        "price": {
+          "quote": "T-ASY Assay (HPLC) per lot $640.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 640.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "T-RS": {
+        "name": "Related substances (HPLC)",
+        "unit": "per lot",
+        "price": {
+          "quote": "T-RS Related substances (HPLC) per lot $835.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 835.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "T-DIS": {
+        "name": "Dissolution, per stage (6 units)",
+        "unit": "per stage",
+        "price": {
+          "quote": "T-DIS Dissolution, per stage (6 units) per stage $700.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 700.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "T-CU": {
+        "name": "Content uniformity (HPLC, 10 units)",
+        "unit": "per lot",
+        "price": {
+          "quote": "T-CU Content uniformity (HPLC, 10 units) per lot $875.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 875.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "T-MIC": {
+        "name": "Microbial limits",
+        "unit": "per lot",
+        "price": {
+          "quote": "T-MIC Microbial limits per lot $620.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 620.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "T-KF": {
+        "name": "Water content (Karl Fischer)",
+        "unit": "per lot",
+        "price": {
+          "quote": "T-KF Water content (Karl Fischer) per lot $320.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 320.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "F-DOC": {
+        "name": "Certificate of analysis and release package",
+        "unit": "per lot",
+        "price": {
+          "quote": "F-DOC Certificate of analysis and release package per lot $210.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 210.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "S-PVX": {
+        "name": "Process validation batch support",
+        "unit": "per lot",
+        "price": {
+          "quote": "S-PVX Process validation batch support per lot $6,290.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 6290.0,
+          "section": "Schedule A (Pricing)"
+        }
+      },
+      "S-RET": {
+        "name": "Laboratory investigation and retest",
+        "unit": "per investigation",
+        "price": {
+          "quote": "S-RET Laboratory investigation and retest per investigation $1,500.00",
+          "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+          "page": 2,
+          "value": 1500.0,
+          "section": "Schedule A (Pricing)"
+        }
+      }
+    },
+    "price_changes": [
+      {
+        "code": "M-MEC25",
+        "price": {
+          "quote": "For lots whose manufacture begins on or after February 1, 2027, the price for code M-MEC25 (Manufacturing conversion, Meclizine HCl 25 mg Tablets) changes to $20,200.00 per lot.",
+          "file": "MSA-BR-2025-01_Amendment_1.pdf",
+          "page": 1,
+          "value": 20200.0,
+          "section": null
+        },
+        "effective": "2027-02-01",
+        "cite": {
+          "quote": "For lots whose manufacture begins on or after February 1, 2027, the price for code M-MEC25 (Manufacturing conversion, Meclizine HCl 25 mg Tablets) changes to $20,200.00 per lot.",
+          "file": "MSA-BR-2025-01_Amendment_1.pdf",
+          "page": 1,
+          "section": null
+        }
+      }
+    ],
+    "price_term": {
+      "quote": "Prices are fixed through April 30, 2027 and may change only by a written amendment signed by both parties.",
+      "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+      "page": 1,
+      "section": "Section 2 (Pricing)"
+    },
+    "price_date_rule": {
+      "quote": "The price that applies to a lot is the price in effect on the date manufacture of that lot begins.",
+      "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+      "page": 1,
+      "section": "Section 2 (Pricing)"
+    },
+    "materials_rule": {
+      "quote": "Materials purchased by Site are passed through at supplier cost, plus a handling fee of 5% of that cost. Quotes estimate materials from the bill of materials; invoices use actual supplier invoices.",
+      "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+      "page": 1,
+      "section": "Section 3 (Materials)"
+    },
+    "expedite_rule": {
+      "quote": "Expedite fees of 25% of the release testing subtotal apply only when Halden requests expedited release in writing before testing begins.",
+      "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+      "page": 1,
+      "section": "Section 4 (Expedited release)"
+    },
+    "retest_rule": {
+      "quote": "Laboratory investigations and retests caused by Site error are performed at no charge to Halden. Investigations with a root cause assigned to Halden or a Halden-supplied material are charged at the rate in Schedule A.",
+      "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+      "page": 1,
+      "section": "Section 5 (Investigations and retests)"
+    },
+    "review_rule": {
+      "quote": "Halden will approve each quote or request a revised quote in writing within 15 days of the quote date.",
+      "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+      "page": 1,
+      "section": "Section 6 (Quotes and purchase orders)"
+    },
+    "precedence_rule": {
+      "quote": "Where this Agreement and a testing protocol conflict on what testing is required, the testing protocol governs.",
+      "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+      "page": 1,
+      "section": "Section 1 (Scope)"
+    },
+    "pv_report_cite": {
+      "quote": "The processes are validated for commercial manufacture at the Site.",
+      "file": "PVR-BR-01_Process_Validation_Summary.pdf",
+      "page": 1,
+      "section": null
+    },
+    "handling_pct": {
+      "quote": "Materials purchased by Site are passed through at supplier cost, plus a handling fee of 5% of that cost.",
+      "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+      "page": 1,
+      "value": 5.0,
+      "section": "Section 3 (Materials)"
+    },
+    "expedite_pct": {
+      "quote": "Expedite fees of 25% of the release testing subtotal apply only when Halden requests expedited release in writing before testing begins.",
+      "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+      "page": 1,
+      "value": 25.0,
+      "section": "Section 4 (Expedited release)"
+    },
+    "review_days": {
+      "quote": "Halden will approve each quote or request a revised quote in writing within 15 days of the quote date.",
+      "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+      "page": 1,
+      "value": 15.0,
+      "section": "Section 6 (Quotes and purchase orders)"
+    },
+    "price_fixed_through": "2027-04-30",
+    "expedite_needs_written_request": true,
+    "retest_free_when": [
+      "Site error"
+    ],
+    "retest_chargeable_when": [
+      "Halden",
+      "a Halden-supplied material"
+    ],
+    "products": {
+      "MEC25": {
+        "product_name": "Meclizine HCl 25 mg Tablets",
+        "protocol": "TP-1640",
+        "release_rule": {
+          "quote": "Every lot is tested for appearance and description, identification (HPLC), assay (HPLC) and related substances (HPLC).",
+          "file": "TP-1640_Testing_Protocol_MEC25.pdf",
+          "page": 1,
+          "section": "Section 1 (Release testing)"
+        },
+        "dissolution_routine_stages": {
+          "quote": "Dissolution is tested at Stage 1 (6 units) on every lot.",
+          "file": "TP-1640_Testing_Protocol_MEC25.pdf",
+          "page": 1,
+          "value": 1.0,
+          "section": "Section 1 (Release testing)"
+        },
+        "dissolution_rule": {
+          "quote": "Dissolution is tested at Stage 1 (6 units) on every lot. Stages 2 and 3 are performed only when Stage 1 does not meet the acceptance criteria.",
+          "file": "TP-1640_Testing_Protocol_MEC25.pdf",
+          "page": 1,
+          "section": "Section 1 (Release testing)"
+        },
+        "cu_first_n_after_change": {
+          "quote": "Content uniformity by HPLC (10 units) is required only for process validation lots and for the first 3 commercial lots after an approved process change.",
+          "file": "TP-1640_Testing_Protocol_MEC25.pdf",
+          "page": 1,
+          "value": 3.0,
+          "section": "Section 2 (Uniformity of dosage units)"
+        },
+        "cu_rule": {
+          "quote": "Content uniformity by HPLC (10 units) is required only for process validation lots and for the first 3 commercial lots after an approved process change.",
+          "file": "TP-1640_Testing_Protocol_MEC25.pdf",
+          "page": 1,
+          "section": "Section 2 (Uniformity of dosage units)"
+        },
+        "micro_every_nth": {
+          "quote": "Other commercial lots are tested every 10th lot, counted from the last tested lot.",
+          "file": "TP-1640_Testing_Protocol_MEC25.pdf",
+          "page": 1,
+          "value": 10.0,
+          "section": "Section 3 (Microbial limits)"
+        },
+        "micro_rule": {
+          "quote": "Every process validation lot is tested, as is the first commercial lot after an approved process change. Other commercial lots are tested every 10th lot, counted from the last tested lot.",
+          "file": "TP-1640_Testing_Protocol_MEC25.pdf",
+          "page": 1,
+          "section": "Section 3 (Microbial limits)"
+        },
+        "pv_rule": {
+          "quote": "Process validation support applies only to lots designated as process validation lots in the batch plan.",
+          "file": "TP-1640_Testing_Protocol_MEC25.pdf",
+          "page": 1,
+          "section": "Section 4 (Process validation)"
+        },
+        "other_tests_rule": {
+          "quote": "No other tests are required for release of this product unless Halden approves a protocol revision in writing.",
+          "file": "TP-1640_Testing_Protocol_MEC25.pdf",
+          "page": 1,
+          "section": "Section 5 (Other testing)"
+        },
+        "every_lot_codes": [
+          "T-APP",
+          "T-ID",
+          "T-ASY",
+          "T-RS",
+          "T-DIS"
+        ],
+        "cu_validation_required": true,
+        "cu_every_lot": false,
+        "micro_after_change": true,
+        "micro_validation_required": true,
+        "pv_only_designated_batches": true
+      },
+      "PHE10": {
+        "product_name": "Phenylephrine HCl 10 mg Tablets",
+        "protocol": "TP-1651",
+        "release_rule": {
+          "quote": "Every lot is tested for appearance and description, identification (HPLC), assay (HPLC) and related substances (HPLC).",
+          "file": "TP-1651_Testing_Protocol_PHE10.pdf",
+          "page": 1,
+          "section": "Section 1 (Release testing)"
+        },
+        "dissolution_routine_stages": {
+          "quote": "Dissolution is tested at Stage 1 (6 units) on every lot.",
+          "file": "TP-1651_Testing_Protocol_PHE10.pdf",
+          "page": 1,
+          "value": 1.0,
+          "section": "Section 1 (Release testing)"
+        },
+        "dissolution_rule": {
+          "quote": "Dissolution is tested at Stage 1 (6 units) on every lot. Stages 2 and 3 are performed only when Stage 1 does not meet the acceptance criteria.",
+          "file": "TP-1651_Testing_Protocol_PHE10.pdf",
+          "page": 1,
+          "section": "Section 1 (Release testing)"
+        },
+        "cu_first_n_after_change": null,
+        "cu_rule": {
+          "quote": "Because the dose is below 25 mg, content uniformity by HPLC (10 units) is required on every lot.",
+          "file": "TP-1651_Testing_Protocol_PHE10.pdf",
+          "page": 1,
+          "section": "Section 2 (Uniformity of dosage units)"
+        },
+        "micro_every_nth": {
+          "quote": "Other commercial lots are tested every 10th lot, counted from the last tested lot.",
+          "file": "TP-1651_Testing_Protocol_PHE10.pdf",
+          "page": 1,
+          "value": 10.0,
+          "section": "Section 3 (Microbial limits)"
+        },
+        "micro_rule": {
+          "quote": "Every process validation lot is tested, as is the first commercial lot after an approved process change. Other commercial lots are tested every 10th lot, counted from the last tested lot.",
+          "file": "TP-1651_Testing_Protocol_PHE10.pdf",
+          "page": 1,
+          "section": "Section 3 (Microbial limits)"
+        },
+        "pv_rule": {
+          "quote": "Process validation support applies only to lots designated as process validation lots in the batch plan.",
+          "file": "TP-1651_Testing_Protocol_PHE10.pdf",
+          "page": 1,
+          "section": "Section 4 (Process validation)"
+        },
+        "other_tests_rule": {
+          "quote": "No other tests are required for release of this product unless Halden approves a protocol revision in writing.",
+          "file": "TP-1651_Testing_Protocol_PHE10.pdf",
+          "page": 1,
+          "section": "Section 5 (Other testing)"
+        },
+        "every_lot_codes": [
+          "T-APP",
+          "T-ID",
+          "T-ASY",
+          "T-RS",
+          "T-DIS",
+          "T-CU"
+        ],
+        "cu_validation_required": true,
+        "cu_every_lot": true,
+        "micro_after_change": true,
+        "micro_validation_required": true,
+        "pv_only_designated_batches": true
+      },
+      "ASA81": {
+        "product_name": "Aspirin 81 mg Chewable Tablets",
+        "protocol": "TP-1654",
+        "release_rule": {
+          "quote": "Every lot is tested for appearance and description, identification (HPLC), assay (HPLC) and related substances (HPLC).",
+          "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+          "page": 1,
+          "section": "Section 1 (Release testing)"
+        },
+        "dissolution_routine_stages": {
+          "quote": "Dissolution is tested at Stage 1 (6 units) on every lot.",
+          "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+          "page": 1,
+          "value": 1.0,
+          "section": "Section 1 (Release testing)"
+        },
+        "dissolution_rule": {
+          "quote": "Dissolution is tested at Stage 1 (6 units) on every lot. Stages 2 and 3 are performed only when Stage 1 does not meet the acceptance criteria.",
+          "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+          "page": 1,
+          "section": "Section 1 (Release testing)"
+        },
+        "cu_first_n_after_change": {
+          "quote": "Content uniformity by HPLC (10 units) is required only for process validation lots and for the first 3 commercial lots after an approved process change.",
+          "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+          "page": 1,
+          "value": 3.0,
+          "section": "Section 2 (Uniformity of dosage units)"
+        },
+        "cu_rule": {
+          "quote": "Content uniformity by HPLC (10 units) is required only for process validation lots and for the first 3 commercial lots after an approved process change.",
+          "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+          "page": 1,
+          "section": "Section 2 (Uniformity of dosage units)"
+        },
+        "micro_every_nth": {
+          "quote": "Other commercial lots are tested every 10th lot, counted from the last tested lot.",
+          "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+          "page": 1,
+          "value": 10.0,
+          "section": "Section 3 (Microbial limits)"
+        },
+        "micro_rule": {
+          "quote": "Every process validation lot is tested, as is the first commercial lot after an approved process change. Other commercial lots are tested every 10th lot, counted from the last tested lot.",
+          "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+          "page": 1,
+          "section": "Section 3 (Microbial limits)"
+        },
+        "pv_rule": {
+          "quote": "Process validation support applies only to lots designated as process validation lots in the batch plan.",
+          "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+          "page": 1,
+          "section": "Section 4 (Process validation)"
+        },
+        "other_tests_rule": {
+          "quote": "No other tests are required for release of this product unless Halden approves a protocol revision in writing.",
+          "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+          "page": 1,
+          "section": "Section 5 (Other testing)"
+        },
+        "every_lot_codes": [
+          "T-APP",
+          "T-ID",
+          "T-ASY",
+          "T-RS",
+          "T-DIS"
+        ],
+        "cu_validation_required": true,
+        "cu_every_lot": false,
+        "micro_after_change": true,
+        "micro_validation_required": true,
+        "pv_only_designated_batches": true
+      }
+    },
+    "dropped": []
+  },
+  "results": [
+    {
+      "quote_no": "Q-BR-51004",
+      "file": "Q-BR-51004_MEC25-0031.pdf",
+      "lot": "MEC25-0031",
+      "product_code": "MEC25",
+      "planned_start": "2027-01-05",
+      "quote_date": "2026-12-14",
+      "halden_po": "issued on approval",
+      "total": 33504.5,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-MEC25",
+          "description": "Manufacturing conversion, Meclizine HCl 25 mg Tablets, 1,000,000 units",
+          "qty": 1.0,
+          "unit_price": 20200.0,
+          "amount": 20200.0,
+          "verified": true,
+          "status": "challenge",
+          "notes": []
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 10.0,
+          "unit_price": 415.0,
+          "amount": 4150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 5990.0,
+          "amount": 5990.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 299.5,
+          "amount": 299.5,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($299.50)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "id": "F01",
+          "type": "early_increase",
+          "label": "Price increase applied before its effective date",
+          "line": 1,
+          "code": "M-MEC25",
+          "saving": 600.0,
+          "why": "The new price $20,200.00 applies to lots starting on or after February 1, 2027. This lot starts January 5, 2027, so $19,600.00 applies.",
+          "cites": [
+            {
+              "quote": "For lots whose manufacture begins on or after February 1, 2027, the price for code M-MEC25 (Manufacturing conversion, Meclizine HCl 25 mg Tablets) changes to $20,200.00 per lot.",
+              "file": "MSA-BR-2025-01_Amendment_1.pdf",
+              "page": 1,
+              "section": null
+            },
+            {
+              "quote": "The price that applies to a lot is the price in effect on the date manufacture of that lot begins.",
+              "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+              "page": 1,
+              "section": "Section 2 (Pricing)"
+            }
+          ]
+        }
+      ],
+      "questions": [],
+      "plan": {
+        "lot": "MEC25-0031",
+        "product_code": "MEC25",
+        "batch_type": "commercial",
+        "planned_start": "2027-01-05",
+        "batch_size_units": "1000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 2,
+        "last_micro_lot": "MEC25-0029",
+        "since_change": 13,
+        "change": "CC-2390",
+        "change_lot": "MEC25-0019"
+      },
+      "problems": [],
+      "respond_by": "2026-12-29",
+      "conditions": [],
+      "saving": 600.0
+    },
+    {
+      "quote_no": "Q-BR-51009",
+      "file": "Q-BR-51009_PHE10-0033.pdf",
+      "lot": "PHE10-0033",
+      "product_code": "PHE10",
+      "planned_start": "2027-01-08",
+      "quote_date": "2026-12-14",
+      "halden_po": "issued on approval",
+      "total": 33916.65,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-PHE10",
+          "description": "Manufacturing conversion, Phenylephrine HCl 10 mg Tablets, 1,500,000 units",
+          "qty": 1.0,
+          "unit_price": 18500.0,
+          "amount": 18500.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($18,500.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 15.0,
+          "unit_price": 415.0,
+          "amount": 6225.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 3673.0,
+          "amount": 3673.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 183.65,
+          "amount": 183.65,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($183.65)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 735.0,
+          "amount": 735.0,
+          "verified": true,
+          "status": "challenge",
+          "notes": [
+            "required on every lot"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-CU",
+          "description": "Content uniformity (HPLC, 10 units)",
+          "qty": 1.0,
+          "unit_price": 875.0,
+          "amount": 875.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($875.00)"
+          ]
+        },
+        {
+          "line": 11,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        },
+        {
+          "line": 12,
+          "section": "E. Other charges",
+          "code": "S-RET",
+          "description": "Laboratory investigation and retest, DEV-4232 (lot PHE10- 0030)",
+          "qty": 1.0,
+          "unit_price": 1500.0,
+          "amount": 1500.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "DEV-4232 root cause is assigned to Halden, so Schedule A applies",
+            "matches Schedule A ($1,500.00)"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "id": "F02",
+          "type": "above_rate",
+          "label": "Price above Schedule A",
+          "line": 7,
+          "code": "T-ASY",
+          "saving": 95.0,
+          "why": "Quoted $735.00; Schedule A in effect on January 8, 2027 is $640.00.",
+          "cites": [
+            {
+              "quote": "T-ASY Assay (HPLC) per lot $640.00",
+              "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+              "page": 2,
+              "value": 640.0,
+              "section": "Schedule A (Pricing)"
+            }
+          ]
+        }
+      ],
+      "questions": [],
+      "plan": {
+        "lot": "PHE10-0033",
+        "product_code": "PHE10",
+        "batch_type": "commercial",
+        "planned_start": "2027-01-08",
+        "batch_size_units": "1500000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 7,
+        "last_micro_lot": "PHE10-0026",
+        "since_change": 8,
+        "change": "CC-2397",
+        "change_lot": "PHE10-0026"
+      },
+      "problems": [],
+      "respond_by": "2026-12-29",
+      "conditions": [],
+      "saving": 95.0
+    },
+    {
+      "quote_no": "Q-BR-51019",
+      "file": "Q-BR-51019_ASA81-0039.pdf",
+      "lot": "ASA81-0039",
+      "product_code": "ASA81",
+      "planned_start": "2027-01-08",
+      "quote_date": "2026-12-14",
+      "halden_po": "issued on approval",
+      "total": 49747.5,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-ASA81",
+          "description": "Manufacturing conversion, Aspirin 81 mg Chewable Tablets, 3,000,000 units",
+          "qty": 1.0,
+          "unit_price": 24400.0,
+          "amount": 24400.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($24,400.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 30.0,
+          "unit_price": 415.0,
+          "amount": 12450.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 9250.0,
+          "amount": 9250.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 462.5,
+          "amount": 462.5,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($462.50)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-KF",
+          "description": "Water content (Karl Fischer)",
+          "qty": 1.0,
+          "unit_price": 320.0,
+          "amount": 320.0,
+          "verified": true,
+          "status": "question",
+          "notes": []
+        },
+        {
+          "line": 11,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [],
+      "questions": [
+        {
+          "line": 10,
+          "kind": "not_in_protocol",
+          "label": "Test the protocol does not list",
+          "text": "Line 10 T-KF (Water content (Karl Fischer)) is in Schedule A, but protocol TP-1654 does not list it and says no other tests are required without a written revision. Ask which Halden request it comes from; if there is none, remove it.",
+          "amount": 320.0,
+          "cites": [
+            {
+              "quote": "No other tests are required for release of this product unless Halden approves a protocol revision in writing.",
+              "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+              "page": 1,
+              "section": "Section 5 (Other testing)"
+            }
+          ],
+          "id": "Q01"
+        }
+      ],
+      "plan": {
+        "lot": "ASA81-0039",
+        "product_code": "ASA81",
+        "batch_type": "commercial",
+        "planned_start": "2027-01-08",
+        "batch_size_units": "3000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 7,
+        "last_micro_lot": "ASA81-0032",
+        "since_change": 8,
+        "change": "CC-2395",
+        "change_lot": "ASA81-0032"
+      },
+      "problems": [],
+      "respond_by": "2026-12-29",
+      "conditions": [],
+      "saving": 0.0
+    },
+    {
+      "quote_no": "Q-BR-51027",
+      "file": "Q-BR-51027_MEC25-0032.pdf",
+      "lot": "MEC25-0032",
+      "product_code": "MEC25",
+      "planned_start": "2027-01-26",
+      "quote_date": "2026-12-14",
+      "halden_po": "issued on approval",
+      "total": 32586.4,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-MEC25",
+          "description": "Manufacturing conversion, Meclizine HCl 25 mg Tablets, 1,000,000 units",
+          "qty": 1.0,
+          "unit_price": 19600.0,
+          "amount": 19600.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($19,600.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 10.0,
+          "unit_price": 415.0,
+          "amount": 4150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 5568.0,
+          "amount": 5568.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 278.4,
+          "amount": 278.4,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($278.40)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 960.0,
+          "amount": 960.0,
+          "verified": true,
+          "status": "challenge",
+          "notes": [
+            "required on every lot"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "id": "F03",
+          "type": "above_rate",
+          "label": "Price above Schedule A",
+          "line": 8,
+          "code": "T-RS",
+          "saving": 125.0,
+          "why": "Quoted $960.00; Schedule A in effect on January 26, 2027 is $835.00.",
+          "cites": [
+            {
+              "quote": "T-RS Related substances (HPLC) per lot $835.00",
+              "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+              "page": 2,
+              "value": 835.0,
+              "section": "Schedule A (Pricing)"
+            }
+          ]
+        }
+      ],
+      "questions": [],
+      "plan": {
+        "lot": "MEC25-0032",
+        "product_code": "MEC25",
+        "batch_type": "commercial",
+        "planned_start": "2027-01-26",
+        "batch_size_units": "1000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 3,
+        "last_micro_lot": "MEC25-0029",
+        "since_change": 14,
+        "change": "CC-2390",
+        "change_lot": "MEC25-0019"
+      },
+      "problems": [],
+      "respond_by": "2026-12-29",
+      "conditions": [],
+      "saving": 125.0
+    },
+    {
+      "quote_no": "Q-BR-51031",
+      "file": "Q-BR-51031_PHE10-0034.pdf",
+      "lot": "PHE10-0034",
+      "product_code": "PHE10",
+      "planned_start": "2027-01-27",
+      "quote_date": "2026-12-14",
+      "halden_po": "issued on approval",
+      "total": 33213.6,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-PHE10",
+          "description": "Manufacturing conversion, Phenylephrine HCl 10 mg Tablets, 1,500,000 units",
+          "qty": 1.0,
+          "unit_price": 18500.0,
+          "amount": 18500.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($18,500.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 15.0,
+          "unit_price": 415.0,
+          "amount": 6225.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 3682.0,
+          "amount": 3682.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 184.1,
+          "amount": 184.1,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($184.10)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-CU",
+          "description": "Content uniformity (HPLC, 10 units)",
+          "qty": 1.0,
+          "unit_price": 875.0,
+          "amount": 875.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($875.00)"
+          ]
+        },
+        {
+          "line": 11,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        },
+        {
+          "line": 12,
+          "section": "E. Other charges",
+          "code": "F-EXP",
+          "description": "Expedited release (25% of release testing)",
+          "qty": 1.0,
+          "unit_price": 882.5,
+          "amount": 882.5,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "written request EXR-1186 on December 7, 2026",
+            "25% of $3,530.00 release testing = $882.50"
+          ]
+        }
+      ],
+      "findings": [],
+      "questions": [],
+      "plan": {
+        "lot": "PHE10-0034",
+        "product_code": "PHE10",
+        "batch_type": "commercial",
+        "planned_start": "2027-01-27",
+        "batch_size_units": "1500000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 8,
+        "last_micro_lot": "PHE10-0026",
+        "since_change": 9,
+        "change": "CC-2397",
+        "change_lot": "PHE10-0026"
+      },
+      "problems": [],
+      "respond_by": "2026-12-29",
+      "conditions": [],
+      "saving": 0.0
+    },
+    {
+      "quote_no": "Q-BR-51041",
+      "file": "Q-BR-51041_ASA81-0040.pdf",
+      "lot": "ASA81-0040",
+      "product_code": "ASA81",
+      "planned_start": "2027-01-29",
+      "quote_date": "2026-12-14",
+      "halden_po": "issued on approval",
+      "total": 49772.95,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-ASA81",
+          "description": "Manufacturing conversion, Aspirin 81 mg Chewable Tablets, 3,000,000 units",
+          "qty": 1.0,
+          "unit_price": 24400.0,
+          "amount": 24400.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($24,400.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 30.0,
+          "unit_price": 415.0,
+          "amount": 12450.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 9579.0,
+          "amount": 9579.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 478.95,
+          "amount": 478.95,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($478.95)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [],
+      "questions": [],
+      "plan": {
+        "lot": "ASA81-0040",
+        "product_code": "ASA81",
+        "batch_type": "commercial",
+        "planned_start": "2027-01-29",
+        "batch_size_units": "3000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 8,
+        "last_micro_lot": "ASA81-0032",
+        "since_change": 9,
+        "change": "CC-2395",
+        "change_lot": "ASA81-0032"
+      },
+      "problems": [],
+      "respond_by": "2026-12-29",
+      "conditions": [],
+      "saving": 0.0
+    },
+    {
+      "quote_no": "Q-BR-51043",
+      "file": "Q-BR-51043_MEC25-0033.pdf",
+      "lot": "MEC25-0033",
+      "product_code": "MEC25",
+      "planned_start": "2027-02-12",
+      "quote_date": "2026-12-14",
+      "halden_po": "issued on approval",
+      "total": 33172.7,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-MEC25",
+          "description": "Manufacturing conversion, Meclizine HCl 25 mg Tablets, 1,000,000 units",
+          "qty": 1.0,
+          "unit_price": 20200.0,
+          "amount": 20200.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($20,200.00) after Amendment 1"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 10.0,
+          "unit_price": 415.0,
+          "amount": 4150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 5674.0,
+          "amount": 5674.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 283.7,
+          "amount": 283.7,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($283.70)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [],
+      "questions": [],
+      "plan": {
+        "lot": "MEC25-0033",
+        "product_code": "MEC25",
+        "batch_type": "commercial",
+        "planned_start": "2027-02-12",
+        "batch_size_units": "1000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 4,
+        "last_micro_lot": "MEC25-0029",
+        "since_change": 15,
+        "change": "CC-2390",
+        "change_lot": "MEC25-0019"
+      },
+      "problems": [],
+      "respond_by": "2026-12-29",
+      "conditions": [],
+      "saving": 0.0
+    },
+    {
+      "quote_no": "Q-BR-51052",
+      "file": "Q-BR-51052_PHE10-0035.pdf",
+      "lot": "PHE10-0035",
+      "product_code": "PHE10",
+      "planned_start": "2027-02-18",
+      "quote_date": "2026-12-15",
+      "halden_po": "issued on approval",
+      "total": 33568.5,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-PHE10",
+          "description": "Manufacturing conversion, Phenylephrine HCl 10 mg Tablets, 1,500,000 units",
+          "qty": 1.0,
+          "unit_price": 18500.0,
+          "amount": 18500.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($18,500.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 15.0,
+          "unit_price": 415.0,
+          "amount": 6225.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 4020.0,
+          "amount": 4020.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 201.0,
+          "amount": 201.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($201.00)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-CU",
+          "description": "Content uniformity (HPLC, 10 units)",
+          "qty": 1.0,
+          "unit_price": 875.0,
+          "amount": 875.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($875.00)"
+          ]
+        },
+        {
+          "line": 11,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        },
+        {
+          "line": 12,
+          "section": "E. Other charges",
+          "code": "F-EXP",
+          "description": "Expedited release (25% of release testing)",
+          "qty": 1.0,
+          "unit_price": 882.5,
+          "amount": 882.5,
+          "verified": true,
+          "status": "challenge",
+          "notes": []
+        }
+      ],
+      "findings": [
+        {
+          "id": "F04",
+          "type": "expedite_unrequested",
+          "label": "Expedite fee with no written request",
+          "line": 12,
+          "code": "F-EXP",
+          "saving": 882.5,
+          "why": "No written expedite request for lot PHE10-0035 in the request log before testing began.",
+          "cites": [
+            {
+              "quote": "Expedite fees of 25% of the release testing subtotal apply only when Halden requests expedited release in writing before testing begins.",
+              "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+              "page": 1,
+              "section": "Section 4 (Expedited release)"
+            }
+          ]
+        }
+      ],
+      "questions": [],
+      "plan": {
+        "lot": "PHE10-0035",
+        "product_code": "PHE10",
+        "batch_type": "commercial",
+        "planned_start": "2027-02-18",
+        "batch_size_units": "1500000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 9,
+        "last_micro_lot": "PHE10-0026",
+        "since_change": 10,
+        "change": "CC-2397",
+        "change_lot": "PHE10-0026"
+      },
+      "problems": [],
+      "respond_by": "2026-12-30",
+      "conditions": [],
+      "saving": 882.5
+    },
+    {
+      "quote_no": "Q-BR-51062",
+      "file": "Q-BR-51062_ASA81-0041.pdf",
+      "lot": "ASA81-0041",
+      "product_code": "ASA81",
+      "planned_start": "2027-02-22",
+      "quote_date": "2026-12-15",
+      "halden_po": "issued on approval",
+      "total": 49901.7,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-ASA81",
+          "description": "Manufacturing conversion, Aspirin 81 mg Chewable Tablets, 3,000,000 units",
+          "qty": 1.0,
+          "unit_price": 24400.0,
+          "amount": 24400.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($24,400.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 30.0,
+          "unit_price": 415.0,
+          "amount": 12450.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 9654.0,
+          "amount": 9654.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 482.7,
+          "amount": 482.7,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($482.70)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 885.0,
+          "amount": 885.0,
+          "verified": true,
+          "status": "challenge",
+          "notes": [
+            "required on every lot"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "id": "F05",
+          "type": "above_rate",
+          "label": "Price above Schedule A",
+          "line": 8,
+          "code": "T-RS",
+          "saving": 50.0,
+          "why": "Quoted $885.00; Schedule A in effect on February 22, 2027 is $835.00.",
+          "cites": [
+            {
+              "quote": "T-RS Related substances (HPLC) per lot $835.00",
+              "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+              "page": 2,
+              "value": 835.0,
+              "section": "Schedule A (Pricing)"
+            }
+          ]
+        }
+      ],
+      "questions": [],
+      "plan": {
+        "lot": "ASA81-0041",
+        "product_code": "ASA81",
+        "batch_type": "commercial",
+        "planned_start": "2027-02-22",
+        "batch_size_units": "3000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 9,
+        "last_micro_lot": "ASA81-0032",
+        "since_change": 10,
+        "change": "CC-2395",
+        "change_lot": "ASA81-0032"
+      },
+      "problems": [],
+      "respond_by": "2026-12-30",
+      "conditions": [],
+      "saving": 50.0
+    },
+    {
+      "quote_no": "Q-BR-51066",
+      "file": "Q-BR-51066_MEC25-0034.pdf",
+      "lot": "MEC25-0034",
+      "product_code": "MEC25",
+      "planned_start": "2027-03-03",
+      "quote_date": "2026-12-15",
+      "halden_po": "issued on approval",
+      "total": 35041.5,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-MEC25",
+          "description": "Manufacturing conversion, Meclizine HCl 25 mg Tablets, 1,000,000 units",
+          "qty": 1.0,
+          "unit_price": 20200.0,
+          "amount": 20200.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($20,200.00) after Amendment 1"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 10.0,
+          "unit_price": 415.0,
+          "amount": 4150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 6030.0,
+          "amount": 6030.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 301.5,
+          "amount": 301.5,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($301.50)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-CU",
+          "description": "Content uniformity (HPLC, 10 units)",
+          "qty": 1.0,
+          "unit_price": 875.0,
+          "amount": 875.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "commercial lot 1 after change CC-2404; the protocol requires it for the first 3",
+            "matches Schedule A ($875.00)"
+          ]
+        },
+        {
+          "line": 11,
+          "section": "D. Release testing",
+          "code": "T-MIC",
+          "description": "Microbial limits",
+          "qty": 1.0,
+          "unit_price": 620.0,
+          "amount": 620.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "first commercial lot after change CC-2404; the protocol tests it",
+            "matches Schedule A ($620.00)"
+          ]
+        },
+        {
+          "line": 12,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [],
+      "questions": [],
+      "plan": {
+        "lot": "MEC25-0034",
+        "product_code": "MEC25",
+        "batch_type": "commercial",
+        "planned_start": "2027-03-03",
+        "batch_size_units": "1000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": true,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 5,
+        "last_micro_lot": "MEC25-0029",
+        "since_change": 1,
+        "change": "CC-2404",
+        "change_lot": "MEC25-0034"
+      },
+      "problems": [],
+      "respond_by": "2026-12-30",
+      "conditions": [],
+      "saving": 0.0
+    },
+    {
+      "quote_no": "Q-BR-51072",
+      "file": "Q-BR-51072_PHE10-0036.pdf",
+      "lot": "PHE10-0036",
+      "product_code": "PHE10",
+      "planned_start": "2027-03-10",
+      "quote_date": "2026-12-15",
+      "halden_po": "issued on approval",
+      "total": 39675.85,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-PHE10",
+          "description": "Manufacturing conversion, Phenylephrine HCl 10 mg Tablets, 1,500,000 units",
+          "qty": 1.0,
+          "unit_price": 18500.0,
+          "amount": 18500.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($18,500.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 15.0,
+          "unit_price": 415.0,
+          "amount": 6225.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 4077.0,
+          "amount": 4077.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 203.85,
+          "amount": 203.85,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($203.85)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 350.0,
+          "amount": 350.0,
+          "verified": true,
+          "status": "challenge",
+          "notes": [
+            "required on every lot"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-CU",
+          "description": "Content uniformity (HPLC, 10 units)",
+          "qty": 1.0,
+          "unit_price": 875.0,
+          "amount": 875.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($875.00)"
+          ]
+        },
+        {
+          "line": 11,
+          "section": "D. Release testing",
+          "code": "T-MIC",
+          "description": "Microbial limits",
+          "qty": 1.0,
+          "unit_price": 620.0,
+          "amount": 620.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "process validation lot",
+            "matches Schedule A ($620.00)"
+          ]
+        },
+        {
+          "line": 12,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        },
+        {
+          "line": 13,
+          "section": "E. Other charges",
+          "code": "S-PVX",
+          "description": "Process validation batch support",
+          "qty": 1.0,
+          "unit_price": 6290.0,
+          "amount": 6290.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "the batch plan designates a process validation lot",
+            "matches Schedule A ($6,290.00)"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "id": "F06",
+          "type": "above_rate",
+          "label": "Price above Schedule A",
+          "line": 6,
+          "code": "T-ID",
+          "saving": 20.0,
+          "why": "Quoted $350.00; Schedule A in effect on March 10, 2027 is $330.00.",
+          "cites": [
+            {
+              "quote": "T-ID Identification (HPLC) per lot $330.00",
+              "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+              "page": 2,
+              "value": 330.0,
+              "section": "Schedule A (Pricing)"
+            }
+          ]
+        }
+      ],
+      "questions": [],
+      "plan": {
+        "lot": "PHE10-0036",
+        "product_code": "PHE10",
+        "batch_type": "process validation",
+        "planned_start": "2027-03-10",
+        "batch_size_units": "1500000",
+        "notes": "PVP-BR-2027-01 (CC-2401)"
+      },
+      "facts": {
+        "batch_type": "process validation",
+        "first_after_change": false,
+        "change_validation": "Yes: 3 PV lots",
+        "since_micro": 0,
+        "last_micro_lot": null,
+        "since_change": null,
+        "change": "CC-2401",
+        "change_lot": "PHE10-0036"
+      },
+      "problems": [],
+      "respond_by": "2026-12-30",
+      "conditions": [],
+      "saving": 20.0
+    },
+    {
+      "quote_no": "Q-BR-51082",
+      "file": "Q-BR-51082_ASA81-0042.pdf",
+      "lot": "ASA81-0042",
+      "product_code": "ASA81",
+      "planned_start": "2027-03-15",
+      "quote_date": "2026-12-15",
+      "halden_po": "issued on approval",
+      "total": 52199.3,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-ASA81",
+          "description": "Manufacturing conversion, Aspirin 81 mg Chewable Tablets, 3,000,000 units",
+          "qty": 1.0,
+          "unit_price": 24400.0,
+          "amount": 24400.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($24,400.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 30.0,
+          "unit_price": 415.0,
+          "amount": 12450.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 9966.0,
+          "amount": 9966.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 498.3,
+          "amount": 498.3,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($498.30)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, Stages 1-3 (24 units)",
+          "qty": 3.0,
+          "unit_price": 700.0,
+          "amount": 2100.0,
+          "verified": true,
+          "status": "challenge",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-MIC",
+          "description": "Microbial limits",
+          "qty": 1.0,
+          "unit_price": 620.0,
+          "amount": 620.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "commercial lot 10 since the last micro test (last tested: ASA81-0032); the skip-lot program tests every 10th",
+            "matches Schedule A ($620.00)"
+          ]
+        },
+        {
+          "line": 11,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "id": "F07",
+          "type": "dis_over",
+          "label": "Extra dissolution stages quoted up front",
+          "line": 9,
+          "code": "T-DIS",
+          "saving": 1400.0,
+          "why": "Quoted 3 stages; routine testing is Stage 1 only. Stages 2 and 3 run only if Stage 1 fails.",
+          "cites": [
+            {
+              "quote": "Dissolution is tested at Stage 1 (6 units) on every lot. Stages 2 and 3 are performed only when Stage 1 does not meet the acceptance criteria.",
+              "file": "TP-1654_Testing_Protocol_ASA81.pdf",
+              "page": 1,
+              "section": "Section 1 (Release testing)"
+            }
+          ]
+        }
+      ],
+      "questions": [],
+      "plan": {
+        "lot": "ASA81-0042",
+        "product_code": "ASA81",
+        "batch_type": "commercial",
+        "planned_start": "2027-03-15",
+        "batch_size_units": "3000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 10,
+        "last_micro_lot": "ASA81-0032",
+        "since_change": 11,
+        "change": "CC-2395",
+        "change_lot": "ASA81-0032"
+      },
+      "problems": [],
+      "respond_by": "2026-12-30",
+      "conditions": [],
+      "saving": 1400.0
+    },
+    {
+      "quote_no": "Q-BR-51086",
+      "file": "Q-BR-51086_MEC25-0035.pdf",
+      "lot": "MEC25-0035",
+      "product_code": "MEC25",
+      "planned_start": "2027-03-23",
+      "quote_date": "2026-12-15",
+      "halden_po": "issued on approval",
+      "total": 35152.8,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-MEC25",
+          "description": "Manufacturing conversion, Meclizine HCl 25 mg Tablets, 1,000,000 units",
+          "qty": 1.0,
+          "unit_price": 20200.0,
+          "amount": 20200.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($20,200.00) after Amendment 1"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 10.0,
+          "unit_price": 415.0,
+          "amount": 4150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 5886.0,
+          "amount": 5886.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 294.3,
+          "amount": 294.3,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($294.30)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-CU",
+          "description": "Content uniformity (HPLC, 10 units)",
+          "qty": 1.0,
+          "unit_price": 875.0,
+          "amount": 875.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "commercial lot 2 after change CC-2404; the protocol requires it for the first 3",
+            "matches Schedule A ($875.00)"
+          ]
+        },
+        {
+          "line": 11,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        },
+        {
+          "line": 12,
+          "section": "E. Other charges",
+          "code": "F-EXP",
+          "description": "Expedited release (25% of release testing)",
+          "qty": 1.0,
+          "unit_price": 882.5,
+          "amount": 882.5,
+          "verified": true,
+          "status": "challenge",
+          "notes": []
+        }
+      ],
+      "findings": [
+        {
+          "id": "F08",
+          "type": "expedite_unrequested",
+          "label": "Expedite fee with no written request",
+          "line": 12,
+          "code": "F-EXP",
+          "saving": 882.5,
+          "why": "No written expedite request for lot MEC25-0035 in the request log before testing began.",
+          "cites": [
+            {
+              "quote": "Expedite fees of 25% of the release testing subtotal apply only when Halden requests expedited release in writing before testing begins.",
+              "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+              "page": 1,
+              "section": "Section 4 (Expedited release)"
+            }
+          ]
+        }
+      ],
+      "questions": [],
+      "plan": {
+        "lot": "MEC25-0035",
+        "product_code": "MEC25",
+        "batch_type": "commercial",
+        "planned_start": "2027-03-23",
+        "batch_size_units": "1000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 1,
+        "last_micro_lot": "MEC25-0034",
+        "since_change": 2,
+        "change": "CC-2404",
+        "change_lot": "MEC25-0034"
+      },
+      "problems": [],
+      "respond_by": "2026-12-30",
+      "conditions": [],
+      "saving": 882.5
+    },
+    {
+      "quote_no": "Q-BR-51095",
+      "file": "Q-BR-51095_PHE10-0037.pdf",
+      "lot": "PHE10-0037",
+      "product_code": "PHE10",
+      "planned_start": "2027-03-29",
+      "quote_date": "2026-12-15",
+      "halden_po": "issued on approval",
+      "total": 39577.6,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-PHE10",
+          "description": "Manufacturing conversion, Phenylephrine HCl 10 mg Tablets, 1,500,000 units",
+          "qty": 1.0,
+          "unit_price": 18500.0,
+          "amount": 18500.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($18,500.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 15.0,
+          "unit_price": 415.0,
+          "amount": 6225.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 3912.0,
+          "amount": 3912.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 195.6,
+          "amount": 195.6,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($195.60)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 735.0,
+          "amount": 735.0,
+          "verified": true,
+          "status": "challenge",
+          "notes": [
+            "required on every lot"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-CU",
+          "description": "Content uniformity (HPLC, 10 units)",
+          "qty": 1.0,
+          "unit_price": 875.0,
+          "amount": 875.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($875.00)"
+          ]
+        },
+        {
+          "line": 11,
+          "section": "D. Release testing",
+          "code": "T-MIC",
+          "description": "Microbial limits",
+          "qty": 1.0,
+          "unit_price": 620.0,
+          "amount": 620.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "process validation lot",
+            "matches Schedule A ($620.00)"
+          ]
+        },
+        {
+          "line": 12,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        },
+        {
+          "line": 13,
+          "section": "E. Other charges",
+          "code": "S-PVX",
+          "description": "Process validation batch support",
+          "qty": 1.0,
+          "unit_price": 6290.0,
+          "amount": 6290.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "the batch plan designates a process validation lot",
+            "matches Schedule A ($6,290.00)"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "id": "F09",
+          "type": "above_rate",
+          "label": "Price above Schedule A",
+          "line": 7,
+          "code": "T-ASY",
+          "saving": 95.0,
+          "why": "Quoted $735.00; Schedule A in effect on March 29, 2027 is $640.00.",
+          "cites": [
+            {
+              "quote": "T-ASY Assay (HPLC) per lot $640.00",
+              "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+              "page": 2,
+              "value": 640.0,
+              "section": "Schedule A (Pricing)"
+            }
+          ]
+        }
+      ],
+      "questions": [],
+      "plan": {
+        "lot": "PHE10-0037",
+        "product_code": "PHE10",
+        "batch_type": "process validation",
+        "planned_start": "2027-03-29",
+        "batch_size_units": "1500000",
+        "notes": "PVP-BR-2027-01 (CC-2401)"
+      },
+      "facts": {
+        "batch_type": "process validation",
+        "first_after_change": false,
+        "change_validation": "Yes: 3 PV lots",
+        "since_micro": 0,
+        "last_micro_lot": null,
+        "since_change": null,
+        "change": "CC-2401",
+        "change_lot": "PHE10-0036"
+      },
+      "problems": [],
+      "respond_by": "2026-12-30",
+      "conditions": [],
+      "saving": 95.0
+    },
+    {
+      "quote_no": "Q-BR-51102",
+      "file": "Q-BR-51102_ASA81-0043.pdf",
+      "lot": "ASA81-0043",
+      "product_code": "ASA81",
+      "planned_start": "2027-04-05",
+      "quote_date": "2026-12-16",
+      "halden_po": "issued on approval",
+      "total": 49670.05,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-ASA81",
+          "description": "Manufacturing conversion, Aspirin 81 mg Chewable Tablets, 3,000,000 units",
+          "qty": 1.0,
+          "unit_price": 24400.0,
+          "amount": 24400.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($24,400.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 30.0,
+          "unit_price": 415.0,
+          "amount": 12450.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 9481.0,
+          "amount": 9481.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 474.05,
+          "amount": 474.05,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($474.05)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [],
+      "questions": [],
+      "plan": {
+        "lot": "ASA81-0043",
+        "product_code": "ASA81",
+        "batch_type": "commercial",
+        "planned_start": "2027-04-05",
+        "batch_size_units": "3000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 1,
+        "last_micro_lot": "ASA81-0042",
+        "since_change": 12,
+        "change": "CC-2395",
+        "change_lot": "ASA81-0032"
+      },
+      "problems": [],
+      "respond_by": "2026-12-31",
+      "conditions": [],
+      "saving": 0.0
+    },
+    {
+      "quote_no": "Q-BR-51108",
+      "file": "Q-BR-51108_MEC25-0036.pdf",
+      "lot": "MEC25-0036",
+      "product_code": "MEC25",
+      "planned_start": "2027-04-12",
+      "quote_date": "2026-12-16",
+      "halden_po": "issued on approval",
+      "total": 34342.75,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-MEC25",
+          "description": "Manufacturing conversion, Meclizine HCl 25 mg Tablets, 1,000,000 units",
+          "qty": 1.0,
+          "unit_price": 20200.0,
+          "amount": 20200.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($20,200.00) after Amendment 1"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 10.0,
+          "unit_price": 415.0,
+          "amount": 4150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 5955.0,
+          "amount": 5955.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 297.75,
+          "amount": 297.75,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($297.75)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-CU",
+          "description": "Content uniformity (HPLC, 10 units)",
+          "qty": 1.0,
+          "unit_price": 875.0,
+          "amount": 875.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "commercial lot 3 after change CC-2404; the protocol requires it for the first 3",
+            "matches Schedule A ($875.00)"
+          ]
+        },
+        {
+          "line": 11,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [],
+      "questions": [],
+      "plan": {
+        "lot": "MEC25-0036",
+        "product_code": "MEC25",
+        "batch_type": "commercial",
+        "planned_start": "2027-04-12",
+        "batch_size_units": "1000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 2,
+        "last_micro_lot": "MEC25-0034",
+        "since_change": 3,
+        "change": "CC-2404",
+        "change_lot": "MEC25-0034"
+      },
+      "problems": [],
+      "respond_by": "2026-12-31",
+      "conditions": [],
+      "saving": 0.0
+    },
+    {
+      "quote_no": "Q-BR-51114",
+      "file": "Q-BR-51114_PHE10-0038.pdf",
+      "lot": "PHE10-0038",
+      "product_code": "PHE10",
+      "planned_start": "2027-04-15",
+      "quote_date": "2026-12-16",
+      "halden_po": "issued on approval",
+      "total": 39341.85,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-PHE10",
+          "description": "Manufacturing conversion, Phenylephrine HCl 10 mg Tablets, 1,500,000 units",
+          "qty": 1.0,
+          "unit_price": 18500.0,
+          "amount": 18500.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($18,500.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 15.0,
+          "unit_price": 415.0,
+          "amount": 6225.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 3697.0,
+          "amount": 3697.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 184.85,
+          "amount": 184.85,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($184.85)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 920.0,
+          "amount": 920.0,
+          "verified": true,
+          "status": "challenge",
+          "notes": [
+            "required on every lot"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "D. Release testing",
+          "code": "T-CU",
+          "description": "Content uniformity (HPLC, 10 units)",
+          "qty": 1.0,
+          "unit_price": 875.0,
+          "amount": 875.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($875.00)"
+          ]
+        },
+        {
+          "line": 11,
+          "section": "D. Release testing",
+          "code": "T-MIC",
+          "description": "Microbial limits",
+          "qty": 1.0,
+          "unit_price": 620.0,
+          "amount": 620.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "process validation lot",
+            "matches Schedule A ($620.00)"
+          ]
+        },
+        {
+          "line": 12,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        },
+        {
+          "line": 13,
+          "section": "E. Other charges",
+          "code": "S-PVX",
+          "description": "Process validation batch support",
+          "qty": 1.0,
+          "unit_price": 6290.0,
+          "amount": 6290.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "the batch plan designates a process validation lot",
+            "matches Schedule A ($6,290.00)"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "id": "F10",
+          "type": "above_rate",
+          "label": "Price above Schedule A",
+          "line": 8,
+          "code": "T-RS",
+          "saving": 85.0,
+          "why": "Quoted $920.00; Schedule A in effect on April 15, 2027 is $835.00.",
+          "cites": [
+            {
+              "quote": "T-RS Related substances (HPLC) per lot $835.00",
+              "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+              "page": 2,
+              "value": 835.0,
+              "section": "Schedule A (Pricing)"
+            }
+          ]
+        }
+      ],
+      "questions": [],
+      "plan": {
+        "lot": "PHE10-0038",
+        "product_code": "PHE10",
+        "batch_type": "process validation",
+        "planned_start": "2027-04-15",
+        "batch_size_units": "1500000",
+        "notes": "PVP-BR-2027-01 (CC-2401)"
+      },
+      "facts": {
+        "batch_type": "process validation",
+        "first_after_change": false,
+        "change_validation": "Yes: 3 PV lots",
+        "since_micro": 0,
+        "last_micro_lot": null,
+        "since_change": null,
+        "change": "CC-2401",
+        "change_lot": "PHE10-0036"
+      },
+      "problems": [],
+      "respond_by": "2026-12-31",
+      "conditions": [],
+      "saving": 85.0
+    },
+    {
+      "quote_no": "Q-BR-51124",
+      "file": "Q-BR-51124_ASA81-0044.pdf",
+      "lot": "ASA81-0044",
+      "product_code": "ASA81",
+      "planned_start": "2027-05-05",
+      "quote_date": "2026-12-16",
+      "halden_po": "issued on approval",
+      "total": 50018.65,
+      "revision": "0",
+      "lines": [
+        {
+          "line": 1,
+          "section": "A. Manufacturing",
+          "code": "M-ASA81",
+          "description": "Manufacturing conversion, Aspirin 81 mg Chewable Tablets, 3,000,000 units",
+          "qty": 1.0,
+          "unit_price": 24400.0,
+          "amount": 24400.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($24,400.00)"
+          ]
+        },
+        {
+          "line": 2,
+          "section": "B. Packaging",
+          "code": "P-PKG",
+          "description": "Bottling and packaging, per 1,000 bottles",
+          "qty": 30.0,
+          "unit_price": 415.0,
+          "amount": 12450.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($415.00)"
+          ]
+        },
+        {
+          "line": 3,
+          "section": "C. Materials",
+          "code": "MAT",
+          "description": "Materials per bill of materials (estimate at current supplier cost)",
+          "qty": 1.0,
+          "unit_price": 9813.0,
+          "amount": 9813.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "pass-through at supplier cost; check against the supplier invoices when the invoice arrives"
+          ]
+        },
+        {
+          "line": 4,
+          "section": "C. Materials",
+          "code": "MAT-H",
+          "description": "Materials handling fee (5%)",
+          "qty": 1.0,
+          "unit_price": 490.65,
+          "amount": 490.65,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "5% of materials ($490.65)"
+          ]
+        },
+        {
+          "line": 5,
+          "section": "D. Release testing",
+          "code": "T-APP",
+          "description": "Appearance and description",
+          "qty": 1.0,
+          "unit_price": 150.0,
+          "amount": 150.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($150.00)"
+          ]
+        },
+        {
+          "line": 6,
+          "section": "D. Release testing",
+          "code": "T-ID",
+          "description": "Identification (HPLC)",
+          "qty": 1.0,
+          "unit_price": 330.0,
+          "amount": 330.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($330.00)"
+          ]
+        },
+        {
+          "line": 7,
+          "section": "D. Release testing",
+          "code": "T-ASY",
+          "description": "Assay (HPLC)",
+          "qty": 1.0,
+          "unit_price": 640.0,
+          "amount": 640.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($640.00)"
+          ]
+        },
+        {
+          "line": 8,
+          "section": "D. Release testing",
+          "code": "T-RS",
+          "description": "Related substances (HPLC)",
+          "qty": 1.0,
+          "unit_price": 835.0,
+          "amount": 835.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($835.00)"
+          ]
+        },
+        {
+          "line": 9,
+          "section": "D. Release testing",
+          "code": "T-DIS",
+          "description": "Dissolution, per stage (6 units)",
+          "qty": 1.0,
+          "unit_price": 700.0,
+          "amount": 700.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "required on every lot",
+            "matches Schedule A ($700.00)"
+          ]
+        },
+        {
+          "line": 10,
+          "section": "E. Other charges",
+          "code": "F-DOC",
+          "description": "Certificate of analysis and release package",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "amount": 210.0,
+          "verified": true,
+          "status": "ok",
+          "notes": [
+            "matches Schedule A ($210.00)"
+          ]
+        }
+      ],
+      "findings": [],
+      "questions": [
+        {
+          "line": null,
+          "kind": "price_term",
+          "label": "Lot starts after the price term ends",
+          "text": "Lot ASA81-0044 starts May 5, 2027, after prices are fixed (through April 30, 2027). The quote uses current Schedule A prices and there is no signed amendment for the new term. Confirm the price that will apply before approving.",
+          "amount": null,
+          "cites": [
+            {
+              "quote": "Prices are fixed through April 30, 2027 and may change only by a written amendment signed by both parties.",
+              "file": "MSA-BR-2025-01_Manufacturing_and_Supply_Agreement.pdf",
+              "page": 1,
+              "section": "Section 2 (Pricing)"
+            }
+          ],
+          "id": "Q02"
+        }
+      ],
+      "plan": {
+        "lot": "ASA81-0044",
+        "product_code": "ASA81",
+        "batch_type": "commercial",
+        "planned_start": "2027-05-05",
+        "batch_size_units": "3000000",
+        "notes": ""
+      },
+      "facts": {
+        "batch_type": "commercial",
+        "first_after_change": false,
+        "change_validation": "No: within validated ranges",
+        "since_micro": 2,
+        "last_micro_lot": "ASA81-0042",
+        "since_change": 13,
+        "change": "CC-2395",
+        "change_lot": "ASA81-0032"
+      },
+      "problems": [],
+      "respond_by": "2026-12-31",
+      "conditions": [],
+      "saving": 0.0
+    }
+  ],
+  "pack": {
+    "summary": [
+      "We checked all 18 quotes ($724,404.85 in total) against the supply agreement, Schedule A pricing, Amendment 1 and the approved testing protocols; 6 can be approved as written and 12 need a revised quote or an answer first.",
+      "$4,235.00 can be challenged across 10 lines. The biggest items are three dissolution stages quoted up front on lot ASA81-0042 ($1,400.00), two expedite fees with no written request on file ($882.50 each) and a price increase applied before its effective date on lot MEC25-0031 ($600.00); the rest are test prices above Schedule A.",
+      "Two quotes need an answer before approval: why a Karl Fischer water test is quoted for lot ASA81-0039 when the protocol does not list it, and what price applies to lot ASA81-0044, which starts after the fixed price term ends on April 30, 2027."
+    ],
+    "patterns": [
+      {
+        "text": "Test lines are likely priced from an outdated or internal price list instead of the current Schedule A.",
+        "finding_ids": [
+          "F02",
+          "F03",
+          "F05",
+          "F06",
+          "F09",
+          "F10"
+        ]
+      },
+      {
+        "text": "Expedite fees are likely added by default without checking for a written Halden request before testing begins.",
+        "finding_ids": [
+          "F04",
+          "F08"
+        ]
+      },
+      {
+        "text": "Testing scope is likely taken from a generic test template instead of the product's approved protocol.",
+        "finding_ids": [
+          "F07",
+          "Q01"
+        ]
+      },
+      {
+        "text": "Prices are likely set by quote date rather than lot start date, so amendment effective dates and the end of the price term are not checked.",
+        "finding_ids": [
+          "F01",
+          "Q02"
+        ]
+      }
+    ],
+    "note": {
+      "to": "Hannah Okoro",
+      "subject": "Quote package review: 6 approved, 12 need a Rev 1 or an answer",
+      "opening": "Hi Hannah,\n\nThank you for the quote package. We reviewed all 18 quotes against MSA-BR-2025-01, Schedule A, Amendment 1 and the approved testing protocols. 6 quotes can be approved as written, and 12 need a revised quote or an answer before the POs go out. The corrections that repeat are test prices above Schedule A, expedite fees with no written request on file, and testing beyond what the protocol lists. Each line is itemized below.",
+      "table": [
+        {
+          "quote_no": "Q-BR-51004",
+          "lot": "MEC25-0031",
+          "line": 1,
+          "code": "M-MEC25",
+          "issue": "Price increase applied before its effective date",
+          "source": "MSA-BR-2025-01 Amendment 1; MSA-BR-2025-01, Section 2 (Pricing)",
+          "amount": 600.0,
+          "kind": "challenge",
+          "id": "F01",
+          "rev1_by": "2026-12-30"
+        },
+        {
+          "quote_no": "Q-BR-51009",
+          "lot": "PHE10-0033",
+          "line": 7,
+          "code": "T-ASY",
+          "issue": "Price above Schedule A",
+          "source": "MSA-BR-2025-01, Schedule A (Pricing)",
+          "amount": 95.0,
+          "kind": "challenge",
+          "id": "F02",
+          "rev1_by": "2027-01-05"
+        },
+        {
+          "quote_no": "Q-BR-51019",
+          "lot": "ASA81-0039",
+          "line": 10,
+          "code": "",
+          "issue": "Test the protocol does not list",
+          "source": "TP-1654, Section 5 (Other testing)",
+          "amount": null,
+          "at_stake": 320.0,
+          "kind": "question",
+          "id": "Q01",
+          "rev1_by": "2027-01-05"
+        },
+        {
+          "quote_no": "Q-BR-51027",
+          "lot": "MEC25-0032",
+          "line": 8,
+          "code": "T-RS",
+          "issue": "Price above Schedule A",
+          "source": "MSA-BR-2025-01, Schedule A (Pricing)",
+          "amount": 125.0,
+          "kind": "challenge",
+          "id": "F03",
+          "rev1_by": "2027-01-13"
+        },
+        {
+          "quote_no": "Q-BR-51052",
+          "lot": "PHE10-0035",
+          "line": 12,
+          "code": "F-EXP",
+          "issue": "Expedite fee with no written request",
+          "source": "MSA-BR-2025-01, Section 4 (Expedited release)",
+          "amount": 882.5,
+          "kind": "challenge",
+          "id": "F04",
+          "rev1_by": "2027-01-14"
+        },
+        {
+          "quote_no": "Q-BR-51062",
+          "lot": "ASA81-0041",
+          "line": 8,
+          "code": "T-RS",
+          "issue": "Price above Schedule A",
+          "source": "MSA-BR-2025-01, Schedule A (Pricing)",
+          "amount": 50.0,
+          "kind": "challenge",
+          "id": "F05",
+          "rev1_by": "2027-01-14"
+        },
+        {
+          "quote_no": "Q-BR-51072",
+          "lot": "PHE10-0036",
+          "line": 6,
+          "code": "T-ID",
+          "issue": "Price above Schedule A",
+          "source": "MSA-BR-2025-01, Schedule A (Pricing)",
+          "amount": 20.0,
+          "kind": "challenge",
+          "id": "F06",
+          "rev1_by": "2027-01-14"
+        },
+        {
+          "quote_no": "Q-BR-51082",
+          "lot": "ASA81-0042",
+          "line": 9,
+          "code": "T-DIS",
+          "issue": "Extra dissolution stages quoted up front",
+          "source": "TP-1654, Section 1 (Release testing)",
+          "amount": 1400.0,
+          "kind": "challenge",
+          "id": "F07",
+          "rev1_by": "2027-01-14"
+        },
+        {
+          "quote_no": "Q-BR-51086",
+          "lot": "MEC25-0035",
+          "line": 12,
+          "code": "F-EXP",
+          "issue": "Expedite fee with no written request",
+          "source": "MSA-BR-2025-01, Section 4 (Expedited release)",
+          "amount": 882.5,
+          "kind": "challenge",
+          "id": "F08",
+          "rev1_by": "2027-01-14"
+        },
+        {
+          "quote_no": "Q-BR-51095",
+          "lot": "PHE10-0037",
+          "line": 7,
+          "code": "T-ASY",
+          "issue": "Price above Schedule A",
+          "source": "MSA-BR-2025-01, Schedule A (Pricing)",
+          "amount": 95.0,
+          "kind": "challenge",
+          "id": "F09",
+          "rev1_by": "2027-01-14"
+        },
+        {
+          "quote_no": "Q-BR-51114",
+          "lot": "PHE10-0038",
+          "line": 8,
+          "code": "T-RS",
+          "issue": "Price above Schedule A",
+          "source": "MSA-BR-2025-01, Schedule A (Pricing)",
+          "amount": 85.0,
+          "kind": "challenge",
+          "id": "F10",
+          "rev1_by": "2027-01-15"
+        },
+        {
+          "quote_no": "Q-BR-51124",
+          "lot": "ASA81-0044",
+          "line": null,
+          "code": "",
+          "issue": "Lot starts after the price term ends",
+          "source": "MSA-BR-2025-01, Section 2 (Pricing)",
+          "amount": null,
+          "at_stake": null,
+          "kind": "question",
+          "id": "Q02",
+          "rev1_by": "2027-01-15"
+        }
+      ],
+      "asks": "Please treat this note as Halden's written request for revised quotes under MSA-BR-2025-01, Section 6 (Quotes and purchase orders). Please send Rev 1 quotes for the listed lines and answers to the questions by the REV 1 DUE dates in the table; the earliest is December 30, 2026 and the latest is January 15, 2027. Please also confirm the cause of the repeated corrections and how you will prevent them in future packages. I am happy to set up a call to walk through it.\n\nBest regards,\n[Your name], External Manufacturing, Halden Consumer Health",
+      "approved": [
+        "Q-BR-51031",
+        "Q-BR-51041",
+        "Q-BR-51043",
+        "Q-BR-51066",
+        "Q-BR-51102",
+        "Q-BR-51108"
+      ]
+    },
+    "points": {
+      "Q-BR-51004": [
+        {
+          "finding_ids": [
+            "F01"
+          ],
+          "text": "Q-BR-51004 line 1 uses the Amendment 1 price of $20,200.00, which applies only to lots starting on or after February 1, 2027. Lot MEC25-0031 starts January 5, 2027, so under MSA-BR-2025-01, Section 2 (Pricing) the price is $19,600.00, a $600.00 correction."
+        }
+      ],
+      "Q-BR-51009": [
+        {
+          "finding_ids": [
+            "F02"
+          ],
+          "text": "Q-BR-51009 line 7 quotes Assay (HPLC) at $735.00; MSA-BR-2025-01, Schedule A (Pricing) sets $640.00, so we ask for a $95.00 correction."
+        }
+      ],
+      "Q-BR-51019": [
+        {
+          "finding_ids": [
+            "Q01"
+          ],
+          "text": "Q-BR-51019 line 10 adds Water content (Karl Fischer), which TP-1654 does not list, and TP-1654, Section 5 (Other testing) says no other tests are required without a written protocol revision. Can you tell us which Halden request this comes from? If there is none, please remove it in Rev 1."
+        }
+      ],
+      "Q-BR-51027": [
+        {
+          "finding_ids": [
+            "F03"
+          ],
+          "text": "Q-BR-51027 line 8 quotes Related substances (HPLC) at $960.00; MSA-BR-2025-01, Schedule A (Pricing) sets $835.00, so we ask for a $125.00 correction."
+        }
+      ],
+      "Q-BR-51052": [
+        {
+          "finding_ids": [
+            "F04"
+          ],
+          "text": "Q-BR-51052 line 12 has an expedite fee of $882.50, but we have no written expedite request for lot PHE10-0035 before testing began, which MSA-BR-2025-01, Section 4 (Expedited release) requires. Did you receive a written request from anyone at Halden? If not, please remove the fee."
+        }
+      ],
+      "Q-BR-51062": [
+        {
+          "finding_ids": [
+            "F05"
+          ],
+          "text": "Q-BR-51062 line 8 quotes Related substances (HPLC) at $885.00; MSA-BR-2025-01, Schedule A (Pricing) sets $835.00, so we ask for a $50.00 correction."
+        }
+      ],
+      "Q-BR-51072": [
+        {
+          "finding_ids": [
+            "F06"
+          ],
+          "text": "Q-BR-51072 line 6 quotes Identification (HPLC) at $350.00; MSA-BR-2025-01, Schedule A (Pricing) sets $330.00, so we ask for a $20.00 correction."
+        }
+      ],
+      "Q-BR-51082": [
+        {
+          "finding_ids": [
+            "F07"
+          ],
+          "text": "Q-BR-51082 line 9 quotes three dissolution stages. TP-1654, Section 1 (Release testing) calls for Stage 1 on every lot, with Stages 2 and 3 only if Stage 1 fails, so please quote Stage 1 only, a $1,400.00 reduction."
+        }
+      ],
+      "Q-BR-51086": [
+        {
+          "finding_ids": [
+            "F08"
+          ],
+          "text": "Q-BR-51086 line 12 has an expedite fee of $882.50, but we have no written expedite request for lot MEC25-0035 before testing began, as MSA-BR-2025-01, Section 4 (Expedited release) requires. Did you receive a written request from anyone at Halden? If not, please remove the fee."
+        }
+      ],
+      "Q-BR-51095": [
+        {
+          "finding_ids": [
+            "F09"
+          ],
+          "text": "Q-BR-51095 line 7 quotes Assay (HPLC) at $735.00; MSA-BR-2025-01, Schedule A (Pricing) sets $640.00, so we ask for a $95.00 correction."
+        }
+      ],
+      "Q-BR-51114": [
+        {
+          "finding_ids": [
+            "F10"
+          ],
+          "text": "Q-BR-51114 line 8 quotes Related substances (HPLC) at $920.00; MSA-BR-2025-01, Schedule A (Pricing) sets $835.00, so we ask for an $85.00 correction."
+        }
+      ],
+      "Q-BR-51124": [
+        {
+          "finding_ids": [
+            "Q02"
+          ],
+          "text": "Lot ASA81-0044 on Q-BR-51124 starts May 5, 2027, after prices are fixed through April 30, 2027 under MSA-BR-2025-01, Section 2 (Pricing), and there is no signed amendment for the new term yet. Can we confirm together which price will apply before we approve this quote?"
+        }
+      ]
+    },
+    "rejected": [],
+    "attempts": 1
+  },
+  "score": {
+    "issues": 10,
+    "caught": 10,
+    "exact_dollars": 10,
+    "missed": [],
+    "false_positives": [],
+    "decoys": 9,
+    "decoys_flagged": [],
+    "questions": 2,
+    "questions_found": 2,
+    "questions_missed": [],
+    "extra_questions": [],
+    "key_savings": 4235.0,
+    "found_savings_on_caught": 4235.0,
+    "gate": "PASS"
+  },
+  "totals": {
+    "quotes": 18,
+    "quoted": 724404.85,
+    "challenge": 4235.0,
+    "findings": 10,
+    "questions": 2
+  }
+}
