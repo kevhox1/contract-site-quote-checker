@@ -371,6 +371,7 @@ function route() {
   const v = view === 'quote' ? 'quotes' : (VIEWS.includes(view) ? view : 'portfolio');
   if (view && view !== 'quote' && !VIEWS.includes(view)) { location.replace('#portfolio'); return; }
   if (['portfolio', 'bench'].includes(v) ? !S.P : !S.data) return;
+  $('demo').textContent = ['portfolio', 'bench'].includes(v) || !S.data ? 'Demo on fictional data. Halden Consumer Health, all 24 contract sites and every document here are made up.' : `Demo on fictional data. Halden Consumer Health, ${S.data.site.name} and every document here are made up.`;
   if (v === 'bench' && (arg ? decodeURIComponent(arg) : S.bprod) !== S.bprod) renderBench(decodeURIComponent(arg));
   document.querySelectorAll('.view').forEach(s => s.hidden = s.id !== 'v-' + v);
   document.querySelectorAll('#tabs a').forEach(a => { if (a.getAttribute('href') === '#' + v) { a.setAttribute('aria-current', 'page'); a.scrollIntoView({inline: 'nearest', block: 'nearest'}); } else a.removeAttribute('aria-current'); });
