@@ -1,0 +1,6 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2353,IBU200,2025-12-19,IBU200-0009,Blend time change,No: within validated ranges
+CC-2356,APAP500,2026-07-08,APAP500-0023,Blend time change,No: within validated ranges
+CC-2360,CET10,2026-08-19,CET10-0016,Granulation end-point change,No: within validated ranges
+CC-2361,CET10,2026-11-09,CET10-0024,New tablet press qualified,Yes: 3 PV lots
+CC-2366,IBU200,2026-12-07,IBU200-0035,Granulation end-point change,No: within validated ranges

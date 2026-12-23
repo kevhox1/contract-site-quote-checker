@@ -1,0 +1,66 @@
+[
+ {
+  "set": "dev",
+  "role": "used while building",
+  "label": "Sample A: Brightwater",
+  "site": "Brightwater Contract Manufacturing",
+  "score": {
+   "issues": 16,
+   "caught": 16,
+   "exact_dollars": 16,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 3,
+   "questions_found": 3,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 18337.13,
+   "found_savings_on_caught": 18337.13,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 24,
+   "quoted": 1423245.83,
+   "challenge": 18337.13,
+   "findings": 16,
+   "questions": 3
+  },
+  "seconds": 112.6,
+  "cost_usd": 0.97,
+  "run": "2026-12-23T02:02:39"
+ },
+ {
+  "set": "blind",
+  "role": "unseen, run once",
+  "label": "Sample B (unseen): Northfield",
+  "site": "Northfield Pharma Services",
+  "score": {
+   "issues": 16,
+   "caught": 16,
+   "exact_dollars": 16,
+   "missed": [],
+   "false_positives": [],
+   "decoys": 9,
+   "decoys_flagged": [],
+   "questions": 3,
+   "questions_found": 3,
+   "questions_missed": [],
+   "extra_questions": [],
+   "key_savings": 19798.63,
+   "found_savings_on_caught": 19798.63,
+   "gate": "PASS"
+  },
+  "totals": {
+   "quotes": 24,
+   "quoted": 1489448.08,
+   "challenge": 19798.63,
+   "findings": 16,
+   "questions": 3
+  },
+  "seconds": 138.8,
+  "cost_usd": 1.08,
+  "run": "2026-12-23T02:05:09"
+ }
+]

@@ -1,0 +1,451 @@
+{
+  "set": "dev",
+  "site": "Brightwater Contract Manufacturing",
+  "quotes": {
+    "Q-BW-51002": {
+      "lot": "APAP500-0033",
+      "issues": [],
+      "decoys": [
+        "micro_due",
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 70364.4,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51012": {
+      "lot": "IBU200-0034",
+      "issues": [
+        {
+          "type": "early_increase",
+          "saving": 1100.0,
+          "note": "increase before effective date",
+          "line": 1,
+          "code": "M-IBU200"
+        }
+      ],
+      "decoys": [],
+      "questions": [
+        "kf_line"
+      ],
+      "total": 62387.5,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 26,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51016": {
+      "lot": "CET10-0023",
+      "issues": [
+        {
+          "type": "site_error_retest",
+          "saving": 1450.0,
+          "note": "root cause assigned to Site",
+          "line": 12,
+          "code": "S-RET"
+        },
+        {
+          "type": "above_rate",
+          "saving": 125.0,
+          "note": "card 850.0",
+          "line": 8,
+          "code": "T-RS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 41980.4,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 8,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51027": {
+      "lot": "IBU200-0035",
+      "issues": [],
+      "decoys": [
+        "micro_due_change"
+      ],
+      "questions": [],
+      "total": 62842.0,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51033": {
+      "lot": "APAP500-0034",
+      "issues": [
+        {
+          "type": "cu_not_required",
+          "saving": 950.0,
+          "note": "lot 12 since change",
+          "line": 10,
+          "code": "T-CU"
+        },
+        {
+          "type": "pv_commercial",
+          "saving": 6500.0,
+          "note": "commercial lot",
+          "line": 12,
+          "code": "S-PVX"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 78474.45,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 12,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51040": {
+      "lot": "CET10-0024",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 272.13,
+          "note": "8% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 47696.68,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-BW-51046": {
+      "lot": "APAP500-0035",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 70913.15,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 13,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51055": {
+      "lot": "IBU200-0036",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 62371.8,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51057": {
+      "lot": "CET10-0025",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1500.0,
+          "note": "2 extra stages",
+          "line": 9,
+          "code": "T-DIS"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 48905.65,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-BW-51069": {
+      "lot": "APAP500-0036",
+      "issues": [
+        {
+          "type": "cu_not_required",
+          "saving": 950.0,
+          "note": "lot 14 since change",
+          "line": 10,
+          "code": "T-CU"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 69308.5,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 14,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51071": {
+      "lot": "IBU200-0037",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 600.0,
+          "note": "2 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        }
+      ],
+      "decoys": [
+        "cu_required"
+      ],
+      "questions": [],
+      "total": 64041.75,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 3,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51080": {
+      "lot": "CET10-0026",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 47568.4,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-BW-51085": {
+      "lot": "APAP500-0037",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 69047.05,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 15,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51094": {
+      "lot": "IBU200-0038",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 65.0,
+          "note": "card 650.0",
+          "line": 7,
+          "code": "T-ASY"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 62573.55,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 4,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51101": {
+      "lot": "APAP500-0038",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1500.0,
+          "note": "2 extra stages",
+          "line": 10,
+          "code": "T-DIS"
+        },
+        {
+          "type": "duplicate",
+          "saving": 850.0,
+          "note": "repeat",
+          "line": 9,
+          "code": "T-RS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 70738.95,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 16,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51106": {
+      "lot": "IBU200-0039",
+      "issues": [
+        {
+          "type": "duplicate",
+          "saving": 850.0,
+          "note": "repeat",
+          "line": 9,
+          "code": "T-RS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 63701.9,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 5,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51113": {
+      "lot": "APAP500-0039",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 70769.3,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 17,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51124": {
+      "lot": "CET10-0027",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 40896.2,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51132": {
+      "lot": "IBU200-0040",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 100.0,
+          "note": "amount overstated",
+          "line": 7,
+          "code": "T-ASY"
+        }
+      ],
+      "decoys": [
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 61701.35,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 6,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51138": {
+      "lot": "APAP500-0040",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 68350.1,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 18,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51141": {
+      "lot": "CET10-0028",
+      "issues": [
+        {
+          "type": "expedite_unrequested",
+          "saving": 925.0,
+          "note": "no written request",
+          "line": 12,
+          "code": "F-EXP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 42102.15,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51150": {
+      "lot": "IBU200-0041",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 62873.95,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 7,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51160": {
+      "lot": "CET10-0029",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 600.0,
+          "note": "2 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        }
+      ],
+      "decoys": [],
+      "questions": [
+        "sop_line"
+      ],
+      "total": 42541.4,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 3,
+        "type": "commercial"
+      }
+    },
+    "Q-BW-51167": {
+      "lot": "CET10-0030",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 41095.25,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 4,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 24,
+    "issues": 16,
+    "savings": 18337.13,
+    "decoys": 9,
+    "questions": 3,
+    "quoted_total": 1423245.83,
+    "quotes_with_issues": 13
+  }
+}

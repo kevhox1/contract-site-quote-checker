@@ -1,0 +1,9 @@
+deviation_id,lot,opened,description,root_cause,root_cause_party
+DEV-4215,APAP500-0006,2025-11-11,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4216,APAP500-0008,2025-12-29,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4220,CET10-0004,2026-03-23,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4226,CET10-0010,2026-06-19,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4228,IBU200-0023,2026-07-17,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4235,IBU200-0031,2026-11-26,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4236,APAP500-0031,2026-12-07,"Out-of-specification assay result at release testing, APAP500-0031",Halden-supplied reference standard outside its retest date,Halden-supplied material
+DEV-4241,CET10-0020,2026-12-07,"Out-of-specification assay result at release testing, CET10-0020",HPLC column past qualified life,Site

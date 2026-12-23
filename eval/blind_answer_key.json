@@ -1,0 +1,452 @@
+{
+  "set": "blind",
+  "site": "Northfield Pharma Services",
+  "quotes": {
+    "Q-NF-51005": {
+      "lot": "NAP220-0039",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 642.0,
+          "note": "7 since last micro",
+          "line": 10,
+          "code": "T-MIC"
+        },
+        {
+          "type": "early_increase",
+          "saving": 1551.5,
+          "note": "increase before effective date",
+          "line": 1,
+          "code": "M-NAP220"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 82524.45,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 8,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51008": {
+      "lot": "LOR10-0028",
+      "issues": [],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 46213.2,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 13,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51015": {
+      "lot": "FAM20-0021",
+      "issues": [
+        {
+          "type": "site_error_retest",
+          "saving": 1551.5,
+          "note": "root cause assigned to Site",
+          "line": 12,
+          "code": "S-RET"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 55857.35,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 10,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51025": {
+      "lot": "NAP220-0040",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 82603.7,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51034": {
+      "lot": "LOR10-0029",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 45177.25,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 14,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51037": {
+      "lot": "FAM20-0022",
+      "issues": [],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [
+        "kf_line"
+      ],
+      "total": 54685.05,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51043": {
+      "lot": "LOR10-0030",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 45248.65,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 15,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51051": {
+      "lot": "NAP220-0041",
+      "issues": [],
+      "decoys": [
+        "cu_required"
+      ],
+      "questions": [],
+      "total": 84008.8,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51058": {
+      "lot": "FAM20-0023",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 900.0,
+          "note": "amount overstated",
+          "line": 1,
+          "code": "M-FAM20"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 55015.8,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 12,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51069": {
+      "lot": "LOR10-0031",
+      "issues": [
+        {
+          "type": "pv_commercial",
+          "saving": 6955.0,
+          "note": "commercial lot",
+          "line": 12,
+          "code": "S-PVX"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 51299.6,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 16,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51074": {
+      "lot": "NAP220-0042",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1605.0,
+          "note": "2 extra stages",
+          "line": 9,
+          "code": "T-DIS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 83068.6,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 3,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51078": {
+      "lot": "FAM20-0024",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 90.5,
+          "note": "card 909.5",
+          "line": 8,
+          "code": "T-RS"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 61236.3,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-NF-51085": {
+      "lot": "LOR10-0032",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 90.5,
+          "note": "card 909.5",
+          "line": 8,
+          "code": "T-RS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 44337.45,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 17,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51095": {
+      "lot": "NAP220-0043",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 642.0,
+          "note": "3 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        },
+        {
+          "type": "duplicate",
+          "saving": 160.5,
+          "note": "repeat",
+          "line": 6,
+          "code": "T-APP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 83430.45,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 4,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51100": {
+      "lot": "FAM20-0025",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 60407.65,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-NF-51107": {
+      "lot": "NAP220-0044",
+      "issues": [
+        {
+          "type": "cu_not_required",
+          "saving": 1016.5,
+          "note": "lot 5 since change",
+          "line": 10,
+          "code": "T-CU"
+        }
+      ],
+      "decoys": [
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 81475.15,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 5,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51114": {
+      "lot": "LOR10-0033",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1605.0,
+          "note": "2 extra stages",
+          "line": 10,
+          "code": "T-DIS"
+        },
+        {
+          "type": "duplicate",
+          "saving": 695.5,
+          "note": "repeat",
+          "line": 8,
+          "code": "T-ASY"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 47116.55,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 18,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51120": {
+      "lot": "FAM20-0026",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 286.88,
+          "note": "7.5% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 60539.13,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-NF-51132": {
+      "lot": "LOR10-0034",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 46084.05,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 19,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51139": {
+      "lot": "NAP220-0045",
+      "issues": [
+        {
+          "type": "cu_not_required",
+          "saving": 1016.5,
+          "note": "lot 6 since change",
+          "line": 10,
+          "code": "T-CU"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 80937.55,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 6,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51143": {
+      "lot": "LOR10-0035",
+      "issues": [
+        {
+          "type": "expedite_unrequested",
+          "saving": 989.75,
+          "note": "no written request",
+          "line": 12,
+          "code": "F-EXP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 46205.85,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 20,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51152": {
+      "lot": "NAP220-0046",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 82323.45,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 7,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51157": {
+      "lot": "FAM20-0027",
+      "issues": [],
+      "decoys": [
+        "micro_due_change"
+      ],
+      "questions": [
+        "sop_line"
+      ],
+      "total": 55473.25,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-NF-51167": {
+      "lot": "FAM20-0028",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 54178.8,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 24,
+    "issues": 16,
+    "savings": 19798.63,
+    "decoys": 9,
+    "questions": 3,
+    "quoted_total": 1489448.08,
+    "quotes_with_issues": 13
+  }
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contract Site Quote Checker</title>
+<meta name="description" content="Checks every line of a contract manufacturer's batch quotes against the supply agreement, Schedule A pricing and the testing protocols before the POs go out, and drafts the letter to the site. Demo on fictional data.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='4' y='3' width='17' height='22' rx='2' fill='white' stroke='%2314171a' stroke-width='2'/%3E%3Ccircle cx='21' cy='20' r='5' fill='%23b4232c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="mark" href="#overview" aria-label="Quote Checker, overview">
+      <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><rect x="4" y="3" width="17" height="22" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 9h9M8 13h9M8 17h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="21" cy="20" r="5" fill="var(--bad)"/><path d="M19 20h4" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Quote Checker <em>for contract sites</em></span>
+    </a>
+    <nav class="tabs" id="tabs" aria-label="Views">
+      <a href="#overview">Overview</a>
+      <a href="#quotes">Quotes</a>
+      <a href="#note">Letter to the site</a>
+      <a href="#rules">Source documents</a>
+      <a href="#method">How it works</a>
+    </nav>
+    <label class="setpick"><span>Demo data</span>
+      <select id="set" aria-label="Sample quote package"></select>
+    </label>
+  </div>
+  <p class="demo wrap" id="demo">Demo on fictional data. Halden Consumer Health, its contract sites and every document here are made up.</p>
+</header>
+
+<main id="main" class="wrap" tabindex="-1">
+  <p class="loading" id="loading" role="status">Loading the run…</p>
+
+  <section id="v-overview" class="view" hidden>
+    <div class="hero">
+      <div>
+        <p class="kicker" id="o-kicker"></p>
+        <h1 id="o-title" tabindex="-1"></h1>
+        <p class="sub" id="o-sub"></p>
+        <p class="cta" id="o-cta"></p>
+      </div>
+      <a class="example" id="o-example"></a>
+    </div>
+    <dl class="stats" id="o-stats"></dl>
+    <div class="explain" id="o-explain"></div>
+    <div class="cols">
+      <figure class="card">
+        <figcaption><h2>Where the overcharges are</h2><p class="note">Dollars that can be challenged, by reason. Select a reason to filter the quotes below.</p></figcaption>
+        <div id="o-bars"></div>
+      </figure>
+      <article class="card">
+        <h2>Summary for the site manager</h2>
+        <p class="note">Drafted from the findings. Every amount and count is checked against them.</p>
+        <ul class="memo" id="o-memo"></ul>
+        <h3 class="sub3">Likely causes (internal, not sent to the site)</h3>
+        <ul class="patterns" id="o-patterns"></ul>
+      </article>
+    </div>
+    <h2 class="sec" id="o-quotes-h">Every quote</h2>
+    <p class="note" id="o-quotes-note"></p>
+    <div class="scroll"><table class="tbl stack" id="o-quotes"></table></div>
+  </section>
+
+  <section id="v-quotes" class="view" hidden>
+    <div class="qhead">
+      <div>
+        <p class="kicker"><a href="#overview">All quotes</a> <span id="q-pos"></span></p>
+        <h1 id="q-title" tabindex="-1"></h1>
+        <p class="sub" id="q-sub"></p>
+      </div>
+      <div class="qnav"><a class="btn" id="q-prev" href="#">Previous</a><a class="btn" id="q-next" href="#">Next</a><a class="btn" id="q-pdf" target="_blank" rel="noopener">Open the quote PDF</a></div>
+    </div>
+    <dl class="facts" id="q-facts"></dl>
+    <div class="fix" id="q-fix"></div>
+    <div class="qgrid">
+      <div>
+        <div class="scroll"><table class="tbl lines" id="q-lines"></table></div>
+        <p class="note">Select a line to see the rule, the record and the math behind its status.</p>
+      </div>
+      <aside class="panel" id="q-panel" aria-live="polite"></aside>
+    </div>
+    <div class="cols">
+      <article class="card"><h2>Talking points for the call</h2><ol id="q-points" class="points"></ol></article>
+      <article class="card"><h2>Questions for the site</h2><div id="q-questions"></div></article>
+    </div>
+  </section>
+
+  <section id="v-note" class="view" hidden>
+    <div class="qhead">
+      <div>
+        <h1 tabindex="-1">Letter to the site</h1>
+        <p class="sub">One letter to the site's account manager for the whole package: how many quotes can be approved, every line that needs a revised quote, and the open questions. It is a draft for the site manager to edit and send. The tool never sends anything.</p>
+      </div>
+      <div class="qnav"><button class="btn" id="n-copy" type="button">Copy as text</button></div>
+    </div>
+    <article class="letter" id="n-body"></article>
+  </section>
+
+  <section id="v-rules" class="view" hidden>
+    <h1 tabindex="-1">Source documents</h1>
+    <p class="sub">The rules the checker used, each quoted word for word from the supply agreement, Amendment 1, the testing protocols and the validation documents. A rule whose quote could not be found on its page was thrown away and never used.</p>
+    <div id="r-body"></div>
+  </section>
+
+  <section id="v-method" class="view" hidden>
+    <h1 tabindex="-1">How it works</h1>
+    <p class="sub">The model reads documents. Code decides what each lot needs and does all the math. Every correction traces to a clause, a lot record or a line on the quote. The likely causes are inferences and are labeled as such.</p>
+    <ol class="flow" id="m-flow"></ol>
+    <h2 class="sec">Test results</h2>
+    <div class="scroll"><table class="tbl stack" id="m-res"></table></div>
+    <div id="m-notes"></div>
+  </section>
+</main>
+<footer class="wrap foot">
+  <p>Built by Kevin Hoxha with AI coding tools: Kevin wrote the spec, the rules and the test design, directed the coding agents and reviewed every result. <a href="https://github.com/kevhox1/contract-site-quote-checker">Code and test data on GitHub</a>.</p>
+</footer>
+<script src="app/app.js"></script>
+</body>
+</html>
