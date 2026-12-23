@@ -1,0 +1,264 @@
+{
+  "set": "s13",
+  "site": "Westgate Tableting",
+  "quotes": {
+    "Q-WG-51001": {
+      "lot": "DPH25-0032",
+      "issues": [],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 45958.25,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 20,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51013": {
+      "lot": "CPM4-0030",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 34497.05,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 6,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51015": {
+      "lot": "APAP500-0038",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 76099.45,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 26,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51023": {
+      "lot": "NAP220-0026",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 635.0,
+          "note": "4 since last micro",
+          "line": 10,
+          "code": "T-MIC"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 77104.8,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 15,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51034": {
+      "lot": "DPH25-0033",
+      "issues": [
+        {
+          "type": "pv_commercial",
+          "saving": 7540.0,
+          "note": "commercial lot",
+          "line": 12,
+          "code": "S-PVX"
+        }
+      ],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [],
+      "total": 52626.6,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 21,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51040": {
+      "lot": "CPM4-0031",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 635.0,
+          "note": "6 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        },
+        {
+          "type": "early_increase",
+          "saving": 800.0,
+          "note": "increase before effective date",
+          "line": 1,
+          "code": "M-CPM4"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 35997.15,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 7,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51048": {
+      "lot": "APAP500-0039",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 76249.6,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 27,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51051": {
+      "lot": "NAP220-0027",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 76945.45,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 16,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51062": {
+      "lot": "CPM4-0032",
+      "issues": [],
+      "decoys": [
+        "pv_validation",
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 43857.4,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-WG-51069": {
+      "lot": "DPH25-0034",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 44787.6,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 22,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51074": {
+      "lot": "APAP500-0040",
+      "issues": [],
+      "decoys": [
+        "cu_required",
+        "micro_due_change"
+      ],
+      "questions": [],
+      "total": 77646.45,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51082": {
+      "lot": "NAP220-0028",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 80219.55,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 17,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51087": {
+      "lot": "DPH25-0035",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 635.0,
+          "note": "2 since last micro",
+          "line": 10,
+          "code": "T-MIC"
+        }
+      ],
+      "decoys": [],
+      "questions": [
+        "kf_line"
+      ],
+      "total": 45247.5,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 23,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51095": {
+      "lot": "CPM4-0033",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 43555.0,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-WG-51103": {
+      "lot": "APAP500-0041",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 76898.05,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-WG-51107": {
+      "lot": "NAP220-0029",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 77819.05,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 18,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 16,
+    "issues": 5,
+    "savings": 10245.0,
+    "decoys": 8,
+    "questions": 2,
+    "quoted_total": 965508.95,
+    "quotes_with_issues": 4
+  }
+}

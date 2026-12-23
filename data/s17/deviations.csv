@@ -1,0 +1,8 @@
+deviation_id,lot,opened,description,root_cause,root_cause_party
+DEV-4205,PHE10-0004,2025-10-28,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4210,ASA81-0012,2025-12-01,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4216,MEC25-0009,2026-02-16,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4218,MEC25-0011,2026-03-16,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4223,PHE10-0017,2026-05-07,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4227,ASA81-0028,2026-07-20,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4232,PHE10-0030,2026-12-07,"Out-of-specification assay result at release testing, PHE10-0030",Halden-approved method revision issued after testing started,Halden

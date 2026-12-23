@@ -1,0 +1,10 @@
+deviation_id,lot,opened,description,root_cause,root_cause_party
+DEV-4263,DPH25-0008,2026-01-07,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4267,CPM4-0013,2026-04-14,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4270,NAP220-0009,2026-04-20,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4274,CPM4-0014,2026-05-04,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4279,NAP220-0011,2026-06-04,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4282,DPH25-0021,2026-07-29,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4286,APAP500-0033,2026-10-05,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4293,APAP500-0034,2026-10-20,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4296,DPH25-0029,2026-12-01,"Out-of-specification assay result at release testing, DPH25-0029",Halden-approved method revision issued after testing started,Halden

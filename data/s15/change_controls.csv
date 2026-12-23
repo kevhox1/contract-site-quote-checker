@@ -1,0 +1,7 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2308,ASA81,2025-11-14,ASA81-0009,Coating pan load change,No: within validated ranges
+CC-2310,MEC25,2026-03-17,MEC25-0008,Blend time change,No: within validated ranges
+CC-2313,CET10,2026-03-25,CET10-0009,Compression force range update,No: within validated ranges
+CC-2317,LOR10,2026-06-17,LOR10-0015,Granulation end-point change,No: within validated ranges
+CC-2320,LOR10,2026-11-03,LOR10-0029,New tablet press qualified,Yes: 3 PV lots
+CC-2322,ASA81,2026-12-02,ASA81-0039,Compression force range update,No: within validated ranges

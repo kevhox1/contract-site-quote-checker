@@ -1,0 +1,199 @@
+{
+  "set": "s16",
+  "site": "Fenwick Solid Dose",
+  "quotes": {
+    "Q-FW-51006": {
+      "lot": "MEC25-0030",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 660.0,
+          "note": "9 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        },
+        {
+          "type": "duplicate",
+          "saving": 715.0,
+          "note": "repeat",
+          "line": 8,
+          "code": "T-ASY"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 33837.05,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 10,
+        "type": "commercial"
+      }
+    },
+    "Q-FW-51009": {
+      "lot": "PHE10-0027",
+      "issues": [],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 33865.15,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 12,
+        "type": "commercial"
+      }
+    },
+    "Q-FW-51016": {
+      "lot": "LEV5-0037",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 100.0,
+          "note": "amount overstated",
+          "line": 7,
+          "code": "T-ASY"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 38478.8,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 21,
+        "type": "commercial"
+      }
+    },
+    "Q-FW-51022": {
+      "lot": "MEC25-0031",
+      "issues": [],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [],
+      "total": 32661.1,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    },
+    "Q-FW-51033": {
+      "lot": "PHE10-0028",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 33457.05,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 13,
+        "type": "commercial"
+      }
+    },
+    "Q-FW-51038": {
+      "lot": "LEV5-0038",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 37243.15,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 22,
+        "type": "commercial"
+      }
+    },
+    "Q-FW-51045": {
+      "lot": "MEC25-0032",
+      "issues": [],
+      "decoys": [
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 32931.05,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 12,
+        "type": "commercial"
+      }
+    },
+    "Q-FW-51052": {
+      "lot": "PHE10-0029",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 40850.4,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-FW-51060": {
+      "lot": "LEV5-0039",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 37858.45,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 23,
+        "type": "commercial"
+      }
+    },
+    "Q-FW-51066": {
+      "lot": "MEC25-0033",
+      "issues": [],
+      "decoys": [
+        "cu_required",
+        "micro_due_change"
+      ],
+      "questions": [],
+      "total": 35151.6,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-FW-51074": {
+      "lot": "PHE10-0030",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 40816.8,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-FW-51080": {
+      "lot": "LEV5-0040",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 38042.2,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 24,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 12,
+    "issues": 3,
+    "savings": 1475.0,
+    "decoys": 8,
+    "questions": 1,
+    "quoted_total": 435192.8,
+    "quotes_with_issues": 2
+  }
+}

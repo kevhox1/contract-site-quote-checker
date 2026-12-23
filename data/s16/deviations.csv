@@ -1,0 +1,8 @@
+deviation_id,lot,opened,description,root_cause,root_cause_party
+DEV-4117,MEC25-0008,2026-03-04,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4121,LEV5-0017,2026-03-23,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4124,PHE10-0010,2026-04-15,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4128,MEC25-0017,2026-07-03,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4131,PHE10-0022,2026-10-26,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4136,LEV5-0034,2026-11-18,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4140,PHE10-0024,2026-12-07,"Out-of-specification assay result at release testing, PHE10-0024",Halden-approved method revision issued after testing started,Halden

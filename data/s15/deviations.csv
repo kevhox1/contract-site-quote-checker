@@ -1,0 +1,10 @@
+deviation_id,lot,opened,description,root_cause,root_cause_party
+DEV-4216,ASA81-0018,2026-04-17,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4220,LOR10-0008,2026-04-21,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4222,MEC25-0010,2026-05-19,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4227,CET10-0016,2026-08-03,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4233,MEC25-0018,2026-08-31,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4236,LOR10-0019,2026-09-14,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4239,ASA81-0030,2026-09-25,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4245,CET10-0022,2026-10-27,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4246,MEC25-0023,2026-12-07,"Out-of-specification assay result at release testing, MEC25-0023",Halden-supplied reference standard outside its retest date,Halden-supplied material

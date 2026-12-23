@@ -1,0 +1,7 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2330,APAP500,2025-12-08,APAP500-0013,Compression force range update,No: within validated ranges
+CC-2332,DPH25,2026-03-05,DPH25-0013,Coating pan load change,No: within validated ranges
+CC-2337,NAP220,2026-05-20,NAP220-0012,Coating pan load change,No: within validated ranges
+CC-2340,CPM4,2026-09-25,CPM4-0025,Blend time change,No: within validated ranges
+CC-2341,CPM4,2026-11-03,CPM4-0032,New tablet press qualified,Yes: 3 PV lots
+CC-2344,APAP500,2026-12-02,APAP500-0040,Granulation end-point change,No: within validated ranges

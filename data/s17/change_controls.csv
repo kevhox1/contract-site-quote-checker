@@ -1,0 +1,6 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2390,MEC25,2026-06-01,MEC25-0019,Blend time change,No: within validated ranges
+CC-2395,ASA81,2026-08-21,ASA81-0032,Coating pan load change,No: within validated ranges
+CC-2397,PHE10,2026-08-24,PHE10-0026,Blend time change,No: within validated ranges
+CC-2401,PHE10,2026-11-20,PHE10-0036,New tablet press qualified,Yes: 3 PV lots
+CC-2404,MEC25,2026-12-04,MEC25-0034,Granulation end-point change,No: within validated ranges
