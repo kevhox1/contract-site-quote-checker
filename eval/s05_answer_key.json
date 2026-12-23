@@ -1,0 +1,203 @@
+{
+  "set": "s05",
+  "site": "Kestrel Point Manufacturing",
+  "quotes": {
+    "Q-KP-51004": {
+      "lot": "NAP220-0022",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 78143.4,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 16,
+        "type": "commercial"
+      }
+    },
+    "Q-KP-51012": {
+      "lot": "CPM4-0030",
+      "issues": [],
+      "decoys": [
+        "micro_due",
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 37542.5,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 21,
+        "type": "commercial"
+      }
+    },
+    "Q-KP-51019": {
+      "lot": "CPM4-0031",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 1000.0,
+          "note": "amount overstated",
+          "line": 6,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 43840.7,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-KP-51023": {
+      "lot": "NAP220-0023",
+      "issues": [],
+      "decoys": [
+        "micro_due_change"
+      ],
+      "questions": [
+        "sop_line"
+      ],
+      "total": 79217.6,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-KP-51033": {
+      "lot": "NAP220-0024",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 450.0,
+          "note": "amount overstated",
+          "line": 5,
+          "code": "T-APP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 81139.7,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-KP-51037": {
+      "lot": "CPM4-0032",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 43697.65,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-KP-51045": {
+      "lot": "NAP220-0025",
+      "issues": [],
+      "decoys": [
+        "cu_required"
+      ],
+      "questions": [],
+      "total": 78947.75,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 3,
+        "type": "commercial"
+      }
+    },
+    "Q-KP-51051": {
+      "lot": "CPM4-0033",
+      "issues": [],
+      "decoys": [
+        "pv_validation",
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 43949.65,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-KP-51061": {
+      "lot": "NAP220-0026",
+      "issues": [
+        {
+          "type": "duplicate",
+          "saving": 395.0,
+          "note": "repeat",
+          "line": 7,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 77494.7,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 4,
+        "type": "commercial"
+      }
+    },
+    "Q-KP-51069": {
+      "lot": "NAP220-0027",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 79095.75,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 5,
+        "type": "commercial"
+      }
+    },
+    "Q-KP-51074": {
+      "lot": "CPM4-0034",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 36878.4,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-KP-51078": {
+      "lot": "CPM4-0035",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 36454.75,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 12,
+    "issues": 3,
+    "savings": 1845.0,
+    "decoys": 9,
+    "questions": 2,
+    "quoted_total": 716402.55,
+    "quotes_with_issues": 3
+  }
+}

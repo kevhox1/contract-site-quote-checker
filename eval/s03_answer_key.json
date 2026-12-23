@@ -1,0 +1,216 @@
+{
+  "set": "s03",
+  "site": "Redfern Health Products",
+  "quotes": {
+    "Q-RH-51005": {
+      "lot": "NAP220-0037",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 70609.55,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 23,
+        "type": "commercial"
+      }
+    },
+    "Q-RH-51009": {
+      "lot": "LOP2-0027",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 34391.8,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 9,
+        "type": "commercial"
+      }
+    },
+    "Q-RH-51015": {
+      "lot": "LEV5-0024",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 100.0,
+          "note": "amount overstated",
+          "line": 2,
+          "code": "P-PKG"
+        }
+      ],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 37907.15,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 7,
+        "type": "commercial"
+      }
+    },
+    "Q-RH-51025": {
+      "lot": "NAP220-0038",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 71997.45,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 24,
+        "type": "commercial"
+      }
+    },
+    "Q-RH-51032": {
+      "lot": "LEV5-0025",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 36623.55,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 8,
+        "type": "commercial"
+      }
+    },
+    "Q-RH-51039": {
+      "lot": "LOP2-0028",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 157.02,
+          "note": "8% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 34357.72,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 10,
+        "type": "commercial"
+      }
+    },
+    "Q-RH-51043": {
+      "lot": "NAP220-0039",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 110.0,
+          "note": "card 720.0",
+          "line": 7,
+          "code": "T-ASY"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 71577.2,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 25,
+        "type": "commercial"
+      }
+    },
+    "Q-RH-51052": {
+      "lot": "LOP2-0029",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 110.0,
+          "note": "card 720.0",
+          "line": 7,
+          "code": "T-ASY"
+        }
+      ],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [],
+      "total": 35107.0,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    },
+    "Q-RH-51061": {
+      "lot": "LEV5-0026",
+      "issues": [],
+      "decoys": [
+        "increase_applied"
+      ],
+      "questions": [
+        "kf_line"
+      ],
+      "total": 37739.6,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 9,
+        "type": "commercial"
+      }
+    },
+    "Q-RH-51066": {
+      "lot": "NAP220-0040",
+      "issues": [],
+      "decoys": [
+        "cu_required",
+        "micro_due_change"
+      ],
+      "questions": [],
+      "total": 74064.65,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-RH-51072": {
+      "lot": "LEV5-0027",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 450.0,
+          "note": "card 425.0",
+          "line": 2,
+          "code": "P-PKG"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 44969.4,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-RH-51078": {
+      "lot": "LOP2-0030",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 34204.9,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 12,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 12,
+    "issues": 5,
+    "savings": 927.02,
+    "decoys": 7,
+    "questions": 2,
+    "quoted_total": 583549.97,
+    "quotes_with_issues": 5
+  }
+}

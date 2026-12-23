@@ -1,0 +1,265 @@
+{
+  "set": "s04",
+  "site": "Tamarack Tablet Works",
+  "quotes": {
+    "Q-TT-51001": {
+      "lot": "DPH25-0033",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 232.56,
+          "note": "8% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [],
+      "questions": [
+        "kf_line"
+      ],
+      "total": 38642.16,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 20,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51011": {
+      "lot": "LOP2-0019",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 32302.85,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 9,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51018": {
+      "lot": "LOR10-0035",
+      "issues": [],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [
+        "sop_line"
+      ],
+      "total": 41170.3,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 29,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51027": {
+      "lot": "DPH25-0034",
+      "issues": [],
+      "decoys": [
+        "micro_due_change"
+      ],
+      "questions": [],
+      "total": 39442.9,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51030": {
+      "lot": "LOP2-0020",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 80.0,
+          "note": "card 820.0",
+          "line": 8,
+          "code": "T-RS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 32985.55,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 10,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51037": {
+      "lot": "LOR10-0036",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1310.0,
+          "note": "2 extra stages",
+          "line": 9,
+          "code": "T-DIS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 39616.4,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 30,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51046": {
+      "lot": "DPH25-0035",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 38728.25,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51054": {
+      "lot": "LOR10-0037",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 450.0,
+          "note": "amount overstated",
+          "line": 8,
+          "code": "T-RS"
+        }
+      ],
+      "decoys": [
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 40870.05,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 31,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51059": {
+      "lot": "LOP2-0021",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 258.7,
+          "note": "10% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [],
+      "total": 33406.4,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51064": {
+      "lot": "DPH25-0036",
+      "issues": [],
+      "decoys": [
+        "cu_required"
+      ],
+      "questions": [],
+      "total": 39070.55,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 3,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51072": {
+      "lot": "LOR10-0038",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 39935.25,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 32,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51079": {
+      "lot": "LOP2-0022",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 38882.25,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-TT-51087": {
+      "lot": "DPH25-0037",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1310.0,
+          "note": "2 extra stages",
+          "line": 9,
+          "code": "T-DIS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 39588.75,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 4,
+        "type": "commercial"
+      }
+    },
+    "Q-TT-51094": {
+      "lot": "LOP2-0023",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 38632.35,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-TT-51100": {
+      "lot": "LOR10-0039",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 39688.6,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 33,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 15,
+    "issues": 6,
+    "savings": 3641.26,
+    "decoys": 8,
+    "questions": 3,
+    "quoted_total": 572962.61,
+    "quotes_with_issues": 6
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "set": "s06",
+  "site": "Pellston Labs",
+  "quotes": {
+    "Q-PL-51001": {
+      "lot": "APAP500-0019",
+      "issues": [],
+      "decoys": [
+        "micro_due",
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 77237.5,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51011": {
+      "lot": "CET10-0039",
+      "issues": [
+        {
+          "type": "site_error_retest",
+          "saving": 1250.0,
+          "note": "root cause assigned to Site",
+          "line": 12,
+          "code": "S-RET"
+        },
+        {
+          "type": "math_error",
+          "saving": 900.0,
+          "note": "amount overstated",
+          "line": 10,
+          "code": "T-CU"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 45133.9,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 23,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51015": {
+      "lot": "APAP500-0020",
+      "issues": [],
+      "decoys": [
+        "cu_required"
+      ],
+      "questions": [
+        "sop_line"
+      ],
+      "total": 77488.05,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51026": {
+      "lot": "CET10-0040",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 42890.45,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 24,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51033": {
+      "lot": "APAP500-0021",
+      "issues": [
+        {
+          "type": "duplicate",
+          "saving": 140.0,
+          "note": "repeat",
+          "line": 6,
+          "code": "T-APP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 77787.0,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51040": {
+      "lot": "CET10-0041",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 43487.8,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 25,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51048": {
+      "lot": "APAP500-0022",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 76486.95,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 3,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51050": {
+      "lot": "CET10-0042",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [
+        "kf_line"
+      ],
+      "total": 50400.3,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-PL-51060": {
+      "lot": "APAP500-0023",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 530.0,
+          "note": "3 since last micro",
+          "line": 10,
+          "code": "T-MIC"
+        },
+        {
+          "type": "math_error",
+          "saving": 1000.0,
+          "note": "amount overstated",
+          "line": 9,
+          "code": "T-DIS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 76391.1,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 4,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51067": {
+      "lot": "CET10-0043",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 49575.9,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-PL-51074": {
+      "lot": "APAP500-0024",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 74146.05,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 5,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51082": {
+      "lot": "CET10-0044",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 100.0,
+          "note": "amount overstated",
+          "line": 8,
+          "code": "T-RS"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 50015.05,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-PL-51090": {
+      "lot": "APAP500-0025",
+      "issues": [
+        {
+          "type": "duplicate",
+          "saving": 330.0,
+          "note": "repeat",
+          "line": 7,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 76518.3,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 6,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51095": {
+      "lot": "APAP500-0026",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 50.0,
+          "note": "card 330.0",
+          "line": 7,
+          "code": "T-ID"
+        },
+        {
+          "type": "duplicate",
+          "saving": 140.0,
+          "note": "repeat",
+          "line": 6,
+          "code": "T-APP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 75652.75,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 7,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51100": {
+      "lot": "CET10-0045",
+      "issues": [],
+      "decoys": [
+        "micro_due_change",
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 44638.35,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-PL-51109": {
+      "lot": "CET10-0046",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 44444.35,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 16,
+    "issues": 9,
+    "savings": 4440.0,
+    "decoys": 9,
+    "questions": 3,
+    "quoted_total": 982293.8,
+    "quotes_with_issues": 6
+  }
+}

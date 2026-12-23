@@ -1,0 +1,6 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2216,NAP220,2026-01-16,NAP220-0015,Coating pan load change,No: within validated ranges
+CC-2220,LOP2,2026-08-11,LOP2-0019,Blend time change,No: within validated ranges
+CC-2222,LEV5,2026-09-11,LEV5-0018,Granulation end-point change,No: within validated ranges
+CC-2226,LEV5,2026-11-19,LEV5-0027,New tablet press qualified,Yes: 3 PV lots
+CC-2229,NAP220,2026-12-08,NAP220-0040,Granulation end-point change,No: within validated ranges

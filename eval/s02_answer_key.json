@@ -1,0 +1,334 @@
+{
+  "set": "s02",
+  "site": "Corlett Contract Solutions",
+  "quotes": {
+    "Q-CO-51006": {
+      "lot": "APAP325-0024",
+      "issues": [
+        {
+          "type": "cu_not_required",
+          "saving": 980.0,
+          "note": "lot 14 since change",
+          "line": 10,
+          "code": "T-CU"
+        },
+        {
+          "type": "site_error_retest",
+          "saving": 1535.0,
+          "note": "root cause assigned to Site",
+          "line": 12,
+          "code": "S-RET"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 63123.05,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 14,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51008": {
+      "lot": "PHE10-0036",
+      "issues": [
+        {
+          "type": "early_increase",
+          "saving": 600.0,
+          "note": "increase before effective date",
+          "line": 1,
+          "code": "M-PHE10"
+        }
+      ],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 34254.55,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 9,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51019": {
+      "lot": "APAP325-0025",
+      "issues": [
+        {
+          "type": "cu_not_required",
+          "saving": 980.0,
+          "note": "lot 15 since change",
+          "line": 10,
+          "code": "T-CU"
+        },
+        {
+          "type": "above_rate",
+          "saving": 35.0,
+          "note": "card 345.0",
+          "line": 6,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 61334.3,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 15,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51023": {
+      "lot": "PHE10-0037",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 33864.55,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 10,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51030": {
+      "lot": "APAP325-0026",
+      "issues": [],
+      "decoys": [
+        "micro_due_change",
+        "cu_required"
+      ],
+      "questions": [],
+      "total": 61634.15,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51041": {
+      "lot": "PHE10-0038",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 187.35,
+          "note": "10% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [],
+      "total": 33471.7,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51043": {
+      "lot": "APAP325-0027",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 61737.15,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51050": {
+      "lot": "PHE10-0039",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [
+        "sop_line"
+      ],
+      "total": 41393.2,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-CO-51061": {
+      "lot": "APAP325-0028",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 839.9,
+          "note": "10% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        },
+        {
+          "type": "math_error",
+          "saving": 450.0,
+          "note": "amount overstated",
+          "line": 5,
+          "code": "T-APP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 63987.8,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 3,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51066": {
+      "lot": "PHE10-0040",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 20.0,
+          "note": "card 345.0",
+          "line": 6,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 40408.3,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-CO-51076": {
+      "lot": "APAP325-0029",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 61165.6,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 4,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51079": {
+      "lot": "PHE10-0041",
+      "issues": [],
+      "decoys": [
+        "pv_validation",
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 40610.9,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-CO-51085": {
+      "lot": "APAP325-0030",
+      "issues": [
+        {
+          "type": "expedite_unrequested",
+          "saving": 716.25,
+          "note": "no written request",
+          "line": 11,
+          "code": "F-EXP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 62091.85,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 5,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51097": {
+      "lot": "APAP325-0031",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 590.0,
+          "note": "5 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        },
+        {
+          "type": "duplicate",
+          "saving": 160.0,
+          "note": "repeat",
+          "line": 6,
+          "code": "T-APP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 62277.85,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 6,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51103": {
+      "lot": "PHE10-0042",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1610.0,
+          "note": "2 extra stages",
+          "line": 9,
+          "code": "T-DIS"
+        },
+        {
+          "type": "above_rate",
+          "saving": 50.0,
+          "note": "card 345.0",
+          "line": 6,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 35350.7,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-CO-51107": {
+      "lot": "PHE10-0043",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 32743.7,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 16,
+    "issues": 14,
+    "savings": 8753.5,
+    "decoys": 9,
+    "questions": 2,
+    "quoted_total": 789449.35,
+    "quotes_with_issues": 9
+  }
+}

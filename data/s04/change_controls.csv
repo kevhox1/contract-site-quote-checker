@@ -1,0 +1,6 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2240,LOR10,2025-11-06,LOR10-0007,Granulation end-point change,No: within validated ranges
+CC-2242,DPH25,2026-03-06,DPH25-0014,Compression force range update,No: within validated ranges
+CC-2244,LOP2,2026-08-13,LOP2-0011,Granulation end-point change,No: within validated ranges
+CC-2248,LOP2,2026-11-17,LOP2-0022,New tablet press qualified,Yes: 3 PV lots
+CC-2251,DPH25,2026-12-01,DPH25-0034,Coating pan load change,No: within validated ranges

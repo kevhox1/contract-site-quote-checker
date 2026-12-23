@@ -1,0 +1,5 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2314,CET10,2026-01-21,CET10-0017,Compression force range update,No: within validated ranges
+CC-2316,APAP500,2026-07-02,APAP500-0009,Granulation end-point change,No: within validated ranges
+CC-2318,CET10,2026-11-06,CET10-0042,New tablet press qualified,Yes: 3 PV lots
+CC-2323,APAP500,2026-12-04,APAP500-0020,Blend time change,No: within validated ranges

@@ -1,0 +1,6 @@
+deviation_id,lot,opened,description,root_cause,root_cause_party
+DEV-4116,CPM4-0010,2026-02-26,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4117,NAP220-0013,2026-08-12,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4124,CPM4-0027,2026-11-09,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4127,NAP220-0019,2026-11-12,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4132,CPM4-0027,2026-12-08,"Out-of-specification assay result at release testing, CPM4-0027",Halden-approved method revision issued after testing started,Halden

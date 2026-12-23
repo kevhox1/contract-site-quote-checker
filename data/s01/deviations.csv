@@ -1,0 +1,7 @@
+deviation_id,lot,opened,description,root_cause,root_cause_party
+DEV-4297,MEC25-0017,2026-06-29,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4299,MEC25-0018,2026-07-27,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4305,CET10-0015,2026-10-15,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4309,CET10-0016,2026-10-29,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4314,CET10-0018,2026-12-01,"Out-of-specification assay result at release testing, CET10-0018",Halden-supplied reference standard outside its retest date,Halden-supplied material
+DEV-4317,MEC25-0026,2026-12-03,"Out-of-specification assay result at release testing, MEC25-0026",HPLC column past qualified life,Site

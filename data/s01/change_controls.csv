@@ -1,0 +1,5 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2386,MEC25,2026-02-23,MEC25-0010,Granulation end-point change,No: within validated ranges
+CC-2391,CET10,2026-06-22,CET10-0010,Granulation end-point change,No: within validated ranges
+CC-2394,CET10,2026-11-09,CET10-0022,New tablet press qualified,Yes: 3 PV lots
+CC-2397,MEC25,2026-12-07,MEC25-0032,Compression force range update,No: within validated ranges

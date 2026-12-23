@@ -1,0 +1,5 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2244,CPM4,2026-02-02,CPM4-0010,Compression force range update,No: within validated ranges
+CC-2245,NAP220,2026-04-27,NAP220-0007,Compression force range update,No: within validated ranges
+CC-2248,CPM4,2026-11-23,CPM4-0031,New tablet press qualified,Yes: 3 PV lots
+CC-2251,NAP220,2026-12-01,NAP220-0023,Granulation end-point change,No: within validated ranges
