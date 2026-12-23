@@ -1,0 +1,97 @@
+lot,product_code,batch_type,start_date,status,micro_tested
+APAP500-0001,APAP500,process validation,2025-12-01,released,Y
+APAP500-0002,APAP500,process validation,2025-12-11,released,Y
+APAP500-0003,APAP500,process validation,2025-12-29,released,Y
+APAP500-0004,APAP500,commercial,2026-02-03,released,N
+APAP500-0005,APAP500,commercial,2026-02-16,released,N
+APAP500-0006,APAP500,commercial,2026-03-02,released,N
+APAP500-0007,APAP500,commercial,2026-03-16,released,N
+APAP500-0008,APAP500,commercial,2026-03-30,released,N
+APAP500-0009,APAP500,commercial,2026-04-13,released,N
+APAP500-0010,APAP500,commercial,2026-04-27,released,N
+APAP500-0011,APAP500,commercial,2026-05-07,released,N
+APAP500-0012,APAP500,commercial,2026-05-25,released,N
+APAP500-0013,APAP500,commercial,2026-06-09,released,Y
+APAP500-0014,APAP500,commercial,2026-06-24,released,N
+APAP500-0015,APAP500,commercial,2026-07-13,released,N
+APAP500-0016,APAP500,commercial,2026-07-23,released,N
+APAP500-0017,APAP500,commercial,2026-08-10,released,N
+APAP500-0018,APAP500,commercial,2026-08-25,released,N
+APAP500-0019,APAP500,commercial,2026-09-10,released,Y
+APAP500-0020,APAP500,commercial,2026-09-28,released,N
+APAP500-0021,APAP500,commercial,2026-10-12,released,N
+APAP500-0022,APAP500,commercial,2026-10-28,released,N
+APAP500-0023,APAP500,commercial,2026-11-11,released,N
+APAP500-0024,APAP500,commercial,2026-11-25,in release testing,N
+APAP500-0025,APAP500,commercial,2026-12-07,in release testing,N
+APAP500-0026,APAP500,commercial,2027-01-04,planned,
+APAP500-0027,APAP500,commercial,2027-01-26,planned,
+APAP500-0028,APAP500,commercial,2027-02-15,planned,
+APAP500-0029,APAP500,commercial,2027-03-02,planned,
+APAP500-0030,APAP500,commercial,2027-03-22,planned,
+APAP500-0031,APAP500,commercial,2027-04-09,planned,
+CPM4-0001,CPM4,process validation,2026-02-09,released,Y
+CPM4-0002,CPM4,process validation,2026-02-23,released,Y
+CPM4-0003,CPM4,process validation,2026-03-09,released,Y
+CPM4-0004,CPM4,commercial,2026-04-22,released,N
+CPM4-0005,CPM4,commercial,2026-05-08,released,N
+CPM4-0006,CPM4,commercial,2026-05-25,released,N
+CPM4-0007,CPM4,commercial,2026-06-08,released,N
+CPM4-0008,CPM4,commercial,2026-06-22,released,N
+CPM4-0009,CPM4,commercial,2026-07-07,released,N
+CPM4-0010,CPM4,commercial,2026-07-20,released,N
+CPM4-0011,CPM4,commercial,2026-08-04,released,N
+CPM4-0012,CPM4,commercial,2026-08-21,released,N
+CPM4-0013,CPM4,commercial,2026-09-04,released,Y
+CPM4-0014,CPM4,commercial,2026-09-17,released,Y
+CPM4-0015,CPM4,commercial,2026-09-30,released,N
+CPM4-0016,CPM4,commercial,2026-10-12,released,N
+CPM4-0017,CPM4,commercial,2026-10-26,released,N
+CPM4-0018,CPM4,commercial,2026-11-09,released,N
+CPM4-0019,CPM4,commercial,2026-11-23,in release testing,N
+CPM4-0020,CPM4,commercial,2026-12-04,in release testing,N
+CPM4-0021,CPM4,commercial,2027-01-07,planned,
+CPM4-0022,CPM4,commercial,2027-01-28,planned,
+CPM4-0023,CPM4,commercial,2027-02-15,planned,
+CPM4-0024,CPM4,commercial,2027-03-03,planned,
+CPM4-0025,CPM4,commercial,2027-03-22,planned,
+CPM4-0026,CPM4,commercial,2027-04-12,planned,
+PHE10-0001,PHE10,process validation,2025-08-07,released,Y
+PHE10-0002,PHE10,process validation,2025-08-19,released,Y
+PHE10-0003,PHE10,process validation,2025-09-01,released,Y
+PHE10-0004,PHE10,commercial,2025-10-13,released,N
+PHE10-0005,PHE10,commercial,2025-10-27,released,N
+PHE10-0006,PHE10,commercial,2025-11-12,released,N
+PHE10-0007,PHE10,commercial,2025-11-24,released,N
+PHE10-0008,PHE10,commercial,2025-12-09,released,N
+PHE10-0009,PHE10,commercial,2025-12-22,released,N
+PHE10-0010,PHE10,commercial,2026-01-07,released,N
+PHE10-0011,PHE10,commercial,2026-01-21,released,N
+PHE10-0012,PHE10,commercial,2026-02-06,released,N
+PHE10-0013,PHE10,commercial,2026-02-19,released,Y
+PHE10-0014,PHE10,commercial,2026-03-09,released,N
+PHE10-0015,PHE10,commercial,2026-03-23,released,N
+PHE10-0016,PHE10,commercial,2026-04-06,released,N
+PHE10-0017,PHE10,commercial,2026-04-17,released,N
+PHE10-0018,PHE10,commercial,2026-04-29,released,N
+PHE10-0019,PHE10,commercial,2026-05-14,released,N
+PHE10-0020,PHE10,commercial,2026-05-27,released,N
+PHE10-0021,PHE10,commercial,2026-06-11,released,N
+PHE10-0022,PHE10,commercial,2026-06-26,released,Y
+PHE10-0023,PHE10,commercial,2026-07-08,released,N
+PHE10-0024,PHE10,commercial,2026-07-20,released,N
+PHE10-0025,PHE10,commercial,2026-08-05,released,N
+PHE10-0026,PHE10,commercial,2026-08-21,released,N
+PHE10-0027,PHE10,commercial,2026-09-07,released,N
+PHE10-0028,PHE10,commercial,2026-09-23,released,N
+PHE10-0029,PHE10,commercial,2026-10-08,released,N
+PHE10-0030,PHE10,commercial,2026-10-21,released,N
+PHE10-0031,PHE10,commercial,2026-11-06,released,N
+PHE10-0032,PHE10,commercial,2026-11-20,released,Y
+PHE10-0033,PHE10,commercial,2026-12-03,in release testing,N
+PHE10-0034,PHE10,commercial,2027-01-11,planned,
+PHE10-0035,PHE10,process validation,2027-01-28,planned,
+PHE10-0036,PHE10,process validation,2027-02-15,planned,
+PHE10-0037,PHE10,process validation,2027-03-04,planned,
+PHE10-0038,PHE10,commercial,2027-05-03,planned,
+PHE10-0039,PHE10,commercial,2027-06-07,planned,

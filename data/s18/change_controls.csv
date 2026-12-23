@@ -1,0 +1,6 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2384,FAM20,2025-10-20,FAM20-0009,Blend time change,No: within validated ranges
+CC-2388,NAP220,2026-03-19,NAP220-0015,Blend time change,No: within validated ranges
+CC-2391,FEX180,2026-09-09,FEX180-0015,Granulation end-point change,No: within validated ranges
+CC-2394,FAM20,2026-11-17,FAM20-0038,New tablet press qualified,Yes: 3 PV lots
+CC-2397,FEX180,2026-12-04,FEX180-0022,Compression force range update,No: within validated ranges

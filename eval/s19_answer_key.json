@@ -1,0 +1,393 @@
+{
+  "set": "s19",
+  "site": "Coralline Pharma Services",
+  "quotes": {
+    "Q-CR-51002": {
+      "lot": "MEC25-0038",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 33130.35,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 26,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51012": {
+      "lot": "CET10-0032",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 50.0,
+          "note": "card 330.0",
+          "line": 6,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 43195.75,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 16,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51017": {
+      "lot": "LOR10-0024",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 40637.15,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 7,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51023": {
+      "lot": "DPH25-0035",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 40298.1,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 20,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51031": {
+      "lot": "MEC25-0039",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 600.0,
+          "note": "card 395.0",
+          "line": 2,
+          "code": "P-PKG"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 33578.1,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 27,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51036": {
+      "lot": "LOR10-0025",
+      "issues": [
+        {
+          "type": "early_increase",
+          "saving": 1000.0,
+          "note": "increase before effective date",
+          "line": 1,
+          "code": "M-LOR10"
+        },
+        {
+          "type": "above_rate",
+          "saving": 95.0,
+          "note": "card 650.0",
+          "line": 7,
+          "code": "T-ASY"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 42008.3,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 8,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51045": {
+      "lot": "CET10-0033",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1500.0,
+          "note": "2 extra stages",
+          "line": 9,
+          "code": "T-DIS"
+        },
+        {
+          "type": "above_rate",
+          "saving": 35.0,
+          "note": "card 330.0",
+          "line": 6,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 43525.3,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 17,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51052": {
+      "lot": "DPH25-0036",
+      "issues": [],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [],
+      "total": 41060.35,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 21,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51062": {
+      "lot": "MEC25-0040",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 33988.65,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 28,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51066": {
+      "lot": "CET10-0034",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 100.0,
+          "note": "amount overstated",
+          "line": 11,
+          "code": "T-MIC"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 50154.45,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-CR-51075": {
+      "lot": "DPH25-0037",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 40661.4,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 22,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51078": {
+      "lot": "LOR10-0026",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 125.0,
+          "note": "card 830.0",
+          "line": 8,
+          "code": "T-RS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 42169.55,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 9,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51088": {
+      "lot": "MEC25-0041",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 194.16,
+          "note": "8% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [
+        "micro_due_change"
+      ],
+      "questions": [],
+      "total": 35234.76,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51095": {
+      "lot": "CET10-0035",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 600.0,
+          "note": "card 395.0",
+          "line": 2,
+          "code": "P-PKG"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 49407.05,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-CR-51104": {
+      "lot": "DPH25-0038",
+      "issues": [
+        {
+          "type": "expedite_unrequested",
+          "saving": 678.75,
+          "note": "no written request",
+          "line": 11,
+          "code": "F-EXP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 40951.65,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 23,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51107": {
+      "lot": "LOR10-0027",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1500.0,
+          "note": "2 extra stages",
+          "line": 9,
+          "code": "T-DIS"
+        }
+      ],
+      "decoys": [
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 42688.8,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 10,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51114": {
+      "lot": "MEC25-0042",
+      "issues": [
+        {
+          "type": "handling_over",
+          "saving": 160.4,
+          "note": "7.5% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [
+        "cu_required"
+      ],
+      "questions": [],
+      "total": 34532.2,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51125": {
+      "lot": "CET10-0036",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 65.0,
+          "note": "card 650.0",
+          "line": 7,
+          "code": "T-ASY"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 49145.05,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-CR-51132": {
+      "lot": "DPH25-0039",
+      "issues": [
+        {
+          "type": "expedite_unrequested",
+          "saving": 678.75,
+          "note": "no written request",
+          "line": 11,
+          "code": "F-EXP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 40766.85,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 24,
+        "type": "commercial"
+      }
+    },
+    "Q-CR-51139": {
+      "lot": "LOR10-0028",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 41568.85,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 20,
+    "issues": 15,
+    "savings": 7382.06,
+    "decoys": 9,
+    "questions": 1,
+    "quoted_total": 818702.66,
+    "quotes_with_issues": 13
+  }
+}

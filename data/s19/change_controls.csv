@@ -1,0 +1,7 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2389,MEC25,2025-12-24,MEC25-0013,Compression force range update,No: within validated ranges
+CC-2392,DPH25,2026-03-03,DPH25-0016,Compression force range update,No: within validated ranges
+CC-2394,CET10,2026-05-11,CET10-0017,Compression force range update,No: within validated ranges
+CC-2398,LOR10,2026-09-07,LOR10-0018,Compression force range update,No: within validated ranges
+CC-2399,CET10,2026-11-10,CET10-0034,New tablet press qualified,Yes: 3 PV lots
+CC-2403,MEC25,2026-12-07,MEC25-0041,Blend time change,No: within validated ranges

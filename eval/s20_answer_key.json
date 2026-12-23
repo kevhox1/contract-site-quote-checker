@@ -1,0 +1,321 @@
+{
+  "set": "s20",
+  "site": "Thistledown Manufacturing",
+  "quotes": {
+    "Q-TD-51003": {
+      "lot": "ASA81-0020",
+      "issues": [
+        {
+          "type": "duplicate",
+          "saving": 125.0,
+          "note": "repeat",
+          "line": 6,
+          "code": "T-APP"
+        }
+      ],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [],
+      "total": 47113.6,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 11,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51009": {
+      "lot": "CPM4-0031",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 495.0,
+          "note": "5 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        }
+      ],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 32185.6,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 16,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51018": {
+      "lot": "ASA81-0021",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 1650.0,
+          "note": "card 365.0",
+          "line": 2,
+          "code": "P-PKG"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 49189.05,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51022": {
+      "lot": "CPM4-0032",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 31218.15,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 17,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51032": {
+      "lot": "ASA81-0022",
+      "issues": [
+        {
+          "type": "duplicate",
+          "saving": 125.0,
+          "note": "repeat",
+          "line": 6,
+          "code": "T-APP"
+        }
+      ],
+      "decoys": [
+        "cu_required"
+      ],
+      "questions": [],
+      "total": 47491.05,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51040": {
+      "lot": "CPM4-0033",
+      "issues": [
+        {
+          "type": "duplicate",
+          "saving": 565.0,
+          "note": "repeat",
+          "line": 8,
+          "code": "T-ASY"
+        },
+        {
+          "type": "math_error",
+          "saving": 1000.0,
+          "note": "amount overstated",
+          "line": 7,
+          "code": "T-ASY"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 31748.45,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 18,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51048": {
+      "lot": "ASA81-0023",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 47219.05,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 3,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51053": {
+      "lot": "CPM4-0034",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 300.0,
+          "note": "card 365.0",
+          "line": 2,
+          "code": "P-PKG"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 36683.55,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-TD-51061": {
+      "lot": "ASA81-0024",
+      "issues": [],
+      "decoys": [
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 46572.0,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 4,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51067": {
+      "lot": "CPM4-0035",
+      "issues": [
+        {
+          "type": "duplicate",
+          "saving": 295.0,
+          "note": "repeat",
+          "line": 7,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 36667.0,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-TD-51074": {
+      "lot": "ASA81-0025",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 46114.2,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 5,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51080": {
+      "lot": "CPM4-0036",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 36259.65,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-TD-51089": {
+      "lot": "ASA81-0026",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 495.0,
+          "note": "5 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        },
+        {
+          "type": "duplicate",
+          "saving": 295.0,
+          "note": "repeat",
+          "line": 7,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 47083.75,
+      "facts": {
+        "since_micro": 5,
+        "since_change": 6,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51092": {
+      "lot": "ASA81-0027",
+      "issues": [
+        {
+          "type": "above_rate",
+          "saving": 600.0,
+          "note": "card 365.0",
+          "line": 2,
+          "code": "P-PKG"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 47226.6,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 7,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51102": {
+      "lot": "CPM4-0037",
+      "issues": [
+        {
+          "type": "duplicate",
+          "saving": 295.0,
+          "note": "repeat",
+          "line": 7,
+          "code": "T-ID"
+        }
+      ],
+      "decoys": [
+        "micro_due_change"
+      ],
+      "questions": [],
+      "total": 31416.55,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-TD-51108": {
+      "lot": "CPM4-0038",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 30057.45,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 16,
+    "issues": 12,
+    "savings": 6240.0,
+    "decoys": 9,
+    "questions": 1,
+    "quoted_total": 644245.7,
+    "quotes_with_issues": 10
+  }
+}

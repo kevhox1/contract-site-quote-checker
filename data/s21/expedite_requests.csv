@@ -1,0 +1,4 @@
+request_id,lot,date,requested_by,method,reason
+EXR-1179,PHE10-0031,2026-10-26,"J. Morales, Halden Supply Planning",email,customer backorder
+EXR-1182,CPM4-0018,2026-10-28,"J. Morales, Halden Supply Planning",email,customer backorder
+EXR-1183,CPM4-0022,2026-12-08,"J. Morales, Halden Supply Planning",email,retailer reset inventory build

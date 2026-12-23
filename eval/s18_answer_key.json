@@ -1,0 +1,340 @@
+{
+  "set": "s18",
+  "site": "Glenhaven Contract Labs",
+  "quotes": {
+    "Q-GH-51003": {
+      "lot": "FEX180-0021",
+      "issues": [
+        {
+          "type": "cu_not_required",
+          "saving": 855.0,
+          "note": "lot 7 since change",
+          "line": 10,
+          "code": "T-CU"
+        },
+        {
+          "type": "micro_not_due",
+          "saving": 600.0,
+          "note": "6 since last micro",
+          "line": 11,
+          "code": "T-MIC"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 57884.3,
+      "facts": {
+        "since_micro": 6,
+        "since_change": 7,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51013": {
+      "lot": "FAM20-0037",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1420.0,
+          "note": "2 extra stages",
+          "line": 9,
+          "code": "T-DIS"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 45295.95,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 29,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51017": {
+      "lot": "NAP220-0033",
+      "issues": [
+        {
+          "type": "dis_over",
+          "saving": 1420.0,
+          "note": "2 extra stages",
+          "line": 9,
+          "code": "T-DIS"
+        }
+      ],
+      "decoys": [
+        "retest_halden"
+      ],
+      "questions": [],
+      "total": 67918.65,
+      "facts": {
+        "since_micro": 8,
+        "since_change": 19,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51024": {
+      "lot": "FAM20-0038",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 900.0,
+          "note": "amount overstated",
+          "line": 5,
+          "code": "T-APP"
+        }
+      ],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [],
+      "total": 50201.9,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-GH-51029": {
+      "lot": "FEX180-0022",
+      "issues": [],
+      "decoys": [
+        "micro_due_change",
+        "cu_required"
+      ],
+      "questions": [],
+      "total": 56337.65,
+      "facts": {
+        "since_micro": 7,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51039": {
+      "lot": "NAP220-0034",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 600.0,
+          "note": "9 since last micro",
+          "line": 10,
+          "code": "T-MIC"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 64835.4,
+      "facts": {
+        "since_micro": 9,
+        "since_change": 20,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51043": {
+      "lot": "NAP220-0035",
+      "issues": [],
+      "decoys": [
+        "micro_due"
+      ],
+      "questions": [],
+      "total": 64111.55,
+      "facts": {
+        "since_micro": 10,
+        "since_change": 21,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51055": {
+      "lot": "FAM20-0039",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [
+        "sop_line"
+      ],
+      "total": 50121.8,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-GH-51059": {
+      "lot": "FEX180-0023",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 55498.25,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51069": {
+      "lot": "FEX180-0024",
+      "issues": [
+        {
+          "type": "pv_commercial",
+          "saving": 5940.0,
+          "note": "commercial lot",
+          "line": 12,
+          "code": "S-PVX"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 62745.5,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 3,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51071": {
+      "lot": "NAP220-0036",
+      "issues": [
+        {
+          "type": "micro_not_due",
+          "saving": 600.0,
+          "note": "1 since last micro",
+          "line": 10,
+          "code": "T-MIC"
+        },
+        {
+          "type": "handling_over",
+          "saving": 544.9,
+          "note": "7.5% vs 5%",
+          "line": 4,
+          "code": "MAT-H"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 64430.7,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 22,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51080": {
+      "lot": "FAM20-0040",
+      "issues": [],
+      "decoys": [
+        "pv_validation"
+      ],
+      "questions": [
+        "kf_line"
+      ],
+      "total": 50528.8,
+      "facts": {
+        "since_micro": 0,
+        "since_change": 0,
+        "type": "process validation"
+      }
+    },
+    "Q-GH-51088": {
+      "lot": "FEX180-0025",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 55390.85,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 4,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51096": {
+      "lot": "NAP220-0037",
+      "issues": [
+        {
+          "type": "math_error",
+          "saving": 900.0,
+          "note": "amount overstated",
+          "line": 9,
+          "code": "T-DIS"
+        }
+      ],
+      "decoys": [
+        "increase_applied"
+      ],
+      "questions": [],
+      "total": 65553.95,
+      "facts": {
+        "since_micro": 2,
+        "since_change": 23,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51100": {
+      "lot": "FEX180-0026",
+      "issues": [
+        {
+          "type": "expedite_unrequested",
+          "saving": 637.5,
+          "note": "no written request",
+          "line": 11,
+          "code": "F-EXP"
+        }
+      ],
+      "decoys": [],
+      "questions": [],
+      "total": 55321.7,
+      "facts": {
+        "since_micro": 4,
+        "since_change": 5,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51110": {
+      "lot": "NAP220-0038",
+      "issues": [],
+      "decoys": [
+        "expedite_requested"
+      ],
+      "questions": [],
+      "total": 64068.2,
+      "facts": {
+        "since_micro": 3,
+        "since_change": 24,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51116": {
+      "lot": "FAM20-0041",
+      "issues": [],
+      "decoys": [],
+      "questions": [],
+      "total": 43339.85,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 1,
+        "type": "commercial"
+      }
+    },
+    "Q-GH-51120": {
+      "lot": "FAM20-0042",
+      "issues": [],
+      "decoys": [],
+      "questions": [
+        "price_term"
+      ],
+      "total": 43064.3,
+      "facts": {
+        "since_micro": 1,
+        "since_change": 2,
+        "type": "commercial"
+      }
+    }
+  },
+  "summary": {
+    "quotes": 18,
+    "issues": 11,
+    "savings": 14417.4,
+    "decoys": 9,
+    "questions": 3,
+    "quoted_total": 1016649.3,
+    "quotes_with_issues": 9
+  }
+}

@@ -1,0 +1,5 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2322,CPM4,2026-05-04,CPM4-0016,Granulation end-point change,No: within validated ranges
+CC-2325,ASA81,2026-07-13,ASA81-0010,Compression force range update,No: within validated ranges
+CC-2329,CPM4,2026-11-09,CPM4-0034,New tablet press qualified,Yes: 3 PV lots
+CC-2332,ASA81,2026-12-03,ASA81-0021,Granulation end-point change,No: within validated ranges

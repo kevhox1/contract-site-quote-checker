@@ -1,0 +1,8 @@
+deviation_id,lot,opened,description,root_cause,root_cause_party
+DEV-4131,LEV5-0004,2025-10-27,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4138,DPH25-0016,2026-01-05,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4142,LOR10-0006,2026-02-17,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4145,LOR10-0010,2026-04-14,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4148,DPH25-0026,2026-06-15,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4154,LEV5-0020,2026-06-29,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4155,LEV5-0030,2026-12-08,"Out-of-specification assay result at release testing, LEV5-0030",Halden-approved method revision issued after testing started,Halden

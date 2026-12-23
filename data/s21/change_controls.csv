@@ -1,0 +1,6 @@
+change_id,product_code,approved,first_affected_lot,description,validation
+CC-2385,PHE10,2026-06-03,PHE10-0022,Blend time change,No: within validated ranges
+CC-2387,APAP500,2026-08-27,APAP500-0019,Blend time change,No: within validated ranges
+CC-2389,CPM4,2026-09-03,CPM4-0014,Coating pan load change,No: within validated ranges
+CC-2392,PHE10,2026-11-02,PHE10-0035,New tablet press qualified,Yes: 3 PV lots
+CC-2397,APAP500,2026-12-02,APAP500-0028,Compression force range update,No: within validated ranges

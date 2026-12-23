@@ -1,0 +1,9 @@
+deviation_id,lot,opened,description,root_cause,root_cause_party
+DEV-4132,PHE10-0011,2026-02-04,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4139,PHE10-0018,2026-04-30,Tablet hardness below range at start-up,Press set-up,Site
+DEV-4141,APAP500-0012,2026-05-27,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4146,CPM4-0007,2026-06-29,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4148,CPM4-0008,2026-07-07,Dissolution Stage 1 failure at release testing,Vessel temperature drift,Site
+DEV-4153,APAP500-0020,2026-10-02,Label roll splice found at packaging,Supplier label defect,Supplier
+DEV-4159,CPM4-0018,2026-11-30,"Out-of-specification assay result at release testing, CPM4-0018",Halden-supplied reference standard outside its retest date,Halden-supplied material
+DEV-4160,PHE10-0032,2026-12-07,"Out-of-specification assay result at release testing, PHE10-0032",Analyst error: wrong dilution in assay preparation,Site
